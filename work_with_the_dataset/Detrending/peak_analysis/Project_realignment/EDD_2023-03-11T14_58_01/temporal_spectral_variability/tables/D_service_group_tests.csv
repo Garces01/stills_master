@@ -1,0 +1,23 @@
+metric,n_groups,n_features,H,p_value,epsilon_sq,groups
+occupancy,2,11.0,1.0609567901234545,0.30299706474560506,0.10609567901234544,"Gap: ISM to LTE 2600, Mobile Satellite"
+n_events,2,11.0,0.17460317460317212,0.6760528085643474,0.01746031746031721,"Gap: ISM to LTE 2600, Mobile Satellite"
+on_s_mean,2,8.0,5.0,0.025347318677468325,0.7142857142857143,"Gap: ISM to LTE 2600, Mobile Satellite"
+off_s_mean,1,,,,,Mobile Satellite
+period_s,0,,,,,
+duty_cycle_pct,0,,,,,
+power_on_cv,2,11.0,0.1666666666666643,0.6830913983096107,0.01666666666666643,"Gap: ISM to LTE 2600, Mobile Satellite"
+B99_median,2,11.0,1.0416666666666643,0.307434165927393,0.10416666666666644,"Gap: ISM to LTE 2600, Mobile Satellite"
+B99_adaptive_median,1,,,,,Mobile Satellite
+stacked_FWHM,1,,,,,Mobile Satellite
+stacked_B10,1,,,,,Mobile Satellite
+FWHM_median,1,,,,,Mobile Satellite
+B10_median,1,,,,,Mobile Satellite
+B20_median,0,,,,,
+B30_median,0,,,,,
+peak_freq_std,2,11.0,0.1666666666666643,0.6830913983096107,0.01666666666666643,"Gap: ISM to LTE 2600, Mobile Satellite"
+fc_std,2,11.0,0.0416666666666643,0.8382564863858308,0.00416666666666643,"Gap: ISM to LTE 2600, Mobile Satellite"
+peak_power_cv,2,11.0,0.1666666666666643,0.6830913983096107,0.01666666666666643,"Gap: ISM to LTE 2600, Mobile Satellite"
+S_median,2,11.0,0.6666666666666643,0.4142161782425261,0.06666666666666643,"Gap: ISM to LTE 2600, Mobile Satellite"
+asym_fwhm_median,2,11.0,4.166666666666664,0.04122683333716375,0.4166666666666664,"Gap: ISM to LTE 2600, Mobile Satellite"
+FWHM_cv,1,,,,,Mobile Satellite
+B99_cv,2,11.0,0.1666666666666714,0.6830913983096043,0.016666666666667142,"Gap: ISM to LTE 2600, Mobile Satellite"

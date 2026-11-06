@@ -1,0 +1,37 @@
+{
+  "row_start": 30,
+  "chan_start": 1600,
+  "chan_stop": -60,
+  "nominal_cadence_s": 0.153,
+  "gap_factor": 1.5,
+  "transit_threshold": 0.05,
+  "baseline_method": "asls",
+  "baseline_kwargs": {
+    "lam": 100000000.0,
+    "p": 0.02
+  },
+  "n_jobs": 24,
+  "exclusion_pad": 20,
+  "noise_guard": 10,
+  "noise_flank": 300,
+  "alpha": 0.001,
+  "legacy_sigma": {
+    "high": 3.0,
+    "low": 5.0
+  },
+  "legacy_prominence": 0.5,
+  "legacy_distance": 80,
+  "legacy_edge_threshold": 0.05,
+  "min_on_s": 0.3,
+  "max_gap_s": 0.16,
+  "continuous_occupancy": 0.9,
+  "continuous_max_off_s": 1.0,
+  "min_cycles": 3.0,
+  "min_samples_per_cycle": 4.0,
+  "n_sim": 1000,
+  "fap_threshold": 0.01,
+  "period_tolerance": 0.15,
+  "seed": 20231103,
+  "snr_floor": 3.0,
+  "n_noise_mc": 200
+}
