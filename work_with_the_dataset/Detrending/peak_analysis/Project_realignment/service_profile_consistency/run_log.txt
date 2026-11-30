@@ -1,0 +1,156 @@
+433 peaks after dropping 6 with B99 < FWHM
+
+== 1a dispersion
+                 service  n_peaks  n_emitters  logB99_median  logB99_disp_ratio  logB20_median  logB20_disp_ratio  logB10_median  logB10_disp_ratio  logFWHM_median  logFWHM_disp_ratio  S_median  S_disp_ratio
+Wi-Fi / Bluetooth (ISM)       70          34           2.72              0.722            2.7              0.682           2.38              0.632            1.76                0.63   -0.0222          1.08
+      Air Traffic Radar       78          55           2.73              0.583           2.77              0.622           2.38              0.714            1.76               0.699   -0.0136           1.2
+   LTE / 5G (2600 band)       51          34           2.79              0.739           2.81              0.746           2.41              0.829            1.67               0.633   -0.0208         0.988
+  Space Research / EESS       54          29           2.88              0.839           2.84               1.01           2.46              0.762            1.77                0.83   -0.0153         0.798
+       IMT 2300 (4G/5G)       75          41           2.95               1.16           2.95               1.45           2.47               1.44            1.83                1.23   0.00652           1.1
+    Gap (no allocation)       31          13           3.16              0.828            3.1               1.25           2.71               1.92            1.87                1.73   -0.0284         0.807
+  Cellular GSM Downlink       18           6           3.16               2.72           2.98               2.04            2.4               2.01            1.84                2.01     0.365          6.56
+       Mobile Satellite       40          16            3.5               1.23           3.53               1.46           3.23                2.1            2.01                3.04   -0.0035         0.623
+          UMTS Downlink       10           6           3.61             0.0106           3.63             0.0181            3.6              0.031            2.94                1.82    0.0366          1.14
+            DECT Phones        5           2           3.89              0.143            3.9               0.18           3.71               0.35            2.61                4.63   -0.0208         0.134
+
+== 1b service effect
+            unit          features   n      R2  pseudoF   p_perm
+      all_peaks      all_features 432   0.219     13.2   0.0001
+      all_peaks resolved_features 432   0.196     11.4   0.0001
+      all_peaks            logB99 432   0.269      123 3.98e-22
+      all_peaks            logB20 432   0.242      111 8.73e-20
+      all_peaks            logB10 432   0.117     58.3 2.82e-09
+      all_peaks           logFWHM 432  0.0667     37.1 2.49e-05
+      all_peaks                 S 432 0.00455     10.9    0.281
+one_per_emitter      all_features 236   0.212     6.77   0.0001
+one_per_emitter resolved_features 236   0.196     6.14   0.0001
+one_per_emitter            logB99 236   0.204     55.1 1.15e-08
+one_per_emitter            logB20 236   0.186     51.1 6.69e-08
+one_per_emitter            logB10 236  0.0777     26.6  0.00165
+one_per_emitter           logFWHM 236 0.00102     9.23    0.416
+one_per_emitter                 S 236  -0.025     3.35    0.949
+
+== 1c silhouette
+                          median   mean  frac_positive
+service                                              
+Air Traffic Radar        -0.149 -0.124          0.145
+Cellular GSM Downlink    -0.588   -0.5              0
+DECT Phones               0.784  0.784              1
+Gap (no allocation)      -0.274 -0.292              0
+IMT 2300 (4G/5G)         -0.294  -0.35              0
+LTE / 5G (2600 band)     -0.211 -0.208              0
+Mobile Satellite         -0.488 -0.461         0.0625
+Space Research / EESS    -0.204 -0.232          0.069
+UMTS Downlink            -0.659 -0.604              0
+Wi-Fi / Bluetooth (ISM)   0.127  0.107          0.853
+
+== 2 subgroup selection
+                 service  n  k_selected  dBIC_k1_minus_best  silhouette  bootstrap_ARI_median  bimodality_coef_logB99  p_assoc_detection_level  p_assoc_obs  p_assoc_pol_code  p_assoc_frequency  emitter_purity
+      Air Traffic Radar 78           2                35.5       0.319                 0.733                   0.457                    0.547        0.604             0.819              0.805           0.939
+  Cellular GSM Downlink 18           3                89.1       0.724                 0.854                   0.508                  0.00823        0.407             0.598            0.00109               1
+    Gap (no allocation) 31           3                25.5       0.188                 0.267                   0.398                  0.00443        0.391              0.23              0.178           0.872
+       IMT 2300 (4G/5G) 75           3                 173       0.344                 0.567                   0.503                  0.00102        0.134            0.0352              0.078           0.883
+   LTE / 5G (2600 band) 51           3                70.7        0.53                0.0863                   0.199                    0.979        0.648             0.333              0.081           0.985
+       Mobile Satellite 40           4                 131       0.346                 0.597                   0.497                 1.97e-05        0.862            0.0741             0.0139           0.958
+  Space Research / EESS 54           3                  77       0.564                 0.939                   0.488                  0.00528        0.036              0.66               0.53           0.906
+Wi-Fi / Bluetooth (ISM) 70           2                15.6       0.265                 0.589                   0.473                    0.471        0.244             0.143              0.131           0.799
+
+== 2 subgroup profiles
+                 service  subgroup  n  n_emitters_2MHz  B99_med_kHz B99_IQR_kHz  B10_med_kHz  FWHM_med_kHz   S_med   f_range_MHz  pct_high_level  pct_Mar  pct_H_pol  pct_n_bins_gt1  median_A  median_height_proxy
+      Air Traffic Radar         0 27               24          240     187-354          188          57.8   -0.27 2709.7-2867.1               0     51.9       81.5            44.4  6.51e+10             2.85e+10
+      Air Traffic Radar         1 51               38          668     534-854          302          58.3 0.00105 2704.3-2854.8            5.88     60.8       86.3            64.7  1.34e+11             6.13e+10
+  Cellular GSM Downlink         0 10                4          561    427-1265          138          48.1  0.0613 1873.6-1879.8              30       70         20              60  1.03e+11             6.19e+10
+  Cellular GSM Downlink         1  6                1     8.34e+03   8271-8849     1.71e+03           439     1.3 1819.6-1819.7             100       50       33.3             100   1.3e+13             7.91e+11
+  Cellular GSM Downlink         2  2                1      1.1e+04 10801-11148     8.35e+03      2.92e+03  -0.352 1846.6-1846.9               0      100          0              50   2.3e+12              2.3e+10
+    Gap (no allocation)         0 11                8          427     274-628          215          60.5 -0.0459 2290.4-2699.4               0     81.8       63.6            45.5  1.04e+11             4.14e+10
+    Gap (no allocation)         1 11                5     1.47e+03   1435-1522          517          44.2 -0.0248 2296.5-2496.8            45.5     54.5       27.3            81.8  4.72e+11             1.74e+11
+    Gap (no allocation)         2  9                4     2.82e+03   2390-3098     2.02e+03           153 0.00219 1798.6-2497.0               0     66.7       44.4            77.8  6.99e+11             1.14e+11
+       IMT 2300 (4G/5G)         0 20               18          260     224-387          175            55 0.00872 2312.2-2388.5               0       85         50              55  1.02e+11              4.6e+10
+       IMT 2300 (4G/5G)         1 34               27          868    651-1041          270          60.5 0.00236 2301.3-2399.4               0     73.5       52.9            55.9  2.14e+11             8.83e+10
+       IMT 2300 (4G/5G)         2 21                9     5.69e+03   5047-7236     4.86e+03      1.16e+03 0.00652 2340.7-2382.5            23.8     57.1         19             100  3.25e+12             9.65e+10
+   LTE / 5G (2600 band)         0  1                1         53.4       53-53         49.9          34.5   0.826 2676.9-2676.9               0      100        100               0  1.94e+10             1.51e+10
+   LTE / 5G (2600 band)         1 49               33          614     387-881          258          47.2 -0.0208 2501.7-2687.2            2.04     69.4       61.2            34.7  1.73e+11             7.48e+10
+   LTE / 5G (2600 band)         2  1                1     6.78e+03   6783-6783     6.03e+03           444  -0.113 2500.4-2500.4               0      100          0             100   2.1e+12             1.26e+11
+       Mobile Satellite         0  1                1          587     587-587          181          49.2   0.304 2172.7-2172.7               0      100        100               0  8.34e+10             4.53e+10
+       Mobile Satellite         1 15                7     1.12e+03   1001-1642          253            44  0.0456 2043.1-2184.3            73.3       60       33.3            93.3  4.28e+11             2.25e+11
+       Mobile Satellite         2  9                2     3.15e+03   3151-3204      1.7e+03           626  -0.168 2002.8-2199.9             100     66.7       33.3             100  2.27e+13             9.26e+11
+       Mobile Satellite         3 15                8     4.22e+03   3952-7784     3.58e+03           635  0.0171 2013.3-2175.9            6.67       60       73.3            93.3  1.34e+12             5.67e+10
+  Space Research / EESS         0  5                4          320     214-374          258           100   0.558 2226.4-2279.5               0       40         60              20  7.81e+10             2.09e+10
+  Space Research / EESS         1 39               26          721     467-988          242          52.9 -0.0228 2208.4-2287.1            5.13     76.9       46.2            61.5  1.65e+11             7.21e+10
+  Space Research / EESS         2 10                5     3.99e+03   3391-6863     2.86e+03           655  -0.025 2200.1-2287.5              40       40         60              90  1.96e+12             5.03e+11
+Wi-Fi / Bluetooth (ISM)         0 33               24          347     240-401          200          54.4  0.0262 2413.7-2479.6            3.03     84.8       63.6            63.6   1.2e+11             5.39e+10
+Wi-Fi / Bluetooth (ISM)         1 37               25          828    587-1041          363          59.1 -0.0365 2404.5-2477.1               0     70.3       43.2            70.3  2.38e+11             1.01e+11
+
+== 3 within
+                          B99_cv  B10_cv  FWHM_cv   A_cv  n_peaks_nbins>=3
+service                                                                  
+Air Traffic Radar         0.524   0.595    0.541  0.545                23
+Cellular GSM Downlink     0.102  0.0617   0.0214 0.0344                11
+DECT Phones               0.296   0.257     1.12  0.255                 1
+Gap (no allocation)       0.322   0.784     0.95  0.292                15
+IMT 2300 (4G/5G)          0.316   0.371    0.404  0.298                28
+LTE / 5G (2600 band)      0.672   0.699    0.238  0.535                10
+Mobile Satellite          0.139   0.184    0.331  0.172                36
+Space Research / EESS      0.57   0.507    0.432  0.445                28
+UMTS Downlink             0.118   0.192    0.796  0.595                 8
+Wi-Fi / Bluetooth (ISM)    0.64   0.516     0.52  0.619                26
+ALL                       0.424   0.494    0.437  0.386               186
+
+== 3 vr
+              n  median  frac_gt2
+metric                          
+B10         12    1.25         0
+B20          0     NaN         0
+B99         40     1.1         0
+FWHM        31    1.11     0.114
+S           42    1.27      0.25
+peak_power  42    2.53     0.568
+
+== 3 rep
+                                           lag  n_pairs  n_services  logB99_ICC1  logB99_med_absdiff  logB20_ICC1  logB20_med_absdiff  logB10_ICC1  logB10_med_absdiff  logFWHM_ICC1  logFWHM_med_absdiff  S_ICC1  S_med_absdiff  pct_B99_within_x1.5
+0                       5 months (Mar vs Aug)       39           7        0.756               0.109        0.772               0.112        0.608               0.171         0.521                0.095 -0.0333          0.109                 69.2
+1                   minutes (scan 000 vs 001)       37           6        0.905              0.0228        0.912              0.0348        0.765              0.0638         0.957                0.032   0.853         0.0718                 86.5
+2                   simultaneous (other pol.)       16           7        0.854              0.0555        0.847              0.0533          0.7               0.151         0.959               0.0556   0.943          0.145                 62.5
+3                                         all       92           8        0.873              0.0482        0.881              0.0683        0.739               0.152         0.906                0.066   0.765         0.0991                   75
+4  baseline: different emitters, same service      446         NaN          NaN               0.301          NaN               0.293          NaN               0.319           NaN                 0.25     NaN          0.166                   39
+
+== 3 ps
+                                                    n_pairs  med_abs_dlogB99  med_abs_dlogB10
+service                 lag                                                                 
+Air Traffic Radar       simultaneous (other pol.)        1            0.368           0.0955
+Cellular GSM Downlink   5 months (Mar vs Aug)            4            0.068             0.17
+                        minutes (scan 000 vs 001)        6           0.0308            0.127
+                        simultaneous (other pol.)        2            0.104            0.166
+Gap (no allocation)     5 months (Mar vs Aug)            8            0.028             0.73
+                        minutes (scan 000 vs 001)        4           0.0315            0.255
+                        simultaneous (other pol.)        1            0.027             1.03
+IMT 2300 (4G/5G)        5 months (Mar vs Aug)            1            0.456            0.163
+                        minutes (scan 000 vs 001)        3           0.0188           0.0126
+                        simultaneous (other pol.)        1           0.0165           0.0156
+LTE / 5G (2600 band)    5 months (Mar vs Aug)           10            0.121            0.162
+                        minutes (scan 000 vs 001)        4           0.0363            0.193
+                        simultaneous (other pol.)        2           0.0474            0.316
+Mobile Satellite        5 months (Mar vs Aug)            2           0.0901            0.121
+                        minutes (scan 000 vs 001)        9           0.0048          0.00207
+                        simultaneous (other pol.)        3           0.0037          0.00255
+Space Research / EESS   5 months (Mar vs Aug)           11            0.184            0.184
+                        minutes (scan 000 vs 001)       11            0.169            0.203
+                        simultaneous (other pol.)        6             0.28            0.167
+Wi-Fi / Bluetooth (ISM) 5 months (Mar vs Aug)            3            0.225            0.178
+
+== 3 sgk
+                            size  mean
+lag                                  
+5 months (Mar vs Aug)        39 0.795
+minutes (scan 000 vs 001)    37 0.892
+simultaneous (other pol.)    16 0.938
+
+== 3 shift
+                    service  n_em_Mar  n_em_Aug  logB99_Mar_med  logB99_Aug_med  logB99_rbc  logB99_p  logB10_Mar_med  logB10_Aug_med  logB10_rbc  logB10_p  logFWHM_Mar_med  logFWHM_Aug_med  logFWHM_rbc  logFWHM_p  S_Mar_med  S_Aug_med   S_rbc    S_p  logB99_p_holm  logB10_p_holm  logFWHM_p_holm  S_p_holm
+0        Air Traffic Radar        40        33            2.75            2.69      -0.118      0.39            2.38             2.4      0.0727     0.599             1.77             1.76      -0.0318       0.82    -0.0136     0.0235   0.144  0.295              1              1               1         1
+1      Gap (no allocation)        12         6            2.87            3.16       0.278     0.385            2.44            2.74       0.111      0.75             1.86             1.81       -0.139      0.682    -0.0314    -0.0516 -0.0278  0.964              1              1               1         1
+2         IMT 2300 (4G/5G)        37        13            2.89            3.01       0.249     0.188            2.46            2.65      0.0146     0.947             1.82              1.8      -0.0353       0.86    0.00343     0.0263   0.243    0.2              1              1               1         1
+3     LTE / 5G (2600 band)        27        13             2.8            2.68     -0.0598     0.773            2.46            2.34      -0.191     0.341             1.71             1.67      -0.0541      0.795   -0.00875     -0.121  -0.094  0.644              1              1               1         1
+4         Mobile Satellite        14        10            3.54            3.56       0.221      0.38            3.19            3.17      0.0286      0.93             1.93             1.87       -0.157      0.539     0.0115    0.00654 -0.0429  0.884              1              1               1         1
+5    Space Research / EESS        25        11            2.87            3.02       0.164      0.45            2.41            2.58        0.36    0.0924             1.75             1.81        0.229      0.287    -0.0137    -0.0749  -0.273  0.204              1              1               1         1
+6  Wi-Fi / Bluetooth (ISM)        33        16            2.68            2.81       0.288     0.107            2.37            2.49       0.102     0.572             1.76             1.76       -0.117      0.516     0.0567    -0.0951  -0.417 0.0196              1              1               1     0.548

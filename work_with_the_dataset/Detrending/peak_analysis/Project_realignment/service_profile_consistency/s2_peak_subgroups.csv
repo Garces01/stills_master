@@ -1,0 +1,433 @@
+master_uid,service,subgroup
+EDD_2023-03-11T14_58_01__scan_000_P1_ND0_peak0,Cellular GSM Downlink,1
+EDD_2023-03-11T14_58_01__scan_000_P1_ND0_peak1,Cellular GSM Downlink,2
+EDD_2023-03-11T14_58_01__scan_000_P1_ND0_peak2,Cellular GSM Downlink,0
+EDD_2023-03-11T14_58_01__scan_000_P1_ND0_peak3,Cellular GSM Downlink,0
+EDD_2023-03-11T14_58_01__scan_000_P1_ND0_peak4,Cellular GSM Downlink,0
+EDD_2023-03-11T14_58_01__scan_000_P1_ND0_peak5,DECT Phones,-1
+EDD_2023-03-11T14_58_01__scan_000_P1_ND0_peak6,DECT Phones,-1
+EDD_2023-03-11T14_58_01__scan_000_P1_ND0_peak7,Mobile Satellite,2
+EDD_2023-03-11T14_58_01__scan_000_P1_ND0_peak8,Mobile Satellite,3
+EDD_2023-03-11T14_58_01__scan_000_P1_ND0_peak9,Mobile Satellite,3
+EDD_2023-03-11T14_58_01__scan_000_P1_ND0_peak10,UMTS Downlink,-1
+EDD_2023-03-11T14_58_01__scan_000_P1_ND0_peak11,UMTS Downlink,-1
+EDD_2023-03-11T14_58_01__scan_000_P1_ND0_peak12,UMTS Downlink,-1
+EDD_2023-03-11T14_58_01__scan_000_P1_ND0_peak13,Mobile Satellite,1
+EDD_2023-03-11T14_58_01__scan_000_P1_ND0_peak14,Mobile Satellite,1
+EDD_2023-03-11T14_58_01__scan_000_P1_ND0_peak15,Mobile Satellite,1
+EDD_2023-03-11T14_58_01__scan_000_P1_ND0_peak16,Mobile Satellite,1
+EDD_2023-03-11T14_58_01__scan_000_P1_ND0_peak17,Mobile Satellite,2
+EDD_2023-03-11T14_58_01__scan_000_P1_ND0_peak18,Space Research / EESS,1
+EDD_2023-03-11T14_58_01__scan_000_P1_ND0_peak19,Space Research / EESS,1
+EDD_2023-03-11T14_58_01__scan_000_P1_ND0_peak20,Space Research / EESS,1
+EDD_2023-03-11T14_58_01__scan_000_P1_ND0_peak21,Space Research / EESS,1
+EDD_2023-03-11T14_58_01__scan_000_P1_ND0_peak22,Space Research / EESS,1
+EDD_2023-03-11T14_58_01__scan_000_P1_ND0_peak23,Space Research / EESS,1
+EDD_2023-03-11T14_58_01__scan_000_P1_ND0_peak24,Space Research / EESS,1
+EDD_2023-03-11T14_58_01__scan_000_P1_ND0_peak25,Space Research / EESS,0
+EDD_2023-03-11T14_58_01__scan_000_P1_ND0_peak26,Space Research / EESS,1
+EDD_2023-03-11T14_58_01__scan_000_P1_ND0_peak27,Space Research / EESS,1
+EDD_2023-03-11T14_58_01__scan_000_P1_ND0_peak28,Space Research / EESS,2
+EDD_2023-03-11T14_58_01__scan_000_P1_ND0_peak29,Gap (no allocation),0
+EDD_2023-03-11T14_58_01__scan_000_P1_ND0_peak30,Gap (no allocation),1
+EDD_2023-03-11T14_58_01__scan_000_P1_ND0_peak31,IMT 2300 (4G/5G),1
+EDD_2023-03-11T14_58_01__scan_000_P1_ND0_peak32,IMT 2300 (4G/5G),0
+EDD_2023-03-11T14_58_01__scan_000_P1_ND0_peak33,IMT 2300 (4G/5G),1
+EDD_2023-03-11T14_58_01__scan_000_P1_ND0_peak34,IMT 2300 (4G/5G),0
+EDD_2023-03-11T14_58_01__scan_000_P1_ND0_peak35,IMT 2300 (4G/5G),0
+EDD_2023-03-11T14_58_01__scan_000_P1_ND0_peak36,IMT 2300 (4G/5G),1
+EDD_2023-03-11T14_58_01__scan_000_P1_ND0_peak37,IMT 2300 (4G/5G),1
+EDD_2023-03-11T14_58_01__scan_000_P1_ND0_peak38,IMT 2300 (4G/5G),0
+EDD_2023-03-11T14_58_01__scan_000_P1_ND0_peak39,IMT 2300 (4G/5G),2
+EDD_2023-03-11T14_58_01__scan_000_P1_ND0_peak40,IMT 2300 (4G/5G),0
+EDD_2023-03-11T14_58_01__scan_000_P1_ND0_peak41,IMT 2300 (4G/5G),0
+EDD_2023-03-11T14_58_01__scan_000_P1_ND0_peak42,IMT 2300 (4G/5G),2
+EDD_2023-03-11T14_58_01__scan_000_P1_ND0_peak43,IMT 2300 (4G/5G),2
+EDD_2023-03-11T14_58_01__scan_000_P1_ND0_peak44,IMT 2300 (4G/5G),0
+EDD_2023-03-11T14_58_01__scan_000_P1_ND0_peak45,IMT 2300 (4G/5G),1
+EDD_2023-03-11T14_58_01__scan_000_P1_ND0_peak46,Wi-Fi / Bluetooth (ISM),1
+EDD_2023-03-11T14_58_01__scan_000_P1_ND0_peak47,Wi-Fi / Bluetooth (ISM),1
+EDD_2023-03-11T14_58_01__scan_000_P1_ND0_peak48,Wi-Fi / Bluetooth (ISM),0
+EDD_2023-03-11T14_58_01__scan_000_P1_ND0_peak49,Wi-Fi / Bluetooth (ISM),0
+EDD_2023-03-11T14_58_01__scan_000_P1_ND0_peak50,Wi-Fi / Bluetooth (ISM),1
+EDD_2023-03-11T14_58_01__scan_000_P1_ND0_peak51,Wi-Fi / Bluetooth (ISM),1
+EDD_2023-03-11T14_58_01__scan_000_P1_ND0_peak52,Wi-Fi / Bluetooth (ISM),1
+EDD_2023-03-11T14_58_01__scan_000_P1_ND0_peak53,Wi-Fi / Bluetooth (ISM),1
+EDD_2023-03-11T14_58_01__scan_000_P1_ND0_peak54,Wi-Fi / Bluetooth (ISM),1
+EDD_2023-03-11T14_58_01__scan_000_P1_ND0_peak55,Wi-Fi / Bluetooth (ISM),0
+EDD_2023-03-11T14_58_01__scan_000_P1_ND0_peak56,Wi-Fi / Bluetooth (ISM),0
+EDD_2023-03-11T14_58_01__scan_000_P1_ND0_peak57,Wi-Fi / Bluetooth (ISM),0
+EDD_2023-03-11T14_58_01__scan_000_P1_ND0_peak58,Wi-Fi / Bluetooth (ISM),0
+EDD_2023-03-11T14_58_01__scan_000_P1_ND0_peak59,Wi-Fi / Bluetooth (ISM),0
+EDD_2023-03-11T14_58_01__scan_000_P1_ND0_peak60,Wi-Fi / Bluetooth (ISM),1
+EDD_2023-03-11T14_58_01__scan_000_P1_ND0_peak61,Wi-Fi / Bluetooth (ISM),1
+EDD_2023-03-11T14_58_01__scan_000_P1_ND0_peak62,Wi-Fi / Bluetooth (ISM),0
+EDD_2023-03-11T14_58_01__scan_000_P1_ND0_peak63,Gap (no allocation),0
+EDD_2023-03-11T14_58_01__scan_000_P1_ND0_peak64,Gap (no allocation),2
+EDD_2023-03-11T14_58_01__scan_000_P1_ND0_peak65,Gap (no allocation),1
+EDD_2023-03-11T14_58_01__scan_000_P1_ND0_peak66,Gap (no allocation),2
+EDD_2023-03-11T14_58_01__scan_000_P1_ND0_peak67,LTE / 5G (2600 band),1
+EDD_2023-03-11T14_58_01__scan_000_P1_ND0_peak68,LTE / 5G (2600 band),1
+EDD_2023-03-11T14_58_01__scan_000_P1_ND0_peak69,LTE / 5G (2600 band),1
+EDD_2023-03-11T14_58_01__scan_000_P1_ND0_peak70,LTE / 5G (2600 band),1
+EDD_2023-03-11T14_58_01__scan_000_P1_ND0_peak71,LTE / 5G (2600 band),1
+EDD_2023-03-11T14_58_01__scan_000_P1_ND0_peak72,LTE / 5G (2600 band),1
+EDD_2023-03-11T14_58_01__scan_000_P1_ND0_peak73,LTE / 5G (2600 band),1
+EDD_2023-03-11T14_58_01__scan_000_P1_ND0_peak74,LTE / 5G (2600 band),1
+EDD_2023-03-11T14_58_01__scan_000_P1_ND0_peak75,Air Traffic Radar,1
+EDD_2023-03-11T14_58_01__scan_000_P1_ND0_peak77,Air Traffic Radar,1
+EDD_2023-03-11T14_58_01__scan_000_P1_ND0_peak79,Air Traffic Radar,1
+EDD_2023-03-11T14_58_01__scan_001_P0_ND0_peak0,Gap (no allocation),2
+EDD_2023-03-11T14_58_01__scan_001_P0_ND0_peak1,Cellular GSM Downlink,1
+EDD_2023-03-11T14_58_01__scan_001_P0_ND0_peak2,Cellular GSM Downlink,0
+EDD_2023-03-11T14_58_01__scan_001_P0_ND0_peak3,Mobile Satellite,2
+EDD_2023-03-11T14_58_01__scan_001_P0_ND0_peak4,Mobile Satellite,3
+EDD_2023-03-11T14_58_01__scan_001_P0_ND0_peak5,Mobile Satellite,3
+EDD_2023-03-11T14_58_01__scan_001_P0_ND0_peak6,Mobile Satellite,1
+EDD_2023-03-11T14_58_01__scan_001_P0_ND0_peak7,Mobile Satellite,3
+EDD_2023-03-11T14_58_01__scan_001_P0_ND0_peak8,Mobile Satellite,3
+EDD_2023-03-11T14_58_01__scan_001_P0_ND0_peak9,Mobile Satellite,3
+EDD_2023-03-11T14_58_01__scan_001_P0_ND0_peak10,Mobile Satellite,3
+EDD_2023-03-11T14_58_01__scan_001_P0_ND0_peak11,UMTS Downlink,-1
+EDD_2023-03-11T14_58_01__scan_001_P0_ND0_peak12,UMTS Downlink,-1
+EDD_2023-03-11T14_58_01__scan_001_P0_ND0_peak13,UMTS Downlink,-1
+EDD_2023-03-11T14_58_01__scan_001_P0_ND0_peak14,Mobile Satellite,1
+EDD_2023-03-11T14_58_01__scan_001_P0_ND0_peak15,Mobile Satellite,0
+EDD_2023-03-11T14_58_01__scan_001_P0_ND0_peak16,Mobile Satellite,1
+EDD_2023-03-11T14_58_01__scan_001_P0_ND0_peak17,Mobile Satellite,2
+EDD_2023-03-11T14_58_01__scan_001_P0_ND0_peak18,Space Research / EESS,1
+EDD_2023-03-11T14_58_01__scan_001_P0_ND0_peak19,Space Research / EESS,1
+EDD_2023-03-11T14_58_01__scan_001_P0_ND0_peak20,Space Research / EESS,1
+EDD_2023-03-11T14_58_01__scan_001_P0_ND0_peak21,Space Research / EESS,1
+EDD_2023-03-11T14_58_01__scan_001_P0_ND0_peak22,Space Research / EESS,1
+EDD_2023-03-11T14_58_01__scan_001_P0_ND0_peak23,Space Research / EESS,1
+EDD_2023-03-11T14_58_01__scan_001_P0_ND0_peak24,Space Research / EESS,2
+EDD_2023-03-11T14_58_01__scan_001_P0_ND0_peak25,Space Research / EESS,2
+EDD_2023-03-11T14_58_01__scan_001_P0_ND0_peak26,Space Research / EESS,1
+EDD_2023-03-11T14_58_01__scan_001_P0_ND0_peak27,Space Research / EESS,2
+EDD_2023-03-11T14_58_01__scan_001_P0_ND0_peak28,Space Research / EESS,1
+EDD_2023-03-11T14_58_01__scan_001_P0_ND0_peak29,Space Research / EESS,1
+EDD_2023-03-11T14_58_01__scan_001_P0_ND0_peak30,Space Research / EESS,1
+EDD_2023-03-11T14_58_01__scan_001_P0_ND0_peak31,Space Research / EESS,0
+EDD_2023-03-11T14_58_01__scan_001_P0_ND0_peak32,Space Research / EESS,1
+EDD_2023-03-11T14_58_01__scan_001_P0_ND0_peak33,Space Research / EESS,1
+EDD_2023-03-11T14_58_01__scan_001_P0_ND0_peak34,Gap (no allocation),0
+EDD_2023-03-11T14_58_01__scan_001_P0_ND0_peak35,Gap (no allocation),0
+EDD_2023-03-11T14_58_01__scan_001_P0_ND0_peak36,Gap (no allocation),0
+EDD_2023-03-11T14_58_01__scan_001_P0_ND0_peak37,IMT 2300 (4G/5G),1
+EDD_2023-03-11T14_58_01__scan_001_P0_ND0_peak38,IMT 2300 (4G/5G),1
+EDD_2023-03-11T14_58_01__scan_001_P0_ND0_peak39,IMT 2300 (4G/5G),1
+EDD_2023-03-11T14_58_01__scan_001_P0_ND0_peak40,IMT 2300 (4G/5G),1
+EDD_2023-03-11T14_58_01__scan_001_P0_ND0_peak41,IMT 2300 (4G/5G),1
+EDD_2023-03-11T14_58_01__scan_001_P0_ND0_peak42,IMT 2300 (4G/5G),0
+EDD_2023-03-11T14_58_01__scan_001_P0_ND0_peak43,IMT 2300 (4G/5G),0
+EDD_2023-03-11T14_58_01__scan_001_P0_ND0_peak44,IMT 2300 (4G/5G),2
+EDD_2023-03-11T14_58_01__scan_001_P0_ND0_peak45,IMT 2300 (4G/5G),0
+EDD_2023-03-11T14_58_01__scan_001_P0_ND0_peak46,IMT 2300 (4G/5G),1
+EDD_2023-03-11T14_58_01__scan_001_P0_ND0_peak47,IMT 2300 (4G/5G),1
+EDD_2023-03-11T14_58_01__scan_001_P0_ND0_peak48,IMT 2300 (4G/5G),2
+EDD_2023-03-11T14_58_01__scan_001_P0_ND0_peak49,IMT 2300 (4G/5G),0
+EDD_2023-03-11T14_58_01__scan_001_P0_ND0_peak50,IMT 2300 (4G/5G),0
+EDD_2023-03-11T14_58_01__scan_001_P0_ND0_peak52,IMT 2300 (4G/5G),0
+EDD_2023-03-11T14_58_01__scan_001_P0_ND0_peak53,IMT 2300 (4G/5G),0
+EDD_2023-03-11T14_58_01__scan_001_P0_ND0_peak54,IMT 2300 (4G/5G),1
+EDD_2023-03-11T14_58_01__scan_001_P0_ND0_peak55,IMT 2300 (4G/5G),1
+EDD_2023-03-11T14_58_01__scan_001_P0_ND0_peak56,IMT 2300 (4G/5G),1
+EDD_2023-03-11T14_58_01__scan_001_P0_ND0_peak57,IMT 2300 (4G/5G),1
+EDD_2023-03-11T14_58_01__scan_001_P0_ND0_peak58,IMT 2300 (4G/5G),1
+EDD_2023-03-11T14_58_01__scan_001_P0_ND0_peak59,Wi-Fi / Bluetooth (ISM),1
+EDD_2023-03-11T14_58_01__scan_001_P0_ND0_peak60,Wi-Fi / Bluetooth (ISM),0
+EDD_2023-03-11T14_58_01__scan_001_P0_ND0_peak61,Wi-Fi / Bluetooth (ISM),0
+EDD_2023-03-11T14_58_01__scan_001_P0_ND0_peak62,Wi-Fi / Bluetooth (ISM),1
+EDD_2023-03-11T14_58_01__scan_001_P0_ND0_peak63,Wi-Fi / Bluetooth (ISM),0
+EDD_2023-03-11T14_58_01__scan_001_P0_ND0_peak64,Wi-Fi / Bluetooth (ISM),1
+EDD_2023-03-11T14_58_01__scan_001_P0_ND0_peak65,Wi-Fi / Bluetooth (ISM),0
+EDD_2023-03-11T14_58_01__scan_001_P0_ND0_peak66,Wi-Fi / Bluetooth (ISM),1
+EDD_2023-03-11T14_58_01__scan_001_P0_ND0_peak67,Wi-Fi / Bluetooth (ISM),0
+EDD_2023-03-11T14_58_01__scan_001_P0_ND0_peak68,Wi-Fi / Bluetooth (ISM),0
+EDD_2023-03-11T14_58_01__scan_001_P0_ND0_peak69,Wi-Fi / Bluetooth (ISM),1
+EDD_2023-03-11T14_58_01__scan_001_P0_ND0_peak70,Wi-Fi / Bluetooth (ISM),1
+EDD_2023-03-11T14_58_01__scan_001_P0_ND0_peak71,Wi-Fi / Bluetooth (ISM),0
+EDD_2023-03-11T14_58_01__scan_001_P0_ND0_peak72,Wi-Fi / Bluetooth (ISM),0
+EDD_2023-03-11T14_58_01__scan_001_P0_ND0_peak73,Wi-Fi / Bluetooth (ISM),0
+EDD_2023-03-11T14_58_01__scan_001_P0_ND0_peak74,Wi-Fi / Bluetooth (ISM),0
+EDD_2023-03-11T14_58_01__scan_001_P0_ND0_peak75,Wi-Fi / Bluetooth (ISM),0
+EDD_2023-03-11T14_58_01__scan_001_P0_ND0_peak76,Wi-Fi / Bluetooth (ISM),0
+EDD_2023-03-11T14_58_01__scan_001_P0_ND0_peak77,Wi-Fi / Bluetooth (ISM),0
+EDD_2023-03-11T14_58_01__scan_001_P0_ND0_peak78,Wi-Fi / Bluetooth (ISM),0
+EDD_2023-03-11T14_58_01__scan_001_P0_ND0_peak79,Wi-Fi / Bluetooth (ISM),0
+EDD_2023-03-11T14_58_01__scan_001_P0_ND0_peak80,Wi-Fi / Bluetooth (ISM),0
+EDD_2023-03-11T14_58_01__scan_001_P0_ND0_peak81,Gap (no allocation),2
+EDD_2023-03-11T14_58_01__scan_001_P0_ND0_peak82,Gap (no allocation),1
+EDD_2023-03-11T14_58_01__scan_001_P0_ND0_peak83,Gap (no allocation),2
+EDD_2023-03-11T14_58_01__scan_001_P0_ND0_peak84,LTE / 5G (2600 band),1
+EDD_2023-03-11T14_58_01__scan_001_P0_ND0_peak85,LTE / 5G (2600 band),1
+EDD_2023-03-11T14_58_01__scan_001_P0_ND0_peak86,LTE / 5G (2600 band),1
+EDD_2023-03-11T14_58_01__scan_001_P0_ND0_peak87,LTE / 5G (2600 band),1
+EDD_2023-03-11T14_58_01__scan_001_P0_ND0_peak88,LTE / 5G (2600 band),1
+EDD_2023-03-11T14_58_01__scan_001_P0_ND0_peak89,LTE / 5G (2600 band),1
+EDD_2023-03-11T14_58_01__scan_001_P0_ND0_peak90,LTE / 5G (2600 band),1
+EDD_2023-03-11T14_58_01__scan_001_P0_ND0_peak91,LTE / 5G (2600 band),1
+EDD_2023-03-11T14_58_01__scan_001_P0_ND0_peak92,LTE / 5G (2600 band),1
+EDD_2023-03-11T14_58_01__scan_001_P0_ND0_peak93,LTE / 5G (2600 band),1
+EDD_2023-03-11T14_58_01__scan_001_P0_ND0_peak94,LTE / 5G (2600 band),1
+EDD_2023-03-11T14_58_01__scan_001_P0_ND0_peak96,LTE / 5G (2600 band),1
+EDD_2023-03-11T14_58_01__scan_001_P0_ND0_peak97,LTE / 5G (2600 band),1
+EDD_2023-03-11T14_58_01__scan_001_P0_ND0_peak98,LTE / 5G (2600 band),1
+EDD_2023-03-11T14_58_01__scan_001_P0_ND0_peak99,LTE / 5G (2600 band),1
+EDD_2023-03-11T14_58_01__scan_001_P0_ND0_peak100,LTE / 5G (2600 band),1
+EDD_2023-03-11T14_58_01__scan_001_P0_ND0_peak101,LTE / 5G (2600 band),1
+EDD_2023-03-11T14_58_01__scan_001_P0_ND0_peak102,LTE / 5G (2600 band),0
+EDD_2023-03-11T14_58_01__scan_001_P0_ND0_peak103,LTE / 5G (2600 band),1
+EDD_2023-03-11T14_58_01__scan_001_P0_ND0_peak104,Gap (no allocation),0
+EDD_2023-03-11T14_58_01__scan_001_P0_ND0_peak105,Gap (no allocation),0
+EDD_2023-03-11T14_58_01__scan_001_P0_ND0_peak106,Air Traffic Radar,1
+EDD_2023-03-11T14_58_01__scan_001_P0_ND0_peak107,Air Traffic Radar,0
+EDD_2023-03-11T14_58_01__scan_001_P0_ND0_peak108,Air Traffic Radar,1
+EDD_2023-03-11T14_58_01__scan_001_P0_ND0_peak109,Air Traffic Radar,1
+EDD_2023-03-11T14_58_01__scan_001_P0_ND0_peak110,Air Traffic Radar,0
+EDD_2023-03-11T14_58_01__scan_001_P0_ND0_peak111,Air Traffic Radar,0
+EDD_2023-03-11T14_58_01__scan_001_P0_ND0_peak112,Air Traffic Radar,1
+EDD_2023-03-11T14_58_01__scan_001_P0_ND0_peak113,Air Traffic Radar,1
+EDD_2023-03-11T14_58_01__scan_001_P0_ND0_peak114,Air Traffic Radar,1
+EDD_2023-03-11T14_58_01__scan_001_P0_ND0_peak115,Air Traffic Radar,0
+EDD_2023-03-11T14_58_01__scan_001_P0_ND0_peak116,Air Traffic Radar,1
+EDD_2023-03-11T14_58_01__scan_001_P0_ND0_peak117,Air Traffic Radar,1
+EDD_2023-03-11T14_58_01__scan_001_P0_ND0_peak118,Air Traffic Radar,1
+EDD_2023-03-11T14_58_01__scan_001_P0_ND0_peak119,Air Traffic Radar,1
+EDD_2023-03-11T14_58_01__scan_001_P0_ND0_peak120,Air Traffic Radar,0
+EDD_2023-03-11T14_58_01__scan_001_P0_ND0_peak121,Air Traffic Radar,1
+EDD_2023-03-11T14_58_01__scan_001_P0_ND0_peak122,Air Traffic Radar,1
+EDD_2023-03-11T14_58_01__scan_001_P0_ND0_peak123,Air Traffic Radar,1
+EDD_2023-03-11T14_58_01__scan_001_P0_ND0_peak124,Air Traffic Radar,1
+EDD_2023-03-11T14_58_01__scan_001_P0_ND0_peak125,Air Traffic Radar,0
+EDD_2023-03-11T14_58_01__scan_001_P0_ND0_peak126,Air Traffic Radar,1
+EDD_2023-03-11T14_58_01__scan_001_P0_ND0_peak127,Air Traffic Radar,1
+EDD_2023-03-11T14_58_01__scan_001_P0_ND0_peak128,Air Traffic Radar,1
+EDD_2023-03-11T14_58_01__scan_001_P0_ND0_peak129,Air Traffic Radar,1
+EDD_2023-03-11T14_58_01__scan_001_P0_ND0_peak130,Air Traffic Radar,1
+EDD_2023-03-11T14_58_01__scan_001_P0_ND0_peak131,Air Traffic Radar,1
+EDD_2023-03-11T14_58_01__scan_001_P0_ND0_peak132,Air Traffic Radar,0
+EDD_2023-03-11T14_58_01__scan_001_P0_ND0_peak133,Air Traffic Radar,1
+EDD_2023-03-11T14_58_01__scan_001_P0_ND0_peak134,Air Traffic Radar,1
+EDD_2023-03-11T14_58_01__scan_001_P0_ND0_peak135,Air Traffic Radar,1
+EDD_2023-03-11T14_58_01__scan_001_P0_ND0_peak136,Air Traffic Radar,0
+EDD_2023-03-11T14_58_01__scan_001_P0_ND0_peak137,Air Traffic Radar,0
+EDD_2023-03-11T14_58_01__scan_001_P0_ND0_peak138,Air Traffic Radar,0
+EDD_2023-03-11T14_58_01__scan_001_P0_ND0_peak139,Air Traffic Radar,1
+EDD_2023-03-11T14_58_01__scan_001_P1_ND0_peak0,Cellular GSM Downlink,1
+EDD_2023-03-11T14_58_01__scan_001_P1_ND0_peak1,Cellular GSM Downlink,2
+EDD_2023-03-11T14_58_01__scan_001_P1_ND0_peak2,Cellular GSM Downlink,0
+EDD_2023-03-11T14_58_01__scan_001_P1_ND0_peak3,Cellular GSM Downlink,0
+EDD_2023-03-11T14_58_01__scan_001_P1_ND0_peak4,Cellular GSM Downlink,0
+EDD_2023-03-11T14_58_01__scan_001_P1_ND0_peak5,DECT Phones,-1
+EDD_2023-03-11T14_58_01__scan_001_P1_ND0_peak7,Mobile Satellite,2
+EDD_2023-03-11T14_58_01__scan_001_P1_ND0_peak8,UMTS Downlink,-1
+EDD_2023-03-11T14_58_01__scan_001_P1_ND0_peak9,UMTS Downlink,-1
+EDD_2023-03-11T14_58_01__scan_001_P1_ND0_peak10,UMTS Downlink,-1
+EDD_2023-03-11T14_58_01__scan_001_P1_ND0_peak11,UMTS Downlink,-1
+EDD_2023-03-11T14_58_01__scan_001_P1_ND0_peak12,Mobile Satellite,1
+EDD_2023-03-11T14_58_01__scan_001_P1_ND0_peak13,Mobile Satellite,3
+EDD_2023-03-11T14_58_01__scan_001_P1_ND0_peak14,Mobile Satellite,1
+EDD_2023-03-11T14_58_01__scan_001_P1_ND0_peak15,Mobile Satellite,2
+EDD_2023-03-11T14_58_01__scan_001_P1_ND0_peak16,Space Research / EESS,1
+EDD_2023-03-11T14_58_01__scan_001_P1_ND0_peak17,Space Research / EESS,1
+EDD_2023-03-11T14_58_01__scan_001_P1_ND0_peak18,Space Research / EESS,1
+EDD_2023-03-11T14_58_01__scan_001_P1_ND0_peak19,Space Research / EESS,1
+EDD_2023-03-11T14_58_01__scan_001_P1_ND0_peak20,Space Research / EESS,1
+EDD_2023-03-11T14_58_01__scan_001_P1_ND0_peak21,Space Research / EESS,1
+EDD_2023-03-11T14_58_01__scan_001_P1_ND0_peak22,Space Research / EESS,1
+EDD_2023-03-11T14_58_01__scan_001_P1_ND0_peak23,Space Research / EESS,1
+EDD_2023-03-11T14_58_01__scan_001_P1_ND0_peak24,Space Research / EESS,1
+EDD_2023-03-11T14_58_01__scan_001_P1_ND0_peak25,Gap (no allocation),0
+EDD_2023-03-11T14_58_01__scan_001_P1_ND0_peak26,Gap (no allocation),0
+EDD_2023-03-11T14_58_01__scan_001_P1_ND0_peak27,IMT 2300 (4G/5G),1
+EDD_2023-03-11T14_58_01__scan_001_P1_ND0_peak28,IMT 2300 (4G/5G),1
+EDD_2023-03-11T14_58_01__scan_001_P1_ND0_peak29,IMT 2300 (4G/5G),1
+EDD_2023-03-11T14_58_01__scan_001_P1_ND0_peak30,IMT 2300 (4G/5G),0
+EDD_2023-03-11T14_58_01__scan_001_P1_ND0_peak31,IMT 2300 (4G/5G),1
+EDD_2023-03-11T14_58_01__scan_001_P1_ND0_peak32,IMT 2300 (4G/5G),1
+EDD_2023-03-11T14_58_01__scan_001_P1_ND0_peak33,IMT 2300 (4G/5G),1
+EDD_2023-03-11T14_58_01__scan_001_P1_ND0_peak34,IMT 2300 (4G/5G),1
+EDD_2023-03-11T14_58_01__scan_001_P1_ND0_peak35,IMT 2300 (4G/5G),2
+EDD_2023-03-11T14_58_01__scan_001_P1_ND0_peak36,IMT 2300 (4G/5G),2
+EDD_2023-03-11T14_58_01__scan_001_P1_ND0_peak37,IMT 2300 (4G/5G),2
+EDD_2023-03-11T14_58_01__scan_001_P1_ND0_peak38,IMT 2300 (4G/5G),2
+EDD_2023-03-11T14_58_01__scan_001_P1_ND0_peak39,IMT 2300 (4G/5G),2
+EDD_2023-03-11T14_58_01__scan_001_P1_ND0_peak40,IMT 2300 (4G/5G),0
+EDD_2023-03-11T14_58_01__scan_001_P1_ND0_peak41,IMT 2300 (4G/5G),2
+EDD_2023-03-11T14_58_01__scan_001_P1_ND0_peak42,IMT 2300 (4G/5G),2
+EDD_2023-03-11T14_58_01__scan_001_P1_ND0_peak43,IMT 2300 (4G/5G),0
+EDD_2023-03-11T14_58_01__scan_001_P1_ND0_peak44,IMT 2300 (4G/5G),1
+EDD_2023-03-11T14_58_01__scan_001_P1_ND0_peak45,Wi-Fi / Bluetooth (ISM),1
+EDD_2023-03-11T14_58_01__scan_001_P1_ND0_peak46,Wi-Fi / Bluetooth (ISM),1
+EDD_2023-03-11T14_58_01__scan_001_P1_ND0_peak47,Wi-Fi / Bluetooth (ISM),1
+EDD_2023-03-11T14_58_01__scan_001_P1_ND0_peak48,Wi-Fi / Bluetooth (ISM),1
+EDD_2023-03-11T14_58_01__scan_001_P1_ND0_peak49,Wi-Fi / Bluetooth (ISM),0
+EDD_2023-03-11T14_58_01__scan_001_P1_ND0_peak50,Wi-Fi / Bluetooth (ISM),0
+EDD_2023-03-11T14_58_01__scan_001_P1_ND0_peak51,Wi-Fi / Bluetooth (ISM),0
+EDD_2023-03-11T14_58_01__scan_001_P1_ND0_peak52,Wi-Fi / Bluetooth (ISM),1
+EDD_2023-03-11T14_58_01__scan_001_P1_ND0_peak53,Wi-Fi / Bluetooth (ISM),0
+EDD_2023-03-11T14_58_01__scan_001_P1_ND0_peak54,Wi-Fi / Bluetooth (ISM),1
+EDD_2023-03-11T14_58_01__scan_001_P1_ND0_peak55,Wi-Fi / Bluetooth (ISM),1
+EDD_2023-03-11T14_58_01__scan_001_P1_ND0_peak56,Wi-Fi / Bluetooth (ISM),1
+EDD_2023-03-11T14_58_01__scan_001_P1_ND0_peak57,Wi-Fi / Bluetooth (ISM),1
+EDD_2023-03-11T14_58_01__scan_001_P1_ND0_peak58,Wi-Fi / Bluetooth (ISM),1
+EDD_2023-03-11T14_58_01__scan_001_P1_ND0_peak59,Wi-Fi / Bluetooth (ISM),1
+EDD_2023-03-11T14_58_01__scan_001_P1_ND0_peak60,Gap (no allocation),2
+EDD_2023-03-11T14_58_01__scan_001_P1_ND0_peak61,Gap (no allocation),1
+EDD_2023-03-11T14_58_01__scan_001_P1_ND0_peak62,Gap (no allocation),1
+EDD_2023-03-11T14_58_01__scan_001_P1_ND0_peak63,Gap (no allocation),1
+EDD_2023-03-11T14_58_01__scan_001_P1_ND0_peak64,LTE / 5G (2600 band),2
+EDD_2023-03-11T14_58_01__scan_001_P1_ND0_peak65,LTE / 5G (2600 band),1
+EDD_2023-03-11T14_58_01__scan_001_P1_ND0_peak66,LTE / 5G (2600 band),1
+EDD_2023-03-11T14_58_01__scan_001_P1_ND0_peak67,LTE / 5G (2600 band),1
+EDD_2023-03-11T14_58_01__scan_001_P1_ND0_peak69,LTE / 5G (2600 band),1
+EDD_2023-03-11T14_58_01__scan_001_P1_ND0_peak70,LTE / 5G (2600 band),1
+EDD_2023-03-11T14_58_01__scan_001_P1_ND0_peak71,LTE / 5G (2600 band),1
+EDD_2023-03-11T14_58_01__scan_001_P1_ND0_peak72,LTE / 5G (2600 band),1
+EDD_2023-03-11T14_58_01__scan_001_P1_ND0_peak73,LTE / 5G (2600 band),1
+EDD_2023-03-11T14_58_01__scan_001_P1_ND0_peak74,Air Traffic Radar,0
+EDD_2023-03-11T14_58_01__scan_001_P1_ND0_peak75,Air Traffic Radar,1
+EDD_2023-03-11T14_58_01__scan_001_P1_ND0_peak76,Air Traffic Radar,0
+EDD_2023-03-11T14_58_01__scan_001_P1_ND0_peak77,Air Traffic Radar,1
+EDD_2023-03-11T14_58_01__scan_001_P1_ND0_peak78,Air Traffic Radar,1
+EDD_2023-03-11T14_58_01__scan_001_P1_ND0_peak79,Air Traffic Radar,1
+EDD_2023-03-11T14_58_01__scan_001_P1_ND0_peak80,Air Traffic Radar,0
+EDD_2023-03-11T14_58_01__scan_001_P1_ND0_peak81,Air Traffic Radar,0
+EDD_2023-08-07T15_07_54__scan_000_P1_ND0_peak0,Cellular GSM Downlink,1
+EDD_2023-08-07T15_07_54__scan_000_P1_ND0_peak1,Cellular GSM Downlink,0
+EDD_2023-08-07T15_07_54__scan_000_P1_ND0_peak2,DECT Phones,-1
+EDD_2023-08-07T15_07_54__scan_000_P1_ND0_peak3,Mobile Satellite,2
+EDD_2023-08-07T15_07_54__scan_000_P1_ND0_peak4,Mobile Satellite,1
+EDD_2023-08-07T15_07_54__scan_000_P1_ND0_peak5,Mobile Satellite,1
+EDD_2023-08-07T15_07_54__scan_000_P1_ND0_peak6,Space Research / EESS,2
+EDD_2023-08-07T15_07_54__scan_000_P1_ND0_peak7,Space Research / EESS,1
+EDD_2023-08-07T15_07_54__scan_000_P1_ND0_peak8,Space Research / EESS,1
+EDD_2023-08-07T15_07_54__scan_000_P1_ND0_peak9,IMT 2300 (4G/5G),2
+EDD_2023-08-07T15_07_54__scan_000_P1_ND0_peak10,IMT 2300 (4G/5G),2
+EDD_2023-08-07T15_07_54__scan_000_P1_ND0_peak11,IMT 2300 (4G/5G),2
+EDD_2023-08-07T15_07_54__scan_000_P1_ND0_peak12,Wi-Fi / Bluetooth (ISM),1
+EDD_2023-08-07T15_07_54__scan_000_P1_ND0_peak13,Gap (no allocation),2
+EDD_2023-08-07T15_07_54__scan_000_P1_ND0_peak14,Gap (no allocation),1
+EDD_2023-08-07T15_07_54__scan_000_P1_ND0_peak15,LTE / 5G (2600 band),1
+EDD_2023-08-07T15_07_54__scan_001_P0_ND0_peak0,Cellular GSM Downlink,1
+EDD_2023-08-07T15_07_54__scan_001_P0_ND0_peak1,Cellular GSM Downlink,0
+EDD_2023-08-07T15_07_54__scan_001_P0_ND0_peak2,Mobile Satellite,2
+EDD_2023-08-07T15_07_54__scan_001_P0_ND0_peak3,Mobile Satellite,3
+EDD_2023-08-07T15_07_54__scan_001_P0_ND0_peak4,Mobile Satellite,3
+EDD_2023-08-07T15_07_54__scan_001_P0_ND0_peak5,Mobile Satellite,3
+EDD_2023-08-07T15_07_54__scan_001_P0_ND0_peak6,Mobile Satellite,3
+EDD_2023-08-07T15_07_54__scan_001_P0_ND0_peak7,Mobile Satellite,3
+EDD_2023-08-07T15_07_54__scan_001_P0_ND0_peak8,Mobile Satellite,1
+EDD_2023-08-07T15_07_54__scan_001_P0_ND0_peak9,Mobile Satellite,1
+EDD_2023-08-07T15_07_54__scan_001_P0_ND0_peak10,Space Research / EESS,2
+EDD_2023-08-07T15_07_54__scan_001_P0_ND0_peak11,Space Research / EESS,1
+EDD_2023-08-07T15_07_54__scan_001_P0_ND0_peak12,Space Research / EESS,1
+EDD_2023-08-07T15_07_54__scan_001_P0_ND0_peak13,Space Research / EESS,0
+EDD_2023-08-07T15_07_54__scan_001_P0_ND0_peak14,Space Research / EESS,2
+EDD_2023-08-07T15_07_54__scan_001_P0_ND0_peak15,Space Research / EESS,2
+EDD_2023-08-07T15_07_54__scan_001_P0_ND0_peak16,Space Research / EESS,0
+EDD_2023-08-07T15_07_54__scan_001_P0_ND0_peak17,Space Research / EESS,1
+EDD_2023-08-07T15_07_54__scan_001_P0_ND0_peak18,Space Research / EESS,1
+EDD_2023-08-07T15_07_54__scan_001_P0_ND0_peak19,Space Research / EESS,1
+EDD_2023-08-07T15_07_54__scan_001_P0_ND0_peak20,Space Research / EESS,1
+EDD_2023-08-07T15_07_54__scan_001_P0_ND0_peak21,Gap (no allocation),0
+EDD_2023-08-07T15_07_54__scan_001_P0_ND0_peak22,IMT 2300 (4G/5G),1
+EDD_2023-08-07T15_07_54__scan_001_P0_ND0_peak23,IMT 2300 (4G/5G),0
+EDD_2023-08-07T15_07_54__scan_001_P0_ND0_peak24,IMT 2300 (4G/5G),1
+EDD_2023-08-07T15_07_54__scan_001_P0_ND0_peak26,IMT 2300 (4G/5G),2
+EDD_2023-08-07T15_07_54__scan_001_P0_ND0_peak27,IMT 2300 (4G/5G),1
+EDD_2023-08-07T15_07_54__scan_001_P0_ND0_peak28,IMT 2300 (4G/5G),2
+EDD_2023-08-07T15_07_54__scan_001_P0_ND0_peak29,IMT 2300 (4G/5G),0
+EDD_2023-08-07T15_07_54__scan_001_P0_ND0_peak30,IMT 2300 (4G/5G),0
+EDD_2023-08-07T15_07_54__scan_001_P0_ND0_peak31,IMT 2300 (4G/5G),1
+EDD_2023-08-07T15_07_54__scan_001_P0_ND0_peak32,IMT 2300 (4G/5G),1
+EDD_2023-08-07T15_07_54__scan_001_P0_ND0_peak33,IMT 2300 (4G/5G),1
+EDD_2023-08-07T15_07_54__scan_001_P0_ND0_peak34,Wi-Fi / Bluetooth (ISM),1
+EDD_2023-08-07T15_07_54__scan_001_P0_ND0_peak35,Wi-Fi / Bluetooth (ISM),1
+EDD_2023-08-07T15_07_54__scan_001_P0_ND0_peak36,Wi-Fi / Bluetooth (ISM),1
+EDD_2023-08-07T15_07_54__scan_001_P0_ND0_peak37,Wi-Fi / Bluetooth (ISM),0
+EDD_2023-08-07T15_07_54__scan_001_P0_ND0_peak38,Wi-Fi / Bluetooth (ISM),0
+EDD_2023-08-07T15_07_54__scan_001_P0_ND0_peak39,Wi-Fi / Bluetooth (ISM),1
+EDD_2023-08-07T15_07_54__scan_001_P0_ND0_peak40,Wi-Fi / Bluetooth (ISM),1
+EDD_2023-08-07T15_07_54__scan_001_P0_ND0_peak41,Wi-Fi / Bluetooth (ISM),0
+EDD_2023-08-07T15_07_54__scan_001_P0_ND0_peak42,Wi-Fi / Bluetooth (ISM),0
+EDD_2023-08-07T15_07_54__scan_001_P0_ND0_peak43,Wi-Fi / Bluetooth (ISM),1
+EDD_2023-08-07T15_07_54__scan_001_P0_ND0_peak44,Wi-Fi / Bluetooth (ISM),1
+EDD_2023-08-07T15_07_54__scan_001_P0_ND0_peak45,Wi-Fi / Bluetooth (ISM),1
+EDD_2023-08-07T15_07_54__scan_001_P0_ND0_peak46,Wi-Fi / Bluetooth (ISM),1
+EDD_2023-08-07T15_07_54__scan_001_P0_ND0_peak47,Wi-Fi / Bluetooth (ISM),1
+EDD_2023-08-07T15_07_54__scan_001_P0_ND0_peak48,Wi-Fi / Bluetooth (ISM),0
+EDD_2023-08-07T15_07_54__scan_001_P0_ND0_peak49,Gap (no allocation),2
+EDD_2023-08-07T15_07_54__scan_001_P0_ND0_peak50,Gap (no allocation),1
+EDD_2023-08-07T15_07_54__scan_001_P0_ND0_peak51,Gap (no allocation),1
+EDD_2023-08-07T15_07_54__scan_001_P0_ND0_peak52,LTE / 5G (2600 band),1
+EDD_2023-08-07T15_07_54__scan_001_P0_ND0_peak53,LTE / 5G (2600 band),1
+EDD_2023-08-07T15_07_54__scan_001_P0_ND0_peak54,LTE / 5G (2600 band),1
+EDD_2023-08-07T15_07_54__scan_001_P0_ND0_peak55,LTE / 5G (2600 band),1
+EDD_2023-08-07T15_07_54__scan_001_P0_ND0_peak56,LTE / 5G (2600 band),1
+EDD_2023-08-07T15_07_54__scan_001_P0_ND0_peak57,LTE / 5G (2600 band),1
+EDD_2023-08-07T15_07_54__scan_001_P0_ND0_peak58,LTE / 5G (2600 band),1
+EDD_2023-08-07T15_07_54__scan_001_P0_ND0_peak59,LTE / 5G (2600 band),1
+EDD_2023-08-07T15_07_54__scan_001_P0_ND0_peak60,LTE / 5G (2600 band),1
+EDD_2023-08-07T15_07_54__scan_001_P0_ND0_peak61,LTE / 5G (2600 band),1
+EDD_2023-08-07T15_07_54__scan_001_P0_ND0_peak62,LTE / 5G (2600 band),1
+EDD_2023-08-07T15_07_54__scan_001_P0_ND0_peak63,LTE / 5G (2600 band),1
+EDD_2023-08-07T15_07_54__scan_001_P0_ND0_peak64,Gap (no allocation),0
+EDD_2023-08-07T15_07_54__scan_001_P0_ND0_peak65,Air Traffic Radar,1
+EDD_2023-08-07T15_07_54__scan_001_P0_ND0_peak66,Air Traffic Radar,1
+EDD_2023-08-07T15_07_54__scan_001_P0_ND0_peak67,Air Traffic Radar,1
+EDD_2023-08-07T15_07_54__scan_001_P0_ND0_peak68,Air Traffic Radar,0
+EDD_2023-08-07T15_07_54__scan_001_P0_ND0_peak69,Air Traffic Radar,0
+EDD_2023-08-07T15_07_54__scan_001_P0_ND0_peak70,Air Traffic Radar,0
+EDD_2023-08-07T15_07_54__scan_001_P0_ND0_peak71,Air Traffic Radar,1
+EDD_2023-08-07T15_07_54__scan_001_P0_ND0_peak72,Air Traffic Radar,0
+EDD_2023-08-07T15_07_54__scan_001_P0_ND0_peak73,Air Traffic Radar,1
+EDD_2023-08-07T15_07_54__scan_001_P0_ND0_peak74,Air Traffic Radar,1
+EDD_2023-08-07T15_07_54__scan_001_P0_ND0_peak75,Air Traffic Radar,0
+EDD_2023-08-07T15_07_54__scan_001_P0_ND0_peak76,Air Traffic Radar,0
+EDD_2023-08-07T15_07_54__scan_001_P0_ND0_peak77,Air Traffic Radar,1
+EDD_2023-08-07T15_07_54__scan_001_P0_ND0_peak78,Air Traffic Radar,1
+EDD_2023-08-07T15_07_54__scan_001_P0_ND0_peak79,Air Traffic Radar,1
+EDD_2023-08-07T15_07_54__scan_001_P0_ND0_peak80,Air Traffic Radar,1
+EDD_2023-08-07T15_07_54__scan_001_P0_ND0_peak81,Air Traffic Radar,0
+EDD_2023-08-07T15_07_54__scan_001_P0_ND0_peak82,Air Traffic Radar,1
+EDD_2023-08-07T15_07_54__scan_001_P0_ND0_peak83,Air Traffic Radar,1
+EDD_2023-08-07T15_07_54__scan_001_P0_ND0_peak84,Air Traffic Radar,1
+EDD_2023-08-07T15_07_54__scan_001_P0_ND0_peak85,Air Traffic Radar,0
+EDD_2023-08-07T15_07_54__scan_001_P0_ND0_peak86,Air Traffic Radar,1
+EDD_2023-08-07T15_07_54__scan_001_P0_ND0_peak87,Air Traffic Radar,1
+EDD_2023-08-07T15_07_54__scan_001_P0_ND0_peak88,Air Traffic Radar,1
+EDD_2023-08-07T15_07_54__scan_001_P0_ND0_peak89,Air Traffic Radar,0
+EDD_2023-08-07T15_07_54__scan_001_P0_ND0_peak90,Air Traffic Radar,1
+EDD_2023-08-07T15_07_54__scan_001_P0_ND0_peak91,Air Traffic Radar,1
+EDD_2023-08-07T15_07_54__scan_001_P0_ND0_peak92,Air Traffic Radar,0
+EDD_2023-08-07T15_07_54__scan_001_P0_ND0_peak93,Air Traffic Radar,1
+EDD_2023-08-07T15_07_54__scan_001_P0_ND0_peak94,Air Traffic Radar,0
+EDD_2023-08-07T15_07_54__scan_001_P0_ND0_peak95,Air Traffic Radar,1
+EDD_2023-08-07T15_07_54__scan_001_P0_ND0_peak96,Air Traffic Radar,0
+EDD_2023-08-07T15_07_54__scan_001_P1_ND0_peak0,Cellular GSM Downlink,1
+EDD_2023-08-07T15_07_54__scan_001_P1_ND0_peak1,Cellular GSM Downlink,0
+EDD_2023-08-07T15_07_54__scan_001_P1_ND0_peak2,DECT Phones,-1
+EDD_2023-08-07T15_07_54__scan_001_P1_ND0_peak3,Mobile Satellite,2
+EDD_2023-08-07T15_07_54__scan_001_P1_ND0_peak4,Mobile Satellite,1
+EDD_2023-08-07T15_07_54__scan_001_P1_ND0_peak5,Mobile Satellite,3
+EDD_2023-08-07T15_07_54__scan_001_P1_ND0_peak6,Mobile Satellite,1
+EDD_2023-08-07T15_07_54__scan_001_P1_ND0_peak7,Space Research / EESS,2
+EDD_2023-08-07T15_07_54__scan_001_P1_ND0_peak8,Space Research / EESS,0
+EDD_2023-08-07T15_07_54__scan_001_P1_ND0_peak9,Space Research / EESS,2
+EDD_2023-08-07T15_07_54__scan_001_P1_ND0_peak10,Space Research / EESS,1
+EDD_2023-08-07T15_07_54__scan_001_P1_ND0_peak11,IMT 2300 (4G/5G),1
+EDD_2023-08-07T15_07_54__scan_001_P1_ND0_peak12,IMT 2300 (4G/5G),1
+EDD_2023-08-07T15_07_54__scan_001_P1_ND0_peak13,IMT 2300 (4G/5G),2
+EDD_2023-08-07T15_07_54__scan_001_P1_ND0_peak14,IMT 2300 (4G/5G),2
+EDD_2023-08-07T15_07_54__scan_001_P1_ND0_peak15,IMT 2300 (4G/5G),2
+EDD_2023-08-07T15_07_54__scan_001_P1_ND0_peak16,IMT 2300 (4G/5G),2
+EDD_2023-08-07T15_07_54__scan_001_P1_ND0_peak17,IMT 2300 (4G/5G),1
+EDD_2023-08-07T15_07_54__scan_001_P1_ND0_peak18,Gap (no allocation),1
+EDD_2023-08-07T15_07_54__scan_001_P1_ND0_peak19,Gap (no allocation),2
+EDD_2023-08-07T15_07_54__scan_001_P1_ND0_peak20,Gap (no allocation),1
+EDD_2023-08-07T15_07_54__scan_001_P1_ND0_peak21,LTE / 5G (2600 band),1
+EDD_2023-08-07T15_07_54__scan_001_P1_ND0_peak22,LTE / 5G (2600 band),1
+EDD_2023-08-07T15_07_54__scan_001_P1_ND0_peak23,Air Traffic Radar,0

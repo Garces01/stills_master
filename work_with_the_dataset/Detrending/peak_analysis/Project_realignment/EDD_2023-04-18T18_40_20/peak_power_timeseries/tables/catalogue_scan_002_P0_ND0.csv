@@ -1,0 +1,7 @@
+scan,feature_id,feature_key,detection_level,service,f_ref_khz,start_index,end_index,window_source,n_overlapping_peaks
+scan_002_P0_ND0,scan_002_P0_ND0_high0,EDD_2023-04-18T18_40_20__scan_002_P0_ND0_high0,high,Cellular GSM Downlink,1819734.5733642578,899,63876,detect_peaks on time-mean residual,5
+scan_002_P0_ND0,scan_002_P0_ND0_high1,EDD_2023-04-18T18_40_20__scan_002_P0_ND0_high1,high,Mobile Satellite,2002943.0389404297,899,63876,detect_peaks on time-mean residual,5
+scan_002_P0_ND0,scan_002_P0_ND0_high2,EDD_2023-04-18T18_40_20__scan_002_P0_ND0_high2,high,Space Research / EESS,2200090.4083251953,899,63876,detect_peaks on time-mean residual,5
+scan_002_P0_ND0,scan_002_P0_ND0_high3,EDD_2023-04-18T18_40_20__scan_002_P0_ND0_high3,high,IMT 2300 (4G/5G),2363004.684448242,899,63876,detect_peaks on time-mean residual,5
+scan_002_P0_ND0,scan_002_P0_ND0_high4,EDD_2023-04-18T18_40_20__scan_002_P0_ND0_high4,high,Gap: ISM to LTE 2600,2492006.301879883,899,63876,detect_peaks on time-mean residual,5
+scan_002_P0_ND0,scan_002_P0_ND0_high5,EDD_2023-04-18T18_40_20__scan_002_P0_ND0_high5,high,LTE / 5G (2600 band),2624986.6485595703,899,63876,detect_peaks on time-mean residual,5

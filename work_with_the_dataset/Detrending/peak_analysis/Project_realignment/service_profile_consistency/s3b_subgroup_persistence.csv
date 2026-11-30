@@ -1,0 +1,4 @@
+lag,size,mean
+5 months (Mar vs Aug),39,0.7948717948717948
+minutes (scan 000 vs 001),37,0.8918918918918919
+simultaneous (other pol.),16,0.9375

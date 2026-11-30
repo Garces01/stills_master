@@ -6,8 +6,8 @@ Figures for the temporal and spectral variability analysis
 saving is left to the caller (``save_figure``).
 
 Conventions: time in seconds since the first spectrum, frequency in MHz on
-axes (kHz in tables), power in linear spectrometer counts.  The Taurus A
-continuum transit is shaded grey on every time axis so that instrument-driven
+axes (kHz in tables), power in linear spectrometer counts.  The transit of
+the observed continuum source (``TRANSIT_LABEL``) is shaded grey on every time axis so that instrument-driven
 changes in sensitivity are never mistaken for changes in the emitter.
 """
 
@@ -48,13 +48,25 @@ def save_figure(fig, directory: str, name: str, formats=('png', 'pdf')):
         fig.savefig(os.path.join(directory, f'{name}.{fmt}'), bbox_inches='tight')
 
 
+TRANSIT_LABEL = 'Taurus A transit'   # legend label; set_transit_label() changes it per observation
+
+
+def set_transit_label(label: str) -> None:
+    """Name of the transit in the legends, e.g. '3C138 transit' (each observation saw another source)."""
+    global TRANSIT_LABEL
+    TRANSIT_LABEL = label
+
+
 def shade_transit(ax, t, in_transit, label=True):
-    """Grey band where the continuum source is in the beam (higher system noise)."""
+    """Grey band where the continuum source is in the beam (higher system noise).
+
+    ``label``: True = TRANSIT_LABEL in the legend, False = no legend entry, or a string.
+    """
     s, e = find_runs(np.asarray(in_transit, bool))
     dt = np.median(np.diff(t)) if len(t) > 1 else 0
     for k, (a, b) in enumerate(zip(s, e)):
         ax.axvspan(t[a] - dt / 2, t[b] + dt / 2, color=TRANSIT_COLOUR, alpha=0.6, lw=0, zorder=0,
-                   label='Tau A transit' if (label and k == 0) else None)
+                   label=(label if isinstance(label, str) else TRANSIT_LABEL) if (label and k == 0) else None)
 
 
 def _maxpool(x, k):

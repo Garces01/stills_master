@@ -162,3 +162,9 @@ yarn-error.log*
 *.npy
 *.npy
 *.npy
+
+# generated outputs, rebuilt by unified_catalogue.py / peak_power_timeseries.py
+*.npz
+**/unified_catalogue/tables/power_timeseries_*.csv
+**/unified_catalogue/tables/metrics_per_spectrum_*.csv
+**/peak_power_timeseries/tables/power_timeseries_*.csv

@@ -1,0 +1,7 @@
+scan,feature_id,feature_key,detection_level,service,f_ref_khz,start_index,end_index,window_source,n_overlapping_peaks
+scan_002_P1_ND0,scan_002_P1_ND0_high0,EDD_2023-04-18T18_40_20__scan_002_P1_ND0_high0,high,Cellular GSM Downlink,1819734.5733642578,708,1406,detect_peaks on time-mean residual,1
+scan_002_P1_ND0,scan_002_P1_ND0_high1,EDD_2023-04-18T18_40_20__scan_002_P1_ND0_high1,high,Cellular GSM Downlink,1821870.8038330078,708,1406,detect_peaks on time-mean residual,1
+scan_002_P1_ND0,scan_002_P1_ND0_high2,EDD_2023-04-18T18_40_20__scan_002_P1_ND0_high2,high,Mobile Satellite,2002943.0389404297,7709,8002,detect_peaks on time-mean residual,0
+scan_002_P1_ND0,scan_002_P1_ND0_high3,EDD_2023-04-18T18_40_20__scan_002_P1_ND0_high3,high,Space Research / EESS,2200090.4083251953,8102,63876,detect_peaks on time-mean residual,1
+scan_002_P1_ND0,scan_002_P1_ND0_high4,EDD_2023-04-18T18_40_20__scan_002_P1_ND0_high4,high,Gap: ISM to LTE 2600,2492006.301879883,8102,63876,detect_peaks on time-mean residual,1
+scan_002_P1_ND0,scan_002_P1_ND0_low5,EDD_2023-04-18T18_40_20__scan_002_P1_ND0_low5,low,Gap: GSM DL to GSM UL,1792871.4752197266,0,555,detect_peaks on time-mean residual,0
