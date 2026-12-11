@@ -1,0 +1,20 @@
+interval,2023-03-11,2023-04-18,2023-07-14,2023-08-07
+Gap: GSM DL to GSM UL,0,0,0–12,0
+Cellular GSM Downlink,100,100,100,100
+DECT Phones,0,0–11,0–12,0
+Gap: DECT to UMTS UL,0,0,0,0
+UMTS Uplink,0,0,0–3,0
+Gap: UMTS UL to MSS,0,0,0,0
+Mobile Satellite,100,100,100,100
+UMTS Downlink,19–100,0,100,0
+Space Research / EESS,18–87,100,100,100
+Gap: EESS to IMT-2300,0,0,0,0
+IMT 2300 (4G/5G),84–97,100,100,100
+Wi-Fi / Bluetooth (ISM),0,0,0,0
+Gap: ISM to LTE 2600,89–100,66–97,85–100,23–96
+LTE / 5G (2600 band),6–72,26–100,12–100,7–68
+Gap: LTE 2600 to Radar,0,0,0,0
+Air Traffic Radar,0–8,0–5,0–9,0–7
+Weather Radar,0,0–1,0–1,0
+Microwave Backhaul,6–15,6–13,3–28,8–26
+5G NR (n78),53–88,100,100,100

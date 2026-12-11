@@ -1,0 +1,14 @@
+band,narrow_peaks,on_broad,pct_on_broad
+Mobile Satellite,436.0,199.0,45.64
+UMTS Downlink,310.0,301.0,97.1
+Space Research / EESS,265.0,71.0,26.79
+Cellular GSM Downlink,109.0,32.0,29.36
+5G NR (n78),53.0,0.0,0.0
+UMTS Uplink,27.0,0.0,0.0
+Gap: ISM to LTE 2600,20.0,16.0,80.0
+LTE / 5G (2600 band),17.0,0.0,0.0
+IMT 2300 (4G/5G),16.0,16.0,100.0
+DECT Phones,15.0,0.0,0.0
+Gap: GSM DL to GSM UL,9.0,0.0,0.0
+Microwave Backhaul,1.0,0.0,0.0
+all services,1278.0,635.0,49.69

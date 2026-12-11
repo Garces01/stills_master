@@ -1,0 +1,81 @@
+# ─────────────────────────────────────────────────────────────────────────────
+# RFI pipeline: every setting of the analysis, in one place.
+#
+# The sections follow the methodology chapter (and the notebooks 01-05).
+# Change a value here, then re-run the pipeline from the step it belongs to
+# (see README.md, "Changing a step").  A copy of this file is written next to
+# the results of every run (results/<observation>/config_used.yaml).
+# ─────────────────────────────────────────────────────────────────────────────
+
+paths:
+  data_dir: /home/chavango/Master/DATA/SKAMPI_data   # raw EDD .hdf5 files
+  results_dir: results                               # relative to this folder
+
+# ── 1. Data selection ────────────────────────────────────────────────────────
+data:
+  observations:                  # analysed observations (07-22 and 08-09 excluded)
+    - EDD_2023-03-11T14_58_01
+    - EDD_2023-04-18T18_40_20
+    - EDD_2023-07-14T07_22_49
+    - EDD_2023-08-07T15_07_54
+  scans: ['000', '001']          # 000 = azimuth cross scan, 001 = elevation cross scan (nod scans excluded)
+  noise_diode: ND0               # noise diode off
+  row_start: 30                  # spectra discarded at the start (antenna settling)
+  chan_start: 1600               # first channel kept
+  chan_stop: -60                 # channels dropped at the top of the band
+  nominal_cadence_s: 0.153       # used only if timestamps are missing
+  gap_factor: 1.5                # dt > gap_factor x median(dt) is a data gap
+  transit_threshold: 0.05        # in transit when broadband level > (1 + x) x off-source level
+
+# ── 2. Baseline estimation and detrending ───────────────────────────────────
+baseline:
+  method: asls                   # any pybaselines method: asls, arpls, airpls, snip, ...
+  kwargs: {lam: 1.0e+8, p: 0.02} # AsLS smoothness (lambda) and asymmetry (p)
+  scale_channels: 61             # running median separating broad / narrow components (1.63 MHz)
+  edge_guard: 30                 # features within this many channels of the band edges are dropped
+  low_noise_ratio: 0.2           # noise < 20 % of the band median (roll-off): low reliability
+
+# ── 3. Statistical thresholding and peak identification ─────────────────────
+detection:
+  narrow_block: 1024             # noise blocks of the narrow component [channels]
+  broad_block: 4096              # noise blocks of the broad component [channels]
+  cont_window: 2001              # running median removing the baseline of the broad time mean
+  k_mean: 5.0                    # route M threshold [sigma of the time mean]
+  z_hit: 5.0                     # route O per-spectrum threshold [sigma]
+  min_run: 2                     # route O: consecutive spectra above z_hit (0.31 s)
+  narrow_filters: [1, 7]         # route O matched filters on the narrow component [channels]
+  alpha_occ: 0.01                # route O family-wise false-alarm probability per scan
+  gap_merge: 3                   # candidate channels closer than this are one run
+
+# ── 4. Peak isolation and boundary estimation ───────────────────────────────
+isolation:
+  edge_sigma: 1.0                # support ends where the profile falls to 1 sigma
+  prom_sigma: 3.0                # two emitters: valley at least 3 sigma deep ...
+  valley_frac: 0.5               # ... and below half of the weaker maximum
+  max_half_mhz: 15.0             # cap on the half-width of a support
+  min_channels: 3                # minimum window width
+  refine_min_snr_mean: 5.0       # never-active peak refined on the scan mean only if > 5 sigma there
+  unresolved_channels: 2         # FWHM of the mean active spectrum < 2 channels: unresolved
+
+# ── 5. Temporal occupancy (per-spectrum ON/OFF test) ────────────────────────
+onoff:
+  alpha: 1.0e-3                  # false-alarm probability per spectrum per peak (alpha/2 per statistic)
+  exclusion_pad: 20              # channels masked around every catalogued window (noise reference)
+  noise_guard: 10                # channels between the window edge and the noise flank
+  noise_flank: 300               # noise channels per side
+  min_on_s: 0.30                 # shortest accepted ON run (2 spectra)
+  max_gap_s: 0.16                # OFF gaps up to this long are bridged (1 spectrum)
+  continuous_occupancy: 0.90     # temporal class 'continuous': occupancy >= 0.90 ...
+  continuous_max_off_s: 1.0      # ... and no OFF interval longer than 1 s
+
+occupancy:
+  bin_s: null                    # null = native cadence (every spectrum is one time bin)
+  min_valid_frac: 0.5            # only used with bin_s: a bin needs >= 50 % valid spectra
+  exclude_transit: false         # true: spectra in the source transit are not valid
+  membership_rule: f_ref         # peak belongs to an allocation when its f_ref is inside it
+  exclude_low_reliability: true  # band roll-off peaks are left out of all statistics
+
+# ── computing ───────────────────────────────────────────────────────────────
+compute:
+  n_jobs: 12                     # parallel processes (AsLS fit, median filters)
+  save_waterfall: true           # store the detrended spectra (z) of every scan (~80 MB per scan)

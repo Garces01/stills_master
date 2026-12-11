@@ -1,0 +1,7 @@
+detection_route,scale,n,n testable,median rho (testable),Q1,Q3,% variable of testable,median duty [%]
+both routes,broad,101,101,1.017,0.949,1.115,18.812,100.0
+both routes,narrow,556,521,1.112,1.015,5.748,36.468,49.092
+time mean only (M),broad,177,176,1.006,0.959,1.056,1.705,12.402
+time mean only (M),narrow,698,504,1.036,0.966,1.256,23.413,0.0
+single spectra only (O),broad,17,14,0.987,0.947,1.104,21.429,0.632
+single spectra only (O),narrow,24,10,2.247,1.114,5.824,60.0,1.728

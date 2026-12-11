@@ -1,0 +1,16 @@
+service,both routes,route M only,route O only,high level,low level,total,scale: broad
+Gap: GSM DL to GSM UL,2,7,0,9,0,9,0
+DECT Phones,4,9,2,13,2,15,0
+LTE / 5G (2600 band),16,9,0,25,0,25,8
+5G NR (n78),8,64,2,72,2,74,21
+UMTS Uplink,1,26,0,27,0,27,0
+Cellular GSM Downlink,61,54,14,115,14,129,20
+Space Research / EESS,79,201,10,280,10,290,25
+UMTS Downlink,171,150,5,321,5,326,16
+Mobile Satellite,268,230,5,498,5,503,67
+Gap: ISM to LTE 2600,25,24,0,49,0,49,29
+IMT 2300 (4G/5G),21,35,0,56,0,56,40
+Weather Radar,0,12,0,12,0,12,12
+Air Traffic Radar,0,19,0,19,0,19,19
+Microwave Backhaul,1,35,3,36,3,39,38
+total,657,875,41,1532,41,1573,295

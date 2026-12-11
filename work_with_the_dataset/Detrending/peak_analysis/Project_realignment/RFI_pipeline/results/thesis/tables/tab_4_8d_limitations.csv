@@ -1,0 +1,11 @@
+limitation,size in these data,consequence
+Channel resolution 26.7 kHz,74 % of peaks unresolved (FWHM < 2 channels),"FWHM, RBW and the narrow sub-groups describe the instrument (4.3, 4.6)"
+x-dB widths at the noise floor,median B30/B20 = 1.01 (Gaussian 1.23),B10-B30 reliable only for strong peaks; B99 is the robust width (4.3)
+Scale-split window L,stable for L = 31-61; adjacent carriers merge from L = 121,B99 of wideband emissions depends on L outside the stable range (4.8a)
+Narrow peaks on broad emissions,50 % of narrow peaks,part of the narrowband population may be structure of wideband signals (4.8c)
+Continuum-source transit,"spectra in transit: 03-11 45 %, 04-18 29 %, 07-14 0 %, 08-07 3 %",lower sensitivity during the transit; 03-11 occupancy reported off-transit (4.2)
+Digitiser clipping (03-11),"164 spectra per scan with > 1000 clipped samples, all in transit",possible spurious structure during the 03-11 transit (4.8b)
+Dead time,38 ms per spectrum (25 %),bursts shorter than this can be missed; same for all data sets
+Instrument mask not applied,35 % of channels flagged in the file,masked channels are analysed like the others
+Band roll-off,101 peaks above ~3400 MHz excluded,no statistics above ~3400 MHz
+Few observations,"4 dates, 2 cross scans x 2 polarisations each, ~97 s per scan",occupancy and variability describe short snapshots

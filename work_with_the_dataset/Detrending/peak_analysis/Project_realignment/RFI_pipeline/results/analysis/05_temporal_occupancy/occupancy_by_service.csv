@@ -1,0 +1,15 @@
+service,2023-03-11,2023-04-18,2023-07-14,2023-08-07
+5G NR (n78),72.0,100.0,100.0,100.0
+Air Traffic Radar,3.5,2.0,3.0,2.1
+Cellular GSM Downlink,100.0,100.0,100.0,100.0
+Gap: GSM DL to GSM UL,0.0,0.0,5.4,0.0
+Gap: ISM to LTE 2600,95.8,85.5,95.5,66.5
+IMT 2300 (4G/5G),90.6,100.0,100.0,100.0
+LTE / 5G (2600 band),41.6,70.1,56.4,30.3
+Microwave Backhaul,11.5,11.0,13.4,16.9
+Mobile Satellite,100.0,100.0,100.0,100.0
+Space Research / EESS,56.9,100.0,100.0,100.0
+UMTS Downlink,66.6,0.0,100.0,0.0
+UMTS Uplink,0.2,0.0,1.1,0.0
+Weather Radar,0.1,0.2,0.3,0.0
+DECT Phones,0.0,3.8,4.2,0.0

@@ -1,0 +1,1574 @@
+observation,scan,peak_id,scale,duty,detection_route,service
+EDD_2023-03-11T14_58_01,scan_000_P0_ND0,scan_000_P0_ND0_peak0,narrow,0.0,mean,Gap: GSM DL to GSM UL
+EDD_2023-03-11T14_58_01,scan_000_P0_ND0,scan_000_P0_ND0_peak1,broad,100.0,both,Cellular GSM Downlink
+EDD_2023-03-11T14_58_01,scan_000_P0_ND0,scan_000_P0_ND0_peak10,narrow,1.893,occupancy,Cellular GSM Downlink
+EDD_2023-03-11T14_58_01,scan_000_P0_ND0,scan_000_P0_ND0_peak100,narrow,5.047,both,Space Research / EESS
+EDD_2023-03-11T14_58_01,scan_000_P0_ND0,scan_000_P0_ND0_peak101,broad,18.454,both,Space Research / EESS
+EDD_2023-03-11T14_58_01,scan_000_P0_ND0,scan_000_P0_ND0_peak102,narrow,4.101,both,Space Research / EESS
+EDD_2023-03-11T14_58_01,scan_000_P0_ND0,scan_000_P0_ND0_peak103,narrow,1.262,occupancy,Space Research / EESS
+EDD_2023-03-11T14_58_01,scan_000_P0_ND0,scan_000_P0_ND0_peak104,broad,68.77,mean,IMT 2300 (4G/5G)
+EDD_2023-03-11T14_58_01,scan_000_P0_ND0,scan_000_P0_ND0_peak105,broad,83.754,both,IMT 2300 (4G/5G)
+EDD_2023-03-11T14_58_01,scan_000_P0_ND0,scan_000_P0_ND0_peak106,narrow,80.126,both,IMT 2300 (4G/5G)
+EDD_2023-03-11T14_58_01,scan_000_P0_ND0,scan_000_P0_ND0_peak107,broad,18.77,mean,Gap: ISM to LTE 2600
+EDD_2023-03-11T14_58_01,scan_000_P0_ND0,scan_000_P0_ND0_peak108,broad,19.874,mean,Gap: ISM to LTE 2600
+EDD_2023-03-11T14_58_01,scan_000_P0_ND0,scan_000_P0_ND0_peak109,narrow,93.375,both,Gap: ISM to LTE 2600
+EDD_2023-03-11T14_58_01,scan_000_P0_ND0,scan_000_P0_ND0_peak11,narrow,6.782,both,Cellular GSM Downlink
+EDD_2023-03-11T14_58_01,scan_000_P0_ND0,scan_000_P0_ND0_peak110,narrow,0.946,mean,Gap: ISM to LTE 2600
+EDD_2023-03-11T14_58_01,scan_000_P0_ND0,scan_000_P0_ND0_peak111,narrow,70.032,both,LTE / 5G (2600 band)
+EDD_2023-03-11T14_58_01,scan_000_P0_ND0,scan_000_P0_ND0_peak112,broad,0.315,mean,Weather Radar
+EDD_2023-03-11T14_58_01,scan_000_P0_ND0,scan_000_P0_ND0_peak113,broad,12.303,both,Microwave Backhaul
+EDD_2023-03-11T14_58_01,scan_000_P0_ND0,scan_000_P0_ND0_peak114,broad,10.568,occupancy,Microwave Backhaul
+EDD_2023-03-11T14_58_01,scan_000_P0_ND0,scan_000_P0_ND0_peak115,broad,86.12,both,5G NR (n78)
+EDD_2023-03-11T14_58_01,scan_000_P0_ND0,scan_000_P0_ND0_peak116,narrow,7.256,mean,5G NR (n78)
+EDD_2023-03-11T14_58_01,scan_000_P0_ND0,scan_000_P0_ND0_peak117,narrow,0.0,mean,5G NR (n78)
+EDD_2023-03-11T14_58_01,scan_000_P0_ND0,scan_000_P0_ND0_peak118,narrow,0.0,mean,5G NR (n78)
+EDD_2023-03-11T14_58_01,scan_000_P0_ND0,scan_000_P0_ND0_peak12,narrow,9.621,both,Cellular GSM Downlink
+EDD_2023-03-11T14_58_01,scan_000_P0_ND0,scan_000_P0_ND0_peak13,narrow,1.262,occupancy,Cellular GSM Downlink
+EDD_2023-03-11T14_58_01,scan_000_P0_ND0,scan_000_P0_ND0_peak14,narrow,1.735,occupancy,Cellular GSM Downlink
+EDD_2023-03-11T14_58_01,scan_000_P0_ND0,scan_000_P0_ND0_peak15,narrow,0.0,mean,UMTS Uplink
+EDD_2023-03-11T14_58_01,scan_000_P0_ND0,scan_000_P0_ND0_peak16,narrow,0.473,mean,UMTS Uplink
+EDD_2023-03-11T14_58_01,scan_000_P0_ND0,scan_000_P0_ND0_peak17,narrow,0.0,mean,UMTS Uplink
+EDD_2023-03-11T14_58_01,scan_000_P0_ND0,scan_000_P0_ND0_peak18,narrow,0.0,mean,UMTS Uplink
+EDD_2023-03-11T14_58_01,scan_000_P0_ND0,scan_000_P0_ND0_peak19,broad,100.0,both,Mobile Satellite
+EDD_2023-03-11T14_58_01,scan_000_P0_ND0,scan_000_P0_ND0_peak2,narrow,100.0,both,Cellular GSM Downlink
+EDD_2023-03-11T14_58_01,scan_000_P0_ND0,scan_000_P0_ND0_peak20,narrow,100.0,both,Mobile Satellite
+EDD_2023-03-11T14_58_01,scan_000_P0_ND0,scan_000_P0_ND0_peak21,broad,71.451,mean,Mobile Satellite
+EDD_2023-03-11T14_58_01,scan_000_P0_ND0,scan_000_P0_ND0_peak22,broad,64.826,mean,Mobile Satellite
+EDD_2023-03-11T14_58_01,scan_000_P0_ND0,scan_000_P0_ND0_peak23,narrow,64.196,both,Mobile Satellite
+EDD_2023-03-11T14_58_01,scan_000_P0_ND0,scan_000_P0_ND0_peak24,narrow,1.104,mean,Mobile Satellite
+EDD_2023-03-11T14_58_01,scan_000_P0_ND0,scan_000_P0_ND0_peak25,narrow,1.104,mean,Mobile Satellite
+EDD_2023-03-11T14_58_01,scan_000_P0_ND0,scan_000_P0_ND0_peak26,narrow,1.42,mean,Mobile Satellite
+EDD_2023-03-11T14_58_01,scan_000_P0_ND0,scan_000_P0_ND0_peak27,narrow,4.416,mean,Mobile Satellite
+EDD_2023-03-11T14_58_01,scan_000_P0_ND0,scan_000_P0_ND0_peak28,narrow,0.946,mean,Mobile Satellite
+EDD_2023-03-11T14_58_01,scan_000_P0_ND0,scan_000_P0_ND0_peak29,narrow,21.924,mean,Mobile Satellite
+EDD_2023-03-11T14_58_01,scan_000_P0_ND0,scan_000_P0_ND0_peak3,narrow,0.0,mean,Cellular GSM Downlink
+EDD_2023-03-11T14_58_01,scan_000_P0_ND0,scan_000_P0_ND0_peak30,narrow,36.593,both,Mobile Satellite
+EDD_2023-03-11T14_58_01,scan_000_P0_ND0,scan_000_P0_ND0_peak31,narrow,38.801,both,Mobile Satellite
+EDD_2023-03-11T14_58_01,scan_000_P0_ND0,scan_000_P0_ND0_peak32,narrow,12.461,both,Mobile Satellite
+EDD_2023-03-11T14_58_01,scan_000_P0_ND0,scan_000_P0_ND0_peak33,narrow,16.404,both,Mobile Satellite
+EDD_2023-03-11T14_58_01,scan_000_P0_ND0,scan_000_P0_ND0_peak34,narrow,17.508,both,Mobile Satellite
+EDD_2023-03-11T14_58_01,scan_000_P0_ND0,scan_000_P0_ND0_peak35,narrow,12.303,mean,Mobile Satellite
+EDD_2023-03-11T14_58_01,scan_000_P0_ND0,scan_000_P0_ND0_peak36,narrow,9.148,mean,Mobile Satellite
+EDD_2023-03-11T14_58_01,scan_000_P0_ND0,scan_000_P0_ND0_peak37,narrow,65.615,both,Mobile Satellite
+EDD_2023-03-11T14_58_01,scan_000_P0_ND0,scan_000_P0_ND0_peak38,broad,100.0,both,Mobile Satellite
+EDD_2023-03-11T14_58_01,scan_000_P0_ND0,scan_000_P0_ND0_peak39,narrow,10.41,both,Mobile Satellite
+EDD_2023-03-11T14_58_01,scan_000_P0_ND0,scan_000_P0_ND0_peak4,narrow,2.208,both,Cellular GSM Downlink
+EDD_2023-03-11T14_58_01,scan_000_P0_ND0,scan_000_P0_ND0_peak40,narrow,16.877,both,Mobile Satellite
+EDD_2023-03-11T14_58_01,scan_000_P0_ND0,scan_000_P0_ND0_peak41,narrow,23.975,both,Mobile Satellite
+EDD_2023-03-11T14_58_01,scan_000_P0_ND0,scan_000_P0_ND0_peak42,narrow,4.416,both,Mobile Satellite
+EDD_2023-03-11T14_58_01,scan_000_P0_ND0,scan_000_P0_ND0_peak43,narrow,22.082,both,Mobile Satellite
+EDD_2023-03-11T14_58_01,scan_000_P0_ND0,scan_000_P0_ND0_peak44,narrow,47.95,both,Mobile Satellite
+EDD_2023-03-11T14_58_01,scan_000_P0_ND0,scan_000_P0_ND0_peak45,narrow,47.95,both,Mobile Satellite
+EDD_2023-03-11T14_58_01,scan_000_P0_ND0,scan_000_P0_ND0_peak46,narrow,42.271,mean,Mobile Satellite
+EDD_2023-03-11T14_58_01,scan_000_P0_ND0,scan_000_P0_ND0_peak47,narrow,2.681,mean,Mobile Satellite
+EDD_2023-03-11T14_58_01,scan_000_P0_ND0,scan_000_P0_ND0_peak48,narrow,8.991,mean,Mobile Satellite
+EDD_2023-03-11T14_58_01,scan_000_P0_ND0,scan_000_P0_ND0_peak49,narrow,20.505,both,Mobile Satellite
+EDD_2023-03-11T14_58_01,scan_000_P0_ND0,scan_000_P0_ND0_peak5,narrow,1.104,both,Cellular GSM Downlink
+EDD_2023-03-11T14_58_01,scan_000_P0_ND0,scan_000_P0_ND0_peak50,narrow,11.987,both,Mobile Satellite
+EDD_2023-03-11T14_58_01,scan_000_P0_ND0,scan_000_P0_ND0_peak51,narrow,1.104,mean,Mobile Satellite
+EDD_2023-03-11T14_58_01,scan_000_P0_ND0,scan_000_P0_ND0_peak52,narrow,0.473,mean,Mobile Satellite
+EDD_2023-03-11T14_58_01,scan_000_P0_ND0,scan_000_P0_ND0_peak53,narrow,0.315,mean,Mobile Satellite
+EDD_2023-03-11T14_58_01,scan_000_P0_ND0,scan_000_P0_ND0_peak54,narrow,3.47,mean,UMTS Downlink
+EDD_2023-03-11T14_58_01,scan_000_P0_ND0,scan_000_P0_ND0_peak55,narrow,11.987,mean,UMTS Downlink
+EDD_2023-03-11T14_58_01,scan_000_P0_ND0,scan_000_P0_ND0_peak56,narrow,0.0,mean,UMTS Downlink
+EDD_2023-03-11T14_58_01,scan_000_P0_ND0,scan_000_P0_ND0_peak57,narrow,0.0,mean,UMTS Downlink
+EDD_2023-03-11T14_58_01,scan_000_P0_ND0,scan_000_P0_ND0_peak58,narrow,0.0,mean,UMTS Downlink
+EDD_2023-03-11T14_58_01,scan_000_P0_ND0,scan_000_P0_ND0_peak59,broad,55.047,both,UMTS Downlink
+EDD_2023-03-11T14_58_01,scan_000_P0_ND0,scan_000_P0_ND0_peak6,narrow,0.0,mean,Cellular GSM Downlink
+EDD_2023-03-11T14_58_01,scan_000_P0_ND0,scan_000_P0_ND0_peak60,narrow,0.0,mean,UMTS Downlink
+EDD_2023-03-11T14_58_01,scan_000_P0_ND0,scan_000_P0_ND0_peak61,narrow,0.473,mean,UMTS Downlink
+EDD_2023-03-11T14_58_01,scan_000_P0_ND0,scan_000_P0_ND0_peak62,narrow,6.94,mean,UMTS Downlink
+EDD_2023-03-11T14_58_01,scan_000_P0_ND0,scan_000_P0_ND0_peak63,narrow,0.0,mean,UMTS Downlink
+EDD_2023-03-11T14_58_01,scan_000_P0_ND0,scan_000_P0_ND0_peak64,narrow,8.044,mean,UMTS Downlink
+EDD_2023-03-11T14_58_01,scan_000_P0_ND0,scan_000_P0_ND0_peak65,narrow,0.0,mean,UMTS Downlink
+EDD_2023-03-11T14_58_01,scan_000_P0_ND0,scan_000_P0_ND0_peak66,broad,46.372,occupancy,UMTS Downlink
+EDD_2023-03-11T14_58_01,scan_000_P0_ND0,scan_000_P0_ND0_peak67,narrow,1.893,mean,Mobile Satellite
+EDD_2023-03-11T14_58_01,scan_000_P0_ND0,scan_000_P0_ND0_peak68,narrow,44.637,both,Mobile Satellite
+EDD_2023-03-11T14_58_01,scan_000_P0_ND0,scan_000_P0_ND0_peak69,narrow,48.265,both,Mobile Satellite
+EDD_2023-03-11T14_58_01,scan_000_P0_ND0,scan_000_P0_ND0_peak7,narrow,1.893,mean,Cellular GSM Downlink
+EDD_2023-03-11T14_58_01,scan_000_P0_ND0,scan_000_P0_ND0_peak70,narrow,0.473,mean,Mobile Satellite
+EDD_2023-03-11T14_58_01,scan_000_P0_ND0,scan_000_P0_ND0_peak71,narrow,15.457,both,Mobile Satellite
+EDD_2023-03-11T14_58_01,scan_000_P0_ND0,scan_000_P0_ND0_peak72,narrow,0.0,mean,Mobile Satellite
+EDD_2023-03-11T14_58_01,scan_000_P0_ND0,scan_000_P0_ND0_peak73,narrow,0.0,mean,Mobile Satellite
+EDD_2023-03-11T14_58_01,scan_000_P0_ND0,scan_000_P0_ND0_peak74,narrow,0.0,mean,Mobile Satellite
+EDD_2023-03-11T14_58_01,scan_000_P0_ND0,scan_000_P0_ND0_peak75,narrow,16.246,mean,Mobile Satellite
+EDD_2023-03-11T14_58_01,scan_000_P0_ND0,scan_000_P0_ND0_peak76,narrow,11.987,both,Mobile Satellite
+EDD_2023-03-11T14_58_01,scan_000_P0_ND0,scan_000_P0_ND0_peak77,narrow,2.05,mean,Mobile Satellite
+EDD_2023-03-11T14_58_01,scan_000_P0_ND0,scan_000_P0_ND0_peak78,narrow,0.315,mean,Mobile Satellite
+EDD_2023-03-11T14_58_01,scan_000_P0_ND0,scan_000_P0_ND0_peak79,broad,100.0,both,Mobile Satellite
+EDD_2023-03-11T14_58_01,scan_000_P0_ND0,scan_000_P0_ND0_peak8,narrow,2.05,occupancy,Cellular GSM Downlink
+EDD_2023-03-11T14_58_01,scan_000_P0_ND0,scan_000_P0_ND0_peak80,narrow,100.0,both,Mobile Satellite
+EDD_2023-03-11T14_58_01,scan_000_P0_ND0,scan_000_P0_ND0_peak81,narrow,0.0,mean,Space Research / EESS
+EDD_2023-03-11T14_58_01,scan_000_P0_ND0,scan_000_P0_ND0_peak82,narrow,0.0,mean,Space Research / EESS
+EDD_2023-03-11T14_58_01,scan_000_P0_ND0,scan_000_P0_ND0_peak83,narrow,0.0,mean,Space Research / EESS
+EDD_2023-03-11T14_58_01,scan_000_P0_ND0,scan_000_P0_ND0_peak84,narrow,0.0,mean,Space Research / EESS
+EDD_2023-03-11T14_58_01,scan_000_P0_ND0,scan_000_P0_ND0_peak85,narrow,2.05,both,Space Research / EESS
+EDD_2023-03-11T14_58_01,scan_000_P0_ND0,scan_000_P0_ND0_peak86,narrow,0.473,mean,Space Research / EESS
+EDD_2023-03-11T14_58_01,scan_000_P0_ND0,scan_000_P0_ND0_peak87,narrow,0.473,mean,Space Research / EESS
+EDD_2023-03-11T14_58_01,scan_000_P0_ND0,scan_000_P0_ND0_peak88,narrow,11.514,both,Space Research / EESS
+EDD_2023-03-11T14_58_01,scan_000_P0_ND0,scan_000_P0_ND0_peak89,narrow,0.473,mean,Space Research / EESS
+EDD_2023-03-11T14_58_01,scan_000_P0_ND0,scan_000_P0_ND0_peak9,narrow,0.473,both,Cellular GSM Downlink
+EDD_2023-03-11T14_58_01,scan_000_P0_ND0,scan_000_P0_ND0_peak90,narrow,0.789,mean,Space Research / EESS
+EDD_2023-03-11T14_58_01,scan_000_P0_ND0,scan_000_P0_ND0_peak91,narrow,2.839,both,Space Research / EESS
+EDD_2023-03-11T14_58_01,scan_000_P0_ND0,scan_000_P0_ND0_peak92,narrow,2.366,mean,Space Research / EESS
+EDD_2023-03-11T14_58_01,scan_000_P0_ND0,scan_000_P0_ND0_peak93,broad,80.442,mean,Space Research / EESS
+EDD_2023-03-11T14_58_01,scan_000_P0_ND0,scan_000_P0_ND0_peak94,narrow,0.0,both,Space Research / EESS
+EDD_2023-03-11T14_58_01,scan_000_P0_ND0,scan_000_P0_ND0_peak95,narrow,40.536,mean,Space Research / EESS
+EDD_2023-03-11T14_58_01,scan_000_P0_ND0,scan_000_P0_ND0_peak96,narrow,39.274,both,Space Research / EESS
+EDD_2023-03-11T14_58_01,scan_000_P0_ND0,scan_000_P0_ND0_peak97,narrow,0.0,mean,Space Research / EESS
+EDD_2023-03-11T14_58_01,scan_000_P0_ND0,scan_000_P0_ND0_peak98,broad,0.0,occupancy,Space Research / EESS
+EDD_2023-03-11T14_58_01,scan_000_P0_ND0,scan_000_P0_ND0_peak99,narrow,2.839,both,Space Research / EESS
+EDD_2023-03-11T14_58_01,scan_000_P1_ND0,scan_000_P1_ND0_peak0,broad,100.0,both,Cellular GSM Downlink
+EDD_2023-03-11T14_58_01,scan_000_P1_ND0,scan_000_P1_ND0_peak1,narrow,100.0,both,Cellular GSM Downlink
+EDD_2023-03-11T14_58_01,scan_000_P1_ND0,scan_000_P1_ND0_peak10,narrow,0.473,mean,UMTS Uplink
+EDD_2023-03-11T14_58_01,scan_000_P1_ND0,scan_000_P1_ND0_peak100,broad,70.347,mean,IMT 2300 (4G/5G)
+EDD_2023-03-11T14_58_01,scan_000_P1_ND0,scan_000_P1_ND0_peak101,narrow,82.334,both,IMT 2300 (4G/5G)
+EDD_2023-03-11T14_58_01,scan_000_P1_ND0,scan_000_P1_ND0_peak102,broad,93.849,both,IMT 2300 (4G/5G)
+EDD_2023-03-11T14_58_01,scan_000_P1_ND0,scan_000_P1_ND0_peak103,broad,96.372,mean,IMT 2300 (4G/5G)
+EDD_2023-03-11T14_58_01,scan_000_P1_ND0,scan_000_P1_ND0_peak104,broad,28.549,mean,Gap: ISM to LTE 2600
+EDD_2023-03-11T14_58_01,scan_000_P1_ND0,scan_000_P1_ND0_peak105,broad,64.984,mean,Gap: ISM to LTE 2600
+EDD_2023-03-11T14_58_01,scan_000_P1_ND0,scan_000_P1_ND0_peak106,narrow,100.0,both,Gap: ISM to LTE 2600
+EDD_2023-03-11T14_58_01,scan_000_P1_ND0,scan_000_P1_ND0_peak107,broad,11.041,mean,Gap: ISM to LTE 2600
+EDD_2023-03-11T14_58_01,scan_000_P1_ND0,scan_000_P1_ND0_peak108,narrow,6.151,both,LTE / 5G (2600 band)
+EDD_2023-03-11T14_58_01,scan_000_P1_ND0,scan_000_P1_ND0_peak109,broad,0.0,mean,LTE / 5G (2600 band)
+EDD_2023-03-11T14_58_01,scan_000_P1_ND0,scan_000_P1_ND0_peak11,narrow,0.0,mean,UMTS Uplink
+EDD_2023-03-11T14_58_01,scan_000_P1_ND0,scan_000_P1_ND0_peak110,broad,6.151,mean,Air Traffic Radar
+EDD_2023-03-11T14_58_01,scan_000_P1_ND0,scan_000_P1_ND0_peak111,broad,0.315,mean,Air Traffic Radar
+EDD_2023-03-11T14_58_01,scan_000_P1_ND0,scan_000_P1_ND0_peak112,broad,9.148,mean,Microwave Backhaul
+EDD_2023-03-11T14_58_01,scan_000_P1_ND0,scan_000_P1_ND0_peak113,broad,2.681,mean,Microwave Backhaul
+EDD_2023-03-11T14_58_01,scan_000_P1_ND0,scan_000_P1_ND0_peak114,broad,50.946,both,5G NR (n78)
+EDD_2023-03-11T14_58_01,scan_000_P1_ND0,scan_000_P1_ND0_peak115,narrow,21.136,both,5G NR (n78)
+EDD_2023-03-11T14_58_01,scan_000_P1_ND0,scan_000_P1_ND0_peak116,narrow,0.0,mean,5G NR (n78)
+EDD_2023-03-11T14_58_01,scan_000_P1_ND0,scan_000_P1_ND0_peak117,narrow,5.363,mean,5G NR (n78)
+EDD_2023-03-11T14_58_01,scan_000_P1_ND0,scan_000_P1_ND0_peak12,narrow,100.0,both,Mobile Satellite
+EDD_2023-03-11T14_58_01,scan_000_P1_ND0,scan_000_P1_ND0_peak13,broad,100.0,both,Mobile Satellite
+EDD_2023-03-11T14_58_01,scan_000_P1_ND0,scan_000_P1_ND0_peak14,narrow,0.0,mean,Mobile Satellite
+EDD_2023-03-11T14_58_01,scan_000_P1_ND0,scan_000_P1_ND0_peak15,broad,22.713,both,Mobile Satellite
+EDD_2023-03-11T14_58_01,scan_000_P1_ND0,scan_000_P1_ND0_peak16,narrow,0.0,mean,Mobile Satellite
+EDD_2023-03-11T14_58_01,scan_000_P1_ND0,scan_000_P1_ND0_peak17,narrow,0.631,mean,Mobile Satellite
+EDD_2023-03-11T14_58_01,scan_000_P1_ND0,scan_000_P1_ND0_peak18,narrow,0.0,mean,Mobile Satellite
+EDD_2023-03-11T14_58_01,scan_000_P1_ND0,scan_000_P1_ND0_peak19,narrow,0.0,mean,Mobile Satellite
+EDD_2023-03-11T14_58_01,scan_000_P1_ND0,scan_000_P1_ND0_peak2,narrow,3.785,both,Cellular GSM Downlink
+EDD_2023-03-11T14_58_01,scan_000_P1_ND0,scan_000_P1_ND0_peak20,narrow,0.0,mean,Mobile Satellite
+EDD_2023-03-11T14_58_01,scan_000_P1_ND0,scan_000_P1_ND0_peak21,narrow,3.785,both,Mobile Satellite
+EDD_2023-03-11T14_58_01,scan_000_P1_ND0,scan_000_P1_ND0_peak22,narrow,1.42,mean,Mobile Satellite
+EDD_2023-03-11T14_58_01,scan_000_P1_ND0,scan_000_P1_ND0_peak23,narrow,0.0,mean,Mobile Satellite
+EDD_2023-03-11T14_58_01,scan_000_P1_ND0,scan_000_P1_ND0_peak24,narrow,1.42,mean,Mobile Satellite
+EDD_2023-03-11T14_58_01,scan_000_P1_ND0,scan_000_P1_ND0_peak25,broad,80.442,both,Mobile Satellite
+EDD_2023-03-11T14_58_01,scan_000_P1_ND0,scan_000_P1_ND0_peak26,narrow,2.839,mean,Mobile Satellite
+EDD_2023-03-11T14_58_01,scan_000_P1_ND0,scan_000_P1_ND0_peak27,narrow,15.142,both,Mobile Satellite
+EDD_2023-03-11T14_58_01,scan_000_P1_ND0,scan_000_P1_ND0_peak28,narrow,0.473,mean,Mobile Satellite
+EDD_2023-03-11T14_58_01,scan_000_P1_ND0,scan_000_P1_ND0_peak29,narrow,5.047,mean,Mobile Satellite
+EDD_2023-03-11T14_58_01,scan_000_P1_ND0,scan_000_P1_ND0_peak3,narrow,0.0,mean,Cellular GSM Downlink
+EDD_2023-03-11T14_58_01,scan_000_P1_ND0,scan_000_P1_ND0_peak30,narrow,15.3,mean,Mobile Satellite
+EDD_2023-03-11T14_58_01,scan_000_P1_ND0,scan_000_P1_ND0_peak31,narrow,0.631,mean,Mobile Satellite
+EDD_2023-03-11T14_58_01,scan_000_P1_ND0,scan_000_P1_ND0_peak32,narrow,6.467,mean,Mobile Satellite
+EDD_2023-03-11T14_58_01,scan_000_P1_ND0,scan_000_P1_ND0_peak33,narrow,0.0,mean,Mobile Satellite
+EDD_2023-03-11T14_58_01,scan_000_P1_ND0,scan_000_P1_ND0_peak34,narrow,1.893,mean,Mobile Satellite
+EDD_2023-03-11T14_58_01,scan_000_P1_ND0,scan_000_P1_ND0_peak35,narrow,0.315,mean,Mobile Satellite
+EDD_2023-03-11T14_58_01,scan_000_P1_ND0,scan_000_P1_ND0_peak36,narrow,21.609,both,UMTS Downlink
+EDD_2023-03-11T14_58_01,scan_000_P1_ND0,scan_000_P1_ND0_peak37,narrow,23.502,both,UMTS Downlink
+EDD_2023-03-11T14_58_01,scan_000_P1_ND0,scan_000_P1_ND0_peak38,narrow,3.155,mean,UMTS Downlink
+EDD_2023-03-11T14_58_01,scan_000_P1_ND0,scan_000_P1_ND0_peak39,narrow,1.104,mean,UMTS Downlink
+EDD_2023-03-11T14_58_01,scan_000_P1_ND0,scan_000_P1_ND0_peak4,narrow,0.0,mean,Cellular GSM Downlink
+EDD_2023-03-11T14_58_01,scan_000_P1_ND0,scan_000_P1_ND0_peak40,narrow,2.208,mean,UMTS Downlink
+EDD_2023-03-11T14_58_01,scan_000_P1_ND0,scan_000_P1_ND0_peak41,narrow,1.262,mean,UMTS Downlink
+EDD_2023-03-11T14_58_01,scan_000_P1_ND0,scan_000_P1_ND0_peak42,narrow,2.681,mean,UMTS Downlink
+EDD_2023-03-11T14_58_01,scan_000_P1_ND0,scan_000_P1_ND0_peak43,narrow,8.044,mean,UMTS Downlink
+EDD_2023-03-11T14_58_01,scan_000_P1_ND0,scan_000_P1_ND0_peak44,narrow,7.729,mean,UMTS Downlink
+EDD_2023-03-11T14_58_01,scan_000_P1_ND0,scan_000_P1_ND0_peak45,narrow,2.05,mean,UMTS Downlink
+EDD_2023-03-11T14_58_01,scan_000_P1_ND0,scan_000_P1_ND0_peak46,narrow,5.836,mean,UMTS Downlink
+EDD_2023-03-11T14_58_01,scan_000_P1_ND0,scan_000_P1_ND0_peak47,broad,87.697,both,UMTS Downlink
+EDD_2023-03-11T14_58_01,scan_000_P1_ND0,scan_000_P1_ND0_peak48,narrow,1.104,mean,UMTS Downlink
+EDD_2023-03-11T14_58_01,scan_000_P1_ND0,scan_000_P1_ND0_peak49,narrow,8.202,mean,UMTS Downlink
+EDD_2023-03-11T14_58_01,scan_000_P1_ND0,scan_000_P1_ND0_peak5,narrow,0.789,mean,Cellular GSM Downlink
+EDD_2023-03-11T14_58_01,scan_000_P1_ND0,scan_000_P1_ND0_peak50,narrow,6.782,mean,UMTS Downlink
+EDD_2023-03-11T14_58_01,scan_000_P1_ND0,scan_000_P1_ND0_peak51,narrow,21.767,both,UMTS Downlink
+EDD_2023-03-11T14_58_01,scan_000_P1_ND0,scan_000_P1_ND0_peak52,narrow,0.473,mean,UMTS Downlink
+EDD_2023-03-11T14_58_01,scan_000_P1_ND0,scan_000_P1_ND0_peak53,narrow,40.694,both,UMTS Downlink
+EDD_2023-03-11T14_58_01,scan_000_P1_ND0,scan_000_P1_ND0_peak54,broad,86.593,both,UMTS Downlink
+EDD_2023-03-11T14_58_01,scan_000_P1_ND0,scan_000_P1_ND0_peak55,narrow,5.047,mean,UMTS Downlink
+EDD_2023-03-11T14_58_01,scan_000_P1_ND0,scan_000_P1_ND0_peak56,narrow,4.732,mean,UMTS Downlink
+EDD_2023-03-11T14_58_01,scan_000_P1_ND0,scan_000_P1_ND0_peak57,narrow,2.05,both,UMTS Downlink
+EDD_2023-03-11T14_58_01,scan_000_P1_ND0,scan_000_P1_ND0_peak58,narrow,0.0,mean,UMTS Downlink
+EDD_2023-03-11T14_58_01,scan_000_P1_ND0,scan_000_P1_ND0_peak59,narrow,0.789,mean,UMTS Downlink
+EDD_2023-03-11T14_58_01,scan_000_P1_ND0,scan_000_P1_ND0_peak6,narrow,1.42,occupancy,Cellular GSM Downlink
+EDD_2023-03-11T14_58_01,scan_000_P1_ND0,scan_000_P1_ND0_peak60,narrow,34.858,both,Mobile Satellite
+EDD_2023-03-11T14_58_01,scan_000_P1_ND0,scan_000_P1_ND0_peak61,narrow,59.464,both,Mobile Satellite
+EDD_2023-03-11T14_58_01,scan_000_P1_ND0,scan_000_P1_ND0_peak62,narrow,47.634,both,Mobile Satellite
+EDD_2023-03-11T14_58_01,scan_000_P1_ND0,scan_000_P1_ND0_peak63,narrow,0.0,mean,Mobile Satellite
+EDD_2023-03-11T14_58_01,scan_000_P1_ND0,scan_000_P1_ND0_peak64,narrow,47.792,both,Mobile Satellite
+EDD_2023-03-11T14_58_01,scan_000_P1_ND0,scan_000_P1_ND0_peak65,narrow,0.0,mean,Mobile Satellite
+EDD_2023-03-11T14_58_01,scan_000_P1_ND0,scan_000_P1_ND0_peak66,narrow,0.473,mean,Mobile Satellite
+EDD_2023-03-11T14_58_01,scan_000_P1_ND0,scan_000_P1_ND0_peak67,narrow,0.315,mean,Mobile Satellite
+EDD_2023-03-11T14_58_01,scan_000_P1_ND0,scan_000_P1_ND0_peak68,narrow,0.0,mean,Mobile Satellite
+EDD_2023-03-11T14_58_01,scan_000_P1_ND0,scan_000_P1_ND0_peak69,narrow,60.41,both,Mobile Satellite
+EDD_2023-03-11T14_58_01,scan_000_P1_ND0,scan_000_P1_ND0_peak7,narrow,2.997,both,Cellular GSM Downlink
+EDD_2023-03-11T14_58_01,scan_000_P1_ND0,scan_000_P1_ND0_peak70,narrow,61.83,both,Mobile Satellite
+EDD_2023-03-11T14_58_01,scan_000_P1_ND0,scan_000_P1_ND0_peak71,narrow,59.937,both,Mobile Satellite
+EDD_2023-03-11T14_58_01,scan_000_P1_ND0,scan_000_P1_ND0_peak72,narrow,0.473,both,Mobile Satellite
+EDD_2023-03-11T14_58_01,scan_000_P1_ND0,scan_000_P1_ND0_peak73,narrow,51.104,both,Mobile Satellite
+EDD_2023-03-11T14_58_01,scan_000_P1_ND0,scan_000_P1_ND0_peak74,broad,100.0,both,Mobile Satellite
+EDD_2023-03-11T14_58_01,scan_000_P1_ND0,scan_000_P1_ND0_peak75,narrow,100.0,both,Mobile Satellite
+EDD_2023-03-11T14_58_01,scan_000_P1_ND0,scan_000_P1_ND0_peak76,narrow,0.0,mean,Space Research / EESS
+EDD_2023-03-11T14_58_01,scan_000_P1_ND0,scan_000_P1_ND0_peak77,narrow,0.0,mean,Space Research / EESS
+EDD_2023-03-11T14_58_01,scan_000_P1_ND0,scan_000_P1_ND0_peak78,narrow,0.0,mean,Space Research / EESS
+EDD_2023-03-11T14_58_01,scan_000_P1_ND0,scan_000_P1_ND0_peak79,narrow,0.0,mean,Space Research / EESS
+EDD_2023-03-11T14_58_01,scan_000_P1_ND0,scan_000_P1_ND0_peak8,narrow,4.101,both,Cellular GSM Downlink
+EDD_2023-03-11T14_58_01,scan_000_P1_ND0,scan_000_P1_ND0_peak80,narrow,0.0,mean,Space Research / EESS
+EDD_2023-03-11T14_58_01,scan_000_P1_ND0,scan_000_P1_ND0_peak81,narrow,0.789,mean,Space Research / EESS
+EDD_2023-03-11T14_58_01,scan_000_P1_ND0,scan_000_P1_ND0_peak82,narrow,0.789,mean,Space Research / EESS
+EDD_2023-03-11T14_58_01,scan_000_P1_ND0,scan_000_P1_ND0_peak83,narrow,0.0,mean,Space Research / EESS
+EDD_2023-03-11T14_58_01,scan_000_P1_ND0,scan_000_P1_ND0_peak84,narrow,0.0,mean,Space Research / EESS
+EDD_2023-03-11T14_58_01,scan_000_P1_ND0,scan_000_P1_ND0_peak85,narrow,2.839,mean,Space Research / EESS
+EDD_2023-03-11T14_58_01,scan_000_P1_ND0,scan_000_P1_ND0_peak86,narrow,1.104,mean,Space Research / EESS
+EDD_2023-03-11T14_58_01,scan_000_P1_ND0,scan_000_P1_ND0_peak87,narrow,3.628,mean,Space Research / EESS
+EDD_2023-03-11T14_58_01,scan_000_P1_ND0,scan_000_P1_ND0_peak88,narrow,2.366,mean,Space Research / EESS
+EDD_2023-03-11T14_58_01,scan_000_P1_ND0,scan_000_P1_ND0_peak89,narrow,0.0,mean,Space Research / EESS
+EDD_2023-03-11T14_58_01,scan_000_P1_ND0,scan_000_P1_ND0_peak9,narrow,0.631,occupancy,Cellular GSM Downlink
+EDD_2023-03-11T14_58_01,scan_000_P1_ND0,scan_000_P1_ND0_peak90,narrow,0.315,mean,Space Research / EESS
+EDD_2023-03-11T14_58_01,scan_000_P1_ND0,scan_000_P1_ND0_peak91,narrow,0.0,mean,Space Research / EESS
+EDD_2023-03-11T14_58_01,scan_000_P1_ND0,scan_000_P1_ND0_peak92,narrow,16.404,both,Space Research / EESS
+EDD_2023-03-11T14_58_01,scan_000_P1_ND0,scan_000_P1_ND0_peak93,narrow,0.0,mean,Space Research / EESS
+EDD_2023-03-11T14_58_01,scan_000_P1_ND0,scan_000_P1_ND0_peak94,broad,0.789,occupancy,Space Research / EESS
+EDD_2023-03-11T14_58_01,scan_000_P1_ND0,scan_000_P1_ND0_peak95,narrow,0.946,mean,Space Research / EESS
+EDD_2023-03-11T14_58_01,scan_000_P1_ND0,scan_000_P1_ND0_peak96,broad,17.35,both,Space Research / EESS
+EDD_2023-03-11T14_58_01,scan_000_P1_ND0,scan_000_P1_ND0_peak97,narrow,4.259,both,Space Research / EESS
+EDD_2023-03-11T14_58_01,scan_000_P1_ND0,scan_000_P1_ND0_peak98,narrow,2.05,both,Space Research / EESS
+EDD_2023-03-11T14_58_01,scan_000_P1_ND0,scan_000_P1_ND0_peak99,narrow,1.577,mean,Space Research / EESS
+EDD_2023-03-11T14_58_01,scan_001_P0_ND0,scan_001_P0_ND0_peak0,broad,100.0,both,Cellular GSM Downlink
+EDD_2023-03-11T14_58_01,scan_001_P0_ND0,scan_001_P0_ND0_peak1,narrow,100.0,both,Cellular GSM Downlink
+EDD_2023-03-11T14_58_01,scan_001_P0_ND0,scan_001_P0_ND0_peak10,narrow,100.0,both,Mobile Satellite
+EDD_2023-03-11T14_58_01,scan_001_P0_ND0,scan_001_P0_ND0_peak11,broad,72.799,mean,Mobile Satellite
+EDD_2023-03-11T14_58_01,scan_001_P0_ND0,scan_001_P0_ND0_peak12,broad,56.132,mean,Mobile Satellite
+EDD_2023-03-11T14_58_01,scan_001_P0_ND0,scan_001_P0_ND0_peak13,narrow,47.642,both,Mobile Satellite
+EDD_2023-03-11T14_58_01,scan_001_P0_ND0,scan_001_P0_ND0_peak14,broad,41.195,both,Mobile Satellite
+EDD_2023-03-11T14_58_01,scan_001_P0_ND0,scan_001_P0_ND0_peak15,narrow,0.0,mean,Mobile Satellite
+EDD_2023-03-11T14_58_01,scan_001_P0_ND0,scan_001_P0_ND0_peak16,narrow,0.0,mean,Mobile Satellite
+EDD_2023-03-11T14_58_01,scan_001_P0_ND0,scan_001_P0_ND0_peak17,narrow,0.0,mean,Mobile Satellite
+EDD_2023-03-11T14_58_01,scan_001_P0_ND0,scan_001_P0_ND0_peak18,narrow,0.0,mean,Mobile Satellite
+EDD_2023-03-11T14_58_01,scan_001_P0_ND0,scan_001_P0_ND0_peak19,narrow,0.0,mean,Mobile Satellite
+EDD_2023-03-11T14_58_01,scan_001_P0_ND0,scan_001_P0_ND0_peak2,narrow,0.472,mean,Cellular GSM Downlink
+EDD_2023-03-11T14_58_01,scan_001_P0_ND0,scan_001_P0_ND0_peak20,narrow,0.0,mean,Mobile Satellite
+EDD_2023-03-11T14_58_01,scan_001_P0_ND0,scan_001_P0_ND0_peak21,narrow,0.314,mean,Mobile Satellite
+EDD_2023-03-11T14_58_01,scan_001_P0_ND0,scan_001_P0_ND0_peak22,broad,16.981,mean,Mobile Satellite
+EDD_2023-03-11T14_58_01,scan_001_P0_ND0,scan_001_P0_ND0_peak23,narrow,0.0,mean,Mobile Satellite
+EDD_2023-03-11T14_58_01,scan_001_P0_ND0,scan_001_P0_ND0_peak24,narrow,0.0,mean,Mobile Satellite
+EDD_2023-03-11T14_58_01,scan_001_P0_ND0,scan_001_P0_ND0_peak25,narrow,0.0,mean,Mobile Satellite
+EDD_2023-03-11T14_58_01,scan_001_P0_ND0,scan_001_P0_ND0_peak26,narrow,0.0,mean,Mobile Satellite
+EDD_2023-03-11T14_58_01,scan_001_P0_ND0,scan_001_P0_ND0_peak27,narrow,13.994,both,UMTS Downlink
+EDD_2023-03-11T14_58_01,scan_001_P0_ND0,scan_001_P0_ND0_peak28,narrow,0.0,mean,UMTS Downlink
+EDD_2023-03-11T14_58_01,scan_001_P0_ND0,scan_001_P0_ND0_peak29,narrow,4.403,mean,UMTS Downlink
+EDD_2023-03-11T14_58_01,scan_001_P0_ND0,scan_001_P0_ND0_peak3,narrow,0.0,mean,Cellular GSM Downlink
+EDD_2023-03-11T14_58_01,scan_001_P0_ND0,scan_001_P0_ND0_peak30,narrow,2.673,mean,UMTS Downlink
+EDD_2023-03-11T14_58_01,scan_001_P0_ND0,scan_001_P0_ND0_peak31,narrow,2.044,mean,UMTS Downlink
+EDD_2023-03-11T14_58_01,scan_001_P0_ND0,scan_001_P0_ND0_peak32,narrow,2.987,mean,UMTS Downlink
+EDD_2023-03-11T14_58_01,scan_001_P0_ND0,scan_001_P0_ND0_peak33,narrow,0.0,both,Mobile Satellite
+EDD_2023-03-11T14_58_01,scan_001_P0_ND0,scan_001_P0_ND0_peak34,narrow,10.22,both,Mobile Satellite
+EDD_2023-03-11T14_58_01,scan_001_P0_ND0,scan_001_P0_ND0_peak35,narrow,8.491,both,Mobile Satellite
+EDD_2023-03-11T14_58_01,scan_001_P0_ND0,scan_001_P0_ND0_peak36,narrow,7.075,mean,Mobile Satellite
+EDD_2023-03-11T14_58_01,scan_001_P0_ND0,scan_001_P0_ND0_peak37,narrow,0.314,mean,Mobile Satellite
+EDD_2023-03-11T14_58_01,scan_001_P0_ND0,scan_001_P0_ND0_peak38,narrow,0.0,mean,Mobile Satellite
+EDD_2023-03-11T14_58_01,scan_001_P0_ND0,scan_001_P0_ND0_peak39,narrow,32.075,both,Mobile Satellite
+EDD_2023-03-11T14_58_01,scan_001_P0_ND0,scan_001_P0_ND0_peak4,narrow,1.73,occupancy,Cellular GSM Downlink
+EDD_2023-03-11T14_58_01,scan_001_P0_ND0,scan_001_P0_ND0_peak40,narrow,31.132,both,Mobile Satellite
+EDD_2023-03-11T14_58_01,scan_001_P0_ND0,scan_001_P0_ND0_peak41,narrow,32.704,both,Mobile Satellite
+EDD_2023-03-11T14_58_01,scan_001_P0_ND0,scan_001_P0_ND0_peak42,narrow,24.214,both,Mobile Satellite
+EDD_2023-03-11T14_58_01,scan_001_P0_ND0,scan_001_P0_ND0_peak43,broad,100.0,both,Mobile Satellite
+EDD_2023-03-11T14_58_01,scan_001_P0_ND0,scan_001_P0_ND0_peak44,narrow,100.0,both,Mobile Satellite
+EDD_2023-03-11T14_58_01,scan_001_P0_ND0,scan_001_P0_ND0_peak45,narrow,0.0,mean,Space Research / EESS
+EDD_2023-03-11T14_58_01,scan_001_P0_ND0,scan_001_P0_ND0_peak46,narrow,0.629,mean,Space Research / EESS
+EDD_2023-03-11T14_58_01,scan_001_P0_ND0,scan_001_P0_ND0_peak47,narrow,0.0,mean,Space Research / EESS
+EDD_2023-03-11T14_58_01,scan_001_P0_ND0,scan_001_P0_ND0_peak48,narrow,0.0,mean,Space Research / EESS
+EDD_2023-03-11T14_58_01,scan_001_P0_ND0,scan_001_P0_ND0_peak49,narrow,0.0,mean,Space Research / EESS
+EDD_2023-03-11T14_58_01,scan_001_P0_ND0,scan_001_P0_ND0_peak5,narrow,3.302,occupancy,Cellular GSM Downlink
+EDD_2023-03-11T14_58_01,scan_001_P0_ND0,scan_001_P0_ND0_peak50,narrow,0.314,mean,Space Research / EESS
+EDD_2023-03-11T14_58_01,scan_001_P0_ND0,scan_001_P0_ND0_peak51,narrow,0.0,mean,Space Research / EESS
+EDD_2023-03-11T14_58_01,scan_001_P0_ND0,scan_001_P0_ND0_peak52,narrow,1.415,mean,Space Research / EESS
+EDD_2023-03-11T14_58_01,scan_001_P0_ND0,scan_001_P0_ND0_peak53,narrow,0.0,mean,Space Research / EESS
+EDD_2023-03-11T14_58_01,scan_001_P0_ND0,scan_001_P0_ND0_peak54,narrow,0.472,mean,Space Research / EESS
+EDD_2023-03-11T14_58_01,scan_001_P0_ND0,scan_001_P0_ND0_peak55,narrow,2.516,mean,Space Research / EESS
+EDD_2023-03-11T14_58_01,scan_001_P0_ND0,scan_001_P0_ND0_peak56,narrow,0.0,mean,Space Research / EESS
+EDD_2023-03-11T14_58_01,scan_001_P0_ND0,scan_001_P0_ND0_peak57,broad,87.264,mean,Space Research / EESS
+EDD_2023-03-11T14_58_01,scan_001_P0_ND0,scan_001_P0_ND0_peak58,narrow,0.0,mean,Space Research / EESS
+EDD_2023-03-11T14_58_01,scan_001_P0_ND0,scan_001_P0_ND0_peak59,narrow,18.868,both,Space Research / EESS
+EDD_2023-03-11T14_58_01,scan_001_P0_ND0,scan_001_P0_ND0_peak6,narrow,0.0,mean,UMTS Uplink
+EDD_2023-03-11T14_58_01,scan_001_P0_ND0,scan_001_P0_ND0_peak60,narrow,0.0,mean,Space Research / EESS
+EDD_2023-03-11T14_58_01,scan_001_P0_ND0,scan_001_P0_ND0_peak61,broad,72.642,mean,IMT 2300 (4G/5G)
+EDD_2023-03-11T14_58_01,scan_001_P0_ND0,scan_001_P0_ND0_peak62,broad,89.308,mean,IMT 2300 (4G/5G)
+EDD_2023-03-11T14_58_01,scan_001_P0_ND0,scan_001_P0_ND0_peak63,narrow,77.987,both,IMT 2300 (4G/5G)
+EDD_2023-03-11T14_58_01,scan_001_P0_ND0,scan_001_P0_ND0_peak64,broad,17.925,both,Gap: ISM to LTE 2600
+EDD_2023-03-11T14_58_01,scan_001_P0_ND0,scan_001_P0_ND0_peak65,broad,2.201,mean,Gap: ISM to LTE 2600
+EDD_2023-03-11T14_58_01,scan_001_P0_ND0,scan_001_P0_ND0_peak66,narrow,88.522,both,Gap: ISM to LTE 2600
+EDD_2023-03-11T14_58_01,scan_001_P0_ND0,scan_001_P0_ND0_peak67,narrow,71.855,both,LTE / 5G (2600 band)
+EDD_2023-03-11T14_58_01,scan_001_P0_ND0,scan_001_P0_ND0_peak68,broad,0.0,mean,Weather Radar
+EDD_2023-03-11T14_58_01,scan_001_P0_ND0,scan_001_P0_ND0_peak69,broad,6.289,mean,Microwave Backhaul
+EDD_2023-03-11T14_58_01,scan_001_P0_ND0,scan_001_P0_ND0_peak7,narrow,0.0,mean,UMTS Uplink
+EDD_2023-03-11T14_58_01,scan_001_P0_ND0,scan_001_P0_ND0_peak70,broad,0.0,mean,5G NR (n78)
+EDD_2023-03-11T14_58_01,scan_001_P0_ND0,scan_001_P0_ND0_peak71,broad,52.673,both,5G NR (n78)
+EDD_2023-03-11T14_58_01,scan_001_P0_ND0,scan_001_P0_ND0_peak72,narrow,0.786,mean,5G NR (n78)
+EDD_2023-03-11T14_58_01,scan_001_P0_ND0,scan_001_P0_ND0_peak73,narrow,0.0,mean,5G NR (n78)
+EDD_2023-03-11T14_58_01,scan_001_P0_ND0,scan_001_P0_ND0_peak74,narrow,0.0,mean,5G NR (n78)
+EDD_2023-03-11T14_58_01,scan_001_P0_ND0,scan_001_P0_ND0_peak8,narrow,0.0,mean,UMTS Uplink
+EDD_2023-03-11T14_58_01,scan_001_P0_ND0,scan_001_P0_ND0_peak9,broad,100.0,both,Mobile Satellite
+EDD_2023-03-11T14_58_01,scan_001_P1_ND0,scan_001_P1_ND0_peak0,broad,100.0,both,Cellular GSM Downlink
+EDD_2023-03-11T14_58_01,scan_001_P1_ND0,scan_001_P1_ND0_peak1,narrow,100.0,both,Cellular GSM Downlink
+EDD_2023-03-11T14_58_01,scan_001_P1_ND0,scan_001_P1_ND0_peak10,narrow,0.0,mean,UMTS Downlink
+EDD_2023-03-11T14_58_01,scan_001_P1_ND0,scan_001_P1_ND0_peak11,narrow,1.572,mean,UMTS Downlink
+EDD_2023-03-11T14_58_01,scan_001_P1_ND0,scan_001_P1_ND0_peak12,narrow,0.0,mean,UMTS Downlink
+EDD_2023-03-11T14_58_01,scan_001_P1_ND0,scan_001_P1_ND0_peak13,narrow,0.472,mean,UMTS Downlink
+EDD_2023-03-11T14_58_01,scan_001_P1_ND0,scan_001_P1_ND0_peak14,narrow,1.73,mean,UMTS Downlink
+EDD_2023-03-11T14_58_01,scan_001_P1_ND0,scan_001_P1_ND0_peak15,narrow,21.541,both,UMTS Downlink
+EDD_2023-03-11T14_58_01,scan_001_P1_ND0,scan_001_P1_ND0_peak16,narrow,3.931,both,UMTS Downlink
+EDD_2023-03-11T14_58_01,scan_001_P1_ND0,scan_001_P1_ND0_peak17,narrow,30.346,both,UMTS Downlink
+EDD_2023-03-11T14_58_01,scan_001_P1_ND0,scan_001_P1_ND0_peak18,narrow,0.0,mean,UMTS Downlink
+EDD_2023-03-11T14_58_01,scan_001_P1_ND0,scan_001_P1_ND0_peak19,narrow,0.0,mean,UMTS Downlink
+EDD_2023-03-11T14_58_01,scan_001_P1_ND0,scan_001_P1_ND0_peak2,narrow,0.943,mean,Cellular GSM Downlink
+EDD_2023-03-11T14_58_01,scan_001_P1_ND0,scan_001_P1_ND0_peak20,narrow,1.415,mean,UMTS Downlink
+EDD_2023-03-11T14_58_01,scan_001_P1_ND0,scan_001_P1_ND0_peak21,narrow,3.145,mean,UMTS Downlink
+EDD_2023-03-11T14_58_01,scan_001_P1_ND0,scan_001_P1_ND0_peak22,narrow,0.0,mean,UMTS Downlink
+EDD_2023-03-11T14_58_01,scan_001_P1_ND0,scan_001_P1_ND0_peak23,narrow,0.786,mean,UMTS Downlink
+EDD_2023-03-11T14_58_01,scan_001_P1_ND0,scan_001_P1_ND0_peak24,broad,81.132,both,UMTS Downlink
+EDD_2023-03-11T14_58_01,scan_001_P1_ND0,scan_001_P1_ND0_peak25,narrow,0.472,mean,UMTS Downlink
+EDD_2023-03-11T14_58_01,scan_001_P1_ND0,scan_001_P1_ND0_peak26,narrow,0.0,mean,UMTS Downlink
+EDD_2023-03-11T14_58_01,scan_001_P1_ND0,scan_001_P1_ND0_peak27,narrow,32.704,both,UMTS Downlink
+EDD_2023-03-11T14_58_01,scan_001_P1_ND0,scan_001_P1_ND0_peak28,narrow,2.201,mean,UMTS Downlink
+EDD_2023-03-11T14_58_01,scan_001_P1_ND0,scan_001_P1_ND0_peak29,narrow,0.472,mean,UMTS Downlink
+EDD_2023-03-11T14_58_01,scan_001_P1_ND0,scan_001_P1_ND0_peak3,narrow,0.943,occupancy,Cellular GSM Downlink
+EDD_2023-03-11T14_58_01,scan_001_P1_ND0,scan_001_P1_ND0_peak30,narrow,36.792,both,Mobile Satellite
+EDD_2023-03-11T14_58_01,scan_001_P1_ND0,scan_001_P1_ND0_peak31,narrow,39.937,both,Mobile Satellite
+EDD_2023-03-11T14_58_01,scan_001_P1_ND0,scan_001_P1_ND0_peak32,narrow,30.975,both,Mobile Satellite
+EDD_2023-03-11T14_58_01,scan_001_P1_ND0,scan_001_P1_ND0_peak33,narrow,0.786,mean,Mobile Satellite
+EDD_2023-03-11T14_58_01,scan_001_P1_ND0,scan_001_P1_ND0_peak34,narrow,46.069,both,Mobile Satellite
+EDD_2023-03-11T14_58_01,scan_001_P1_ND0,scan_001_P1_ND0_peak35,narrow,3.145,both,Mobile Satellite
+EDD_2023-03-11T14_58_01,scan_001_P1_ND0,scan_001_P1_ND0_peak36,narrow,0.0,mean,Mobile Satellite
+EDD_2023-03-11T14_58_01,scan_001_P1_ND0,scan_001_P1_ND0_peak37,narrow,47.17,both,Mobile Satellite
+EDD_2023-03-11T14_58_01,scan_001_P1_ND0,scan_001_P1_ND0_peak38,narrow,49.528,both,Mobile Satellite
+EDD_2023-03-11T14_58_01,scan_001_P1_ND0,scan_001_P1_ND0_peak39,narrow,47.642,both,Mobile Satellite
+EDD_2023-03-11T14_58_01,scan_001_P1_ND0,scan_001_P1_ND0_peak4,broad,100.0,both,Mobile Satellite
+EDD_2023-03-11T14_58_01,scan_001_P1_ND0,scan_001_P1_ND0_peak40,narrow,0.0,occupancy,Mobile Satellite
+EDD_2023-03-11T14_58_01,scan_001_P1_ND0,scan_001_P1_ND0_peak41,narrow,28.459,both,Mobile Satellite
+EDD_2023-03-11T14_58_01,scan_001_P1_ND0,scan_001_P1_ND0_peak42,broad,100.0,both,Mobile Satellite
+EDD_2023-03-11T14_58_01,scan_001_P1_ND0,scan_001_P1_ND0_peak43,narrow,100.0,both,Mobile Satellite
+EDD_2023-03-11T14_58_01,scan_001_P1_ND0,scan_001_P1_ND0_peak44,narrow,0.0,mean,Space Research / EESS
+EDD_2023-03-11T14_58_01,scan_001_P1_ND0,scan_001_P1_ND0_peak45,narrow,0.314,mean,Space Research / EESS
+EDD_2023-03-11T14_58_01,scan_001_P1_ND0,scan_001_P1_ND0_peak46,narrow,0.0,mean,Space Research / EESS
+EDD_2023-03-11T14_58_01,scan_001_P1_ND0,scan_001_P1_ND0_peak47,narrow,0.0,mean,Space Research / EESS
+EDD_2023-03-11T14_58_01,scan_001_P1_ND0,scan_001_P1_ND0_peak48,narrow,1.258,mean,Space Research / EESS
+EDD_2023-03-11T14_58_01,scan_001_P1_ND0,scan_001_P1_ND0_peak49,narrow,1.572,mean,Space Research / EESS
+EDD_2023-03-11T14_58_01,scan_001_P1_ND0,scan_001_P1_ND0_peak5,narrow,100.0,both,Mobile Satellite
+EDD_2023-03-11T14_58_01,scan_001_P1_ND0,scan_001_P1_ND0_peak50,narrow,0.943,mean,Space Research / EESS
+EDD_2023-03-11T14_58_01,scan_001_P1_ND0,scan_001_P1_ND0_peak51,narrow,4.088,both,Space Research / EESS
+EDD_2023-03-11T14_58_01,scan_001_P1_ND0,scan_001_P1_ND0_peak52,narrow,0.786,mean,Space Research / EESS
+EDD_2023-03-11T14_58_01,scan_001_P1_ND0,scan_001_P1_ND0_peak53,narrow,0.0,mean,Space Research / EESS
+EDD_2023-03-11T14_58_01,scan_001_P1_ND0,scan_001_P1_ND0_peak54,narrow,11.478,both,Space Research / EESS
+EDD_2023-03-11T14_58_01,scan_001_P1_ND0,scan_001_P1_ND0_peak55,narrow,0.0,mean,Space Research / EESS
+EDD_2023-03-11T14_58_01,scan_001_P1_ND0,scan_001_P1_ND0_peak56,broad,63.994,mean,IMT 2300 (4G/5G)
+EDD_2023-03-11T14_58_01,scan_001_P1_ND0,scan_001_P1_ND0_peak57,narrow,82.547,both,IMT 2300 (4G/5G)
+EDD_2023-03-11T14_58_01,scan_001_P1_ND0,scan_001_P1_ND0_peak58,broad,85.377,both,IMT 2300 (4G/5G)
+EDD_2023-03-11T14_58_01,scan_001_P1_ND0,scan_001_P1_ND0_peak59,broad,90.566,mean,IMT 2300 (4G/5G)
+EDD_2023-03-11T14_58_01,scan_001_P1_ND0,scan_001_P1_ND0_peak6,narrow,27.987,both,UMTS Downlink
+EDD_2023-03-11T14_58_01,scan_001_P1_ND0,scan_001_P1_ND0_peak60,broad,2.044,both,Gap: ISM to LTE 2600
+EDD_2023-03-11T14_58_01,scan_001_P1_ND0,scan_001_P1_ND0_peak61,broad,5.66,mean,Gap: ISM to LTE 2600
+EDD_2023-03-11T14_58_01,scan_001_P1_ND0,scan_001_P1_ND0_peak62,narrow,100.0,both,Gap: ISM to LTE 2600
+EDD_2023-03-11T14_58_01,scan_001_P1_ND0,scan_001_P1_ND0_peak63,narrow,18.396,both,LTE / 5G (2600 band)
+EDD_2023-03-11T14_58_01,scan_001_P1_ND0,scan_001_P1_ND0_peak64,broad,0.0,mean,LTE / 5G (2600 band)
+EDD_2023-03-11T14_58_01,scan_001_P1_ND0,scan_001_P1_ND0_peak65,broad,5.975,mean,Air Traffic Radar
+EDD_2023-03-11T14_58_01,scan_001_P1_ND0,scan_001_P1_ND0_peak66,broad,1.73,mean,Air Traffic Radar
+EDD_2023-03-11T14_58_01,scan_001_P1_ND0,scan_001_P1_ND0_peak67,broad,14.151,mean,Microwave Backhaul
+EDD_2023-03-11T14_58_01,scan_001_P1_ND0,scan_001_P1_ND0_peak68,broad,13.679,occupancy,Microwave Backhaul
+EDD_2023-03-11T14_58_01,scan_001_P1_ND0,scan_001_P1_ND0_peak69,broad,1.258,mean,Microwave Backhaul
+EDD_2023-03-11T14_58_01,scan_001_P1_ND0,scan_001_P1_ND0_peak7,narrow,2.673,mean,UMTS Downlink
+EDD_2023-03-11T14_58_01,scan_001_P1_ND0,scan_001_P1_ND0_peak70,broad,87.736,both,5G NR (n78)
+EDD_2023-03-11T14_58_01,scan_001_P1_ND0,scan_001_P1_ND0_peak71,narrow,4.245,mean,5G NR (n78)
+EDD_2023-03-11T14_58_01,scan_001_P1_ND0,scan_001_P1_ND0_peak72,narrow,0.0,mean,5G NR (n78)
+EDD_2023-03-11T14_58_01,scan_001_P1_ND0,scan_001_P1_ND0_peak73,narrow,5.975,mean,5G NR (n78)
+EDD_2023-03-11T14_58_01,scan_001_P1_ND0,scan_001_P1_ND0_peak8,narrow,1.258,mean,UMTS Downlink
+EDD_2023-03-11T14_58_01,scan_001_P1_ND0,scan_001_P1_ND0_peak9,broad,93.239,both,UMTS Downlink
+EDD_2023-04-18T18_40_20,scan_000_P0_ND0,scan_000_P0_ND0_peak0,broad,100.0,both,Cellular GSM Downlink
+EDD_2023-04-18T18_40_20,scan_000_P0_ND0,scan_000_P0_ND0_peak1,narrow,100.0,both,Cellular GSM Downlink
+EDD_2023-04-18T18_40_20,scan_000_P0_ND0,scan_000_P0_ND0_peak10,narrow,100.0,both,Mobile Satellite
+EDD_2023-04-18T18_40_20,scan_000_P0_ND0,scan_000_P0_ND0_peak11,broad,92.476,mean,Mobile Satellite
+EDD_2023-04-18T18_40_20,scan_000_P0_ND0,scan_000_P0_ND0_peak12,broad,100.0,mean,Mobile Satellite
+EDD_2023-04-18T18_40_20,scan_000_P0_ND0,scan_000_P0_ND0_peak13,narrow,46.238,mean,Mobile Satellite
+EDD_2023-04-18T18_40_20,scan_000_P0_ND0,scan_000_P0_ND0_peak14,narrow,0.0,mean,Mobile Satellite
+EDD_2023-04-18T18_40_20,scan_000_P0_ND0,scan_000_P0_ND0_peak15,narrow,2.821,mean,Mobile Satellite
+EDD_2023-04-18T18_40_20,scan_000_P0_ND0,scan_000_P0_ND0_peak16,narrow,0.47,mean,Mobile Satellite
+EDD_2023-04-18T18_40_20,scan_000_P0_ND0,scan_000_P0_ND0_peak17,narrow,0.47,mean,Mobile Satellite
+EDD_2023-04-18T18_40_20,scan_000_P0_ND0,scan_000_P0_ND0_peak18,narrow,0.784,mean,Mobile Satellite
+EDD_2023-04-18T18_40_20,scan_000_P0_ND0,scan_000_P0_ND0_peak19,narrow,0.0,mean,Mobile Satellite
+EDD_2023-04-18T18_40_20,scan_000_P0_ND0,scan_000_P0_ND0_peak2,narrow,0.0,mean,Cellular GSM Downlink
+EDD_2023-04-18T18_40_20,scan_000_P0_ND0,scan_000_P0_ND0_peak20,narrow,0.0,mean,Mobile Satellite
+EDD_2023-04-18T18_40_20,scan_000_P0_ND0,scan_000_P0_ND0_peak21,narrow,0.0,mean,Mobile Satellite
+EDD_2023-04-18T18_40_20,scan_000_P0_ND0,scan_000_P0_ND0_peak22,broad,72.727,both,Mobile Satellite
+EDD_2023-04-18T18_40_20,scan_000_P0_ND0,scan_000_P0_ND0_peak23,narrow,0.0,mean,Mobile Satellite
+EDD_2023-04-18T18_40_20,scan_000_P0_ND0,scan_000_P0_ND0_peak24,narrow,1.724,mean,Mobile Satellite
+EDD_2023-04-18T18_40_20,scan_000_P0_ND0,scan_000_P0_ND0_peak25,narrow,0.94,mean,Mobile Satellite
+EDD_2023-04-18T18_40_20,scan_000_P0_ND0,scan_000_P0_ND0_peak26,narrow,0.47,mean,Mobile Satellite
+EDD_2023-04-18T18_40_20,scan_000_P0_ND0,scan_000_P0_ND0_peak27,narrow,1.724,mean,Mobile Satellite
+EDD_2023-04-18T18_40_20,scan_000_P0_ND0,scan_000_P0_ND0_peak28,narrow,1.567,mean,Mobile Satellite
+EDD_2023-04-18T18_40_20,scan_000_P0_ND0,scan_000_P0_ND0_peak29,narrow,0.0,mean,Mobile Satellite
+EDD_2023-04-18T18_40_20,scan_000_P0_ND0,scan_000_P0_ND0_peak3,narrow,4.859,both,Cellular GSM Downlink
+EDD_2023-04-18T18_40_20,scan_000_P0_ND0,scan_000_P0_ND0_peak30,narrow,0.0,mean,Mobile Satellite
+EDD_2023-04-18T18_40_20,scan_000_P0_ND0,scan_000_P0_ND0_peak31,narrow,30.564,mean,Mobile Satellite
+EDD_2023-04-18T18_40_20,scan_000_P0_ND0,scan_000_P0_ND0_peak32,narrow,46.865,both,Mobile Satellite
+EDD_2023-04-18T18_40_20,scan_000_P0_ND0,scan_000_P0_ND0_peak33,narrow,84.483,both,Mobile Satellite
+EDD_2023-04-18T18_40_20,scan_000_P0_ND0,scan_000_P0_ND0_peak34,narrow,82.759,both,Mobile Satellite
+EDD_2023-04-18T18_40_20,scan_000_P0_ND0,scan_000_P0_ND0_peak35,narrow,15.361,both,Mobile Satellite
+EDD_2023-04-18T18_40_20,scan_000_P0_ND0,scan_000_P0_ND0_peak36,narrow,64.577,both,Mobile Satellite
+EDD_2023-04-18T18_40_20,scan_000_P0_ND0,scan_000_P0_ND0_peak37,narrow,66.614,both,Mobile Satellite
+EDD_2023-04-18T18_40_20,scan_000_P0_ND0,scan_000_P0_ND0_peak38,narrow,65.987,both,Mobile Satellite
+EDD_2023-04-18T18_40_20,scan_000_P0_ND0,scan_000_P0_ND0_peak39,narrow,34.013,both,Mobile Satellite
+EDD_2023-04-18T18_40_20,scan_000_P0_ND0,scan_000_P0_ND0_peak4,narrow,0.0,mean,Cellular GSM Downlink
+EDD_2023-04-18T18_40_20,scan_000_P0_ND0,scan_000_P0_ND0_peak40,narrow,11.912,mean,Mobile Satellite
+EDD_2023-04-18T18_40_20,scan_000_P0_ND0,scan_000_P0_ND0_peak41,narrow,26.176,both,Mobile Satellite
+EDD_2023-04-18T18_40_20,scan_000_P0_ND0,scan_000_P0_ND0_peak42,narrow,20.376,both,Mobile Satellite
+EDD_2023-04-18T18_40_20,scan_000_P0_ND0,scan_000_P0_ND0_peak43,narrow,72.1,both,Mobile Satellite
+EDD_2023-04-18T18_40_20,scan_000_P0_ND0,scan_000_P0_ND0_peak44,narrow,35.893,both,Mobile Satellite
+EDD_2023-04-18T18_40_20,scan_000_P0_ND0,scan_000_P0_ND0_peak45,narrow,58.464,both,Mobile Satellite
+EDD_2023-04-18T18_40_20,scan_000_P0_ND0,scan_000_P0_ND0_peak46,broad,100.0,both,Mobile Satellite
+EDD_2023-04-18T18_40_20,scan_000_P0_ND0,scan_000_P0_ND0_peak47,narrow,100.0,both,Space Research / EESS
+EDD_2023-04-18T18_40_20,scan_000_P0_ND0,scan_000_P0_ND0_peak48,narrow,0.0,mean,Space Research / EESS
+EDD_2023-04-18T18_40_20,scan_000_P0_ND0,scan_000_P0_ND0_peak49,narrow,0.0,mean,Space Research / EESS
+EDD_2023-04-18T18_40_20,scan_000_P0_ND0,scan_000_P0_ND0_peak5,narrow,1.881,mean,Cellular GSM Downlink
+EDD_2023-04-18T18_40_20,scan_000_P0_ND0,scan_000_P0_ND0_peak50,narrow,0.0,mean,Space Research / EESS
+EDD_2023-04-18T18_40_20,scan_000_P0_ND0,scan_000_P0_ND0_peak51,narrow,0.0,mean,Space Research / EESS
+EDD_2023-04-18T18_40_20,scan_000_P0_ND0,scan_000_P0_ND0_peak52,narrow,0.0,mean,Space Research / EESS
+EDD_2023-04-18T18_40_20,scan_000_P0_ND0,scan_000_P0_ND0_peak53,narrow,0.47,mean,Space Research / EESS
+EDD_2023-04-18T18_40_20,scan_000_P0_ND0,scan_000_P0_ND0_peak54,narrow,0.0,mean,Space Research / EESS
+EDD_2023-04-18T18_40_20,scan_000_P0_ND0,scan_000_P0_ND0_peak55,narrow,0.47,mean,Space Research / EESS
+EDD_2023-04-18T18_40_20,scan_000_P0_ND0,scan_000_P0_ND0_peak56,narrow,14.734,both,Space Research / EESS
+EDD_2023-04-18T18_40_20,scan_000_P0_ND0,scan_000_P0_ND0_peak57,narrow,24.922,both,Space Research / EESS
+EDD_2023-04-18T18_40_20,scan_000_P0_ND0,scan_000_P0_ND0_peak58,broad,99.687,mean,Space Research / EESS
+EDD_2023-04-18T18_40_20,scan_000_P0_ND0,scan_000_P0_ND0_peak59,narrow,0.0,mean,Space Research / EESS
+EDD_2023-04-18T18_40_20,scan_000_P0_ND0,scan_000_P0_ND0_peak6,narrow,0.627,occupancy,Cellular GSM Downlink
+EDD_2023-04-18T18_40_20,scan_000_P0_ND0,scan_000_P0_ND0_peak60,narrow,0.0,mean,Space Research / EESS
+EDD_2023-04-18T18_40_20,scan_000_P0_ND0,scan_000_P0_ND0_peak61,narrow,76.019,both,Space Research / EESS
+EDD_2023-04-18T18_40_20,scan_000_P0_ND0,scan_000_P0_ND0_peak62,narrow,15.361,both,Space Research / EESS
+EDD_2023-04-18T18_40_20,scan_000_P0_ND0,scan_000_P0_ND0_peak63,narrow,1.724,mean,Space Research / EESS
+EDD_2023-04-18T18_40_20,scan_000_P0_ND0,scan_000_P0_ND0_peak64,broad,35.893,both,Space Research / EESS
+EDD_2023-04-18T18_40_20,scan_000_P0_ND0,scan_000_P0_ND0_peak65,broad,92.633,mean,IMT 2300 (4G/5G)
+EDD_2023-04-18T18_40_20,scan_000_P0_ND0,scan_000_P0_ND0_peak66,narrow,100.0,both,IMT 2300 (4G/5G)
+EDD_2023-04-18T18_40_20,scan_000_P0_ND0,scan_000_P0_ND0_peak67,broad,100.0,mean,IMT 2300 (4G/5G)
+EDD_2023-04-18T18_40_20,scan_000_P0_ND0,scan_000_P0_ND0_peak68,narrow,66.144,both,Gap: ISM to LTE 2600
+EDD_2023-04-18T18_40_20,scan_000_P0_ND0,scan_000_P0_ND0_peak69,narrow,100.0,both,LTE / 5G (2600 band)
+EDD_2023-04-18T18_40_20,scan_000_P0_ND0,scan_000_P0_ND0_peak7,narrow,4.859,both,Cellular GSM Downlink
+EDD_2023-04-18T18_40_20,scan_000_P0_ND0,scan_000_P0_ND0_peak70,broad,0.0,mean,Air Traffic Radar
+EDD_2023-04-18T18_40_20,scan_000_P0_ND0,scan_000_P0_ND0_peak71,broad,0.0,mean,Weather Radar
+EDD_2023-04-18T18_40_20,scan_000_P0_ND0,scan_000_P0_ND0_peak72,broad,0.627,mean,Weather Radar
+EDD_2023-04-18T18_40_20,scan_000_P0_ND0,scan_000_P0_ND0_peak73,broad,11.912,mean,Microwave Backhaul
+EDD_2023-04-18T18_40_20,scan_000_P0_ND0,scan_000_P0_ND0_peak74,broad,100.0,mean,5G NR (n78)
+EDD_2023-04-18T18_40_20,scan_000_P0_ND0,scan_000_P0_ND0_peak75,narrow,0.0,mean,5G NR (n78)
+EDD_2023-04-18T18_40_20,scan_000_P0_ND0,scan_000_P0_ND0_peak76,narrow,0.0,mean,5G NR (n78)
+EDD_2023-04-18T18_40_20,scan_000_P0_ND0,scan_000_P0_ND0_peak77,narrow,0.0,mean,5G NR (n78)
+EDD_2023-04-18T18_40_20,scan_000_P0_ND0,scan_000_P0_ND0_peak78,narrow,0.0,mean,5G NR (n78)
+EDD_2023-04-18T18_40_20,scan_000_P0_ND0,scan_000_P0_ND0_peak8,narrow,0.0,mean,UMTS Uplink
+EDD_2023-04-18T18_40_20,scan_000_P0_ND0,scan_000_P0_ND0_peak9,broad,100.0,both,Mobile Satellite
+EDD_2023-04-18T18_40_20,scan_000_P1_ND0,scan_000_P1_ND0_peak0,narrow,0.0,mean,Cellular GSM Downlink
+EDD_2023-04-18T18_40_20,scan_000_P1_ND0,scan_000_P1_ND0_peak1,broad,100.0,both,Cellular GSM Downlink
+EDD_2023-04-18T18_40_20,scan_000_P1_ND0,scan_000_P1_ND0_peak10,broad,100.0,both,Mobile Satellite
+EDD_2023-04-18T18_40_20,scan_000_P1_ND0,scan_000_P1_ND0_peak11,narrow,73.511,mean,Mobile Satellite
+EDD_2023-04-18T18_40_20,scan_000_P1_ND0,scan_000_P1_ND0_peak12,broad,62.226,both,Mobile Satellite
+EDD_2023-04-18T18_40_20,scan_000_P1_ND0,scan_000_P1_ND0_peak13,narrow,0.0,mean,Mobile Satellite
+EDD_2023-04-18T18_40_20,scan_000_P1_ND0,scan_000_P1_ND0_peak14,narrow,0.0,mean,Mobile Satellite
+EDD_2023-04-18T18_40_20,scan_000_P1_ND0,scan_000_P1_ND0_peak15,narrow,0.0,mean,Mobile Satellite
+EDD_2023-04-18T18_40_20,scan_000_P1_ND0,scan_000_P1_ND0_peak16,narrow,0.0,mean,Mobile Satellite
+EDD_2023-04-18T18_40_20,scan_000_P1_ND0,scan_000_P1_ND0_peak17,narrow,0.0,mean,Mobile Satellite
+EDD_2023-04-18T18_40_20,scan_000_P1_ND0,scan_000_P1_ND0_peak18,narrow,0.0,mean,Mobile Satellite
+EDD_2023-04-18T18_40_20,scan_000_P1_ND0,scan_000_P1_ND0_peak19,narrow,8.934,mean,Mobile Satellite
+EDD_2023-04-18T18_40_20,scan_000_P1_ND0,scan_000_P1_ND0_peak2,narrow,100.0,both,Cellular GSM Downlink
+EDD_2023-04-18T18_40_20,scan_000_P1_ND0,scan_000_P1_ND0_peak20,narrow,2.508,mean,Mobile Satellite
+EDD_2023-04-18T18_40_20,scan_000_P1_ND0,scan_000_P1_ND0_peak21,narrow,2.038,mean,Mobile Satellite
+EDD_2023-04-18T18_40_20,scan_000_P1_ND0,scan_000_P1_ND0_peak22,narrow,3.292,mean,Mobile Satellite
+EDD_2023-04-18T18_40_20,scan_000_P1_ND0,scan_000_P1_ND0_peak23,broad,81.034,both,Mobile Satellite
+EDD_2023-04-18T18_40_20,scan_000_P1_ND0,scan_000_P1_ND0_peak24,narrow,0.0,mean,Mobile Satellite
+EDD_2023-04-18T18_40_20,scan_000_P1_ND0,scan_000_P1_ND0_peak25,narrow,0.0,mean,Mobile Satellite
+EDD_2023-04-18T18_40_20,scan_000_P1_ND0,scan_000_P1_ND0_peak26,narrow,0.0,mean,Mobile Satellite
+EDD_2023-04-18T18_40_20,scan_000_P1_ND0,scan_000_P1_ND0_peak27,narrow,0.0,mean,Mobile Satellite
+EDD_2023-04-18T18_40_20,scan_000_P1_ND0,scan_000_P1_ND0_peak28,narrow,0.0,mean,Mobile Satellite
+EDD_2023-04-18T18_40_20,scan_000_P1_ND0,scan_000_P1_ND0_peak29,narrow,0.0,mean,Mobile Satellite
+EDD_2023-04-18T18_40_20,scan_000_P1_ND0,scan_000_P1_ND0_peak3,narrow,0.0,mean,Cellular GSM Downlink
+EDD_2023-04-18T18_40_20,scan_000_P1_ND0,scan_000_P1_ND0_peak30,narrow,1.881,mean,Mobile Satellite
+EDD_2023-04-18T18_40_20,scan_000_P1_ND0,scan_000_P1_ND0_peak31,narrow,2.665,mean,Mobile Satellite
+EDD_2023-04-18T18_40_20,scan_000_P1_ND0,scan_000_P1_ND0_peak32,narrow,3.292,mean,Mobile Satellite
+EDD_2023-04-18T18_40_20,scan_000_P1_ND0,scan_000_P1_ND0_peak33,narrow,0.0,mean,Mobile Satellite
+EDD_2023-04-18T18_40_20,scan_000_P1_ND0,scan_000_P1_ND0_peak34,narrow,14.42,mean,Mobile Satellite
+EDD_2023-04-18T18_40_20,scan_000_P1_ND0,scan_000_P1_ND0_peak35,narrow,13.95,both,Mobile Satellite
+EDD_2023-04-18T18_40_20,scan_000_P1_ND0,scan_000_P1_ND0_peak36,narrow,13.323,both,Mobile Satellite
+EDD_2023-04-18T18_40_20,scan_000_P1_ND0,scan_000_P1_ND0_peak37,narrow,25.705,both,Mobile Satellite
+EDD_2023-04-18T18_40_20,scan_000_P1_ND0,scan_000_P1_ND0_peak38,narrow,24.451,both,Mobile Satellite
+EDD_2023-04-18T18_40_20,scan_000_P1_ND0,scan_000_P1_ND0_peak39,narrow,27.273,both,Mobile Satellite
+EDD_2023-04-18T18_40_20,scan_000_P1_ND0,scan_000_P1_ND0_peak4,narrow,2.038,both,Cellular GSM Downlink
+EDD_2023-04-18T18_40_20,scan_000_P1_ND0,scan_000_P1_ND0_peak40,broad,99.687,mean,Mobile Satellite
+EDD_2023-04-18T18_40_20,scan_000_P1_ND0,scan_000_P1_ND0_peak41,narrow,40.596,both,Mobile Satellite
+EDD_2023-04-18T18_40_20,scan_000_P1_ND0,scan_000_P1_ND0_peak42,narrow,19.749,mean,Mobile Satellite
+EDD_2023-04-18T18_40_20,scan_000_P1_ND0,scan_000_P1_ND0_peak43,broad,100.0,both,Mobile Satellite
+EDD_2023-04-18T18_40_20,scan_000_P1_ND0,scan_000_P1_ND0_peak44,narrow,100.0,both,Space Research / EESS
+EDD_2023-04-18T18_40_20,scan_000_P1_ND0,scan_000_P1_ND0_peak45,narrow,0.0,mean,Space Research / EESS
+EDD_2023-04-18T18_40_20,scan_000_P1_ND0,scan_000_P1_ND0_peak46,narrow,0.0,mean,Space Research / EESS
+EDD_2023-04-18T18_40_20,scan_000_P1_ND0,scan_000_P1_ND0_peak47,narrow,0.0,mean,Space Research / EESS
+EDD_2023-04-18T18_40_20,scan_000_P1_ND0,scan_000_P1_ND0_peak48,narrow,0.0,mean,Space Research / EESS
+EDD_2023-04-18T18_40_20,scan_000_P1_ND0,scan_000_P1_ND0_peak49,narrow,1.097,mean,Space Research / EESS
+EDD_2023-04-18T18_40_20,scan_000_P1_ND0,scan_000_P1_ND0_peak5,narrow,0.0,mean,Cellular GSM Downlink
+EDD_2023-04-18T18_40_20,scan_000_P1_ND0,scan_000_P1_ND0_peak50,narrow,0.0,mean,Space Research / EESS
+EDD_2023-04-18T18_40_20,scan_000_P1_ND0,scan_000_P1_ND0_peak51,narrow,3.605,mean,Space Research / EESS
+EDD_2023-04-18T18_40_20,scan_000_P1_ND0,scan_000_P1_ND0_peak52,narrow,0.0,mean,Space Research / EESS
+EDD_2023-04-18T18_40_20,scan_000_P1_ND0,scan_000_P1_ND0_peak53,narrow,0.0,mean,Space Research / EESS
+EDD_2023-04-18T18_40_20,scan_000_P1_ND0,scan_000_P1_ND0_peak54,narrow,0.0,mean,Space Research / EESS
+EDD_2023-04-18T18_40_20,scan_000_P1_ND0,scan_000_P1_ND0_peak55,narrow,0.0,mean,Space Research / EESS
+EDD_2023-04-18T18_40_20,scan_000_P1_ND0,scan_000_P1_ND0_peak56,narrow,0.0,mean,Space Research / EESS
+EDD_2023-04-18T18_40_20,scan_000_P1_ND0,scan_000_P1_ND0_peak57,narrow,0.0,mean,Space Research / EESS
+EDD_2023-04-18T18_40_20,scan_000_P1_ND0,scan_000_P1_ND0_peak58,narrow,0.0,mean,Space Research / EESS
+EDD_2023-04-18T18_40_20,scan_000_P1_ND0,scan_000_P1_ND0_peak59,narrow,0.0,mean,Space Research / EESS
+EDD_2023-04-18T18_40_20,scan_000_P1_ND0,scan_000_P1_ND0_peak6,narrow,13.636,both,Cellular GSM Downlink
+EDD_2023-04-18T18_40_20,scan_000_P1_ND0,scan_000_P1_ND0_peak60,narrow,21.317,both,Space Research / EESS
+EDD_2023-04-18T18_40_20,scan_000_P1_ND0,scan_000_P1_ND0_peak61,broad,84.483,both,Space Research / EESS
+EDD_2023-04-18T18_40_20,scan_000_P1_ND0,scan_000_P1_ND0_peak62,narrow,23.354,mean,Space Research / EESS
+EDD_2023-04-18T18_40_20,scan_000_P1_ND0,scan_000_P1_ND0_peak63,broad,88.245,mean,IMT 2300 (4G/5G)
+EDD_2023-04-18T18_40_20,scan_000_P1_ND0,scan_000_P1_ND0_peak64,narrow,100.0,both,IMT 2300 (4G/5G)
+EDD_2023-04-18T18_40_20,scan_000_P1_ND0,scan_000_P1_ND0_peak65,broad,100.0,mean,IMT 2300 (4G/5G)
+EDD_2023-04-18T18_40_20,scan_000_P1_ND0,scan_000_P1_ND0_peak66,broad,100.0,mean,IMT 2300 (4G/5G)
+EDD_2023-04-18T18_40_20,scan_000_P1_ND0,scan_000_P1_ND0_peak67,broad,1.881,mean,Gap: ISM to LTE 2600
+EDD_2023-04-18T18_40_20,scan_000_P1_ND0,scan_000_P1_ND0_peak68,broad,4.545,mean,Gap: ISM to LTE 2600
+EDD_2023-04-18T18_40_20,scan_000_P1_ND0,scan_000_P1_ND0_peak69,narrow,96.865,both,Gap: ISM to LTE 2600
+EDD_2023-04-18T18_40_20,scan_000_P1_ND0,scan_000_P1_ND0_peak7,narrow,12.696,occupancy,Cellular GSM Downlink
+EDD_2023-04-18T18_40_20,scan_000_P1_ND0,scan_000_P1_ND0_peak70,narrow,54.545,both,LTE / 5G (2600 band)
+EDD_2023-04-18T18_40_20,scan_000_P1_ND0,scan_000_P1_ND0_peak71,broad,0.0,mean,LTE / 5G (2600 band)
+EDD_2023-04-18T18_40_20,scan_000_P1_ND0,scan_000_P1_ND0_peak72,broad,2.351,mean,Air Traffic Radar
+EDD_2023-04-18T18_40_20,scan_000_P1_ND0,scan_000_P1_ND0_peak73,broad,0.627,mean,Air Traffic Radar
+EDD_2023-04-18T18_40_20,scan_000_P1_ND0,scan_000_P1_ND0_peak74,broad,0.0,mean,Air Traffic Radar
+EDD_2023-04-18T18_40_20,scan_000_P1_ND0,scan_000_P1_ND0_peak75,broad,1.724,mean,Microwave Backhaul
+EDD_2023-04-18T18_40_20,scan_000_P1_ND0,scan_000_P1_ND0_peak76,broad,5.016,mean,Microwave Backhaul
+EDD_2023-04-18T18_40_20,scan_000_P1_ND0,scan_000_P1_ND0_peak77,broad,7.21,mean,Microwave Backhaul
+EDD_2023-04-18T18_40_20,scan_000_P1_ND0,scan_000_P1_ND0_peak78,broad,0.0,mean,Microwave Backhaul
+EDD_2023-04-18T18_40_20,scan_000_P1_ND0,scan_000_P1_ND0_peak79,broad,100.0,mean,5G NR (n78)
+EDD_2023-04-18T18_40_20,scan_000_P1_ND0,scan_000_P1_ND0_peak8,narrow,1.881,mean,Cellular GSM Downlink
+EDD_2023-04-18T18_40_20,scan_000_P1_ND0,scan_000_P1_ND0_peak80,narrow,0.0,mean,5G NR (n78)
+EDD_2023-04-18T18_40_20,scan_000_P1_ND0,scan_000_P1_ND0_peak81,narrow,0.0,mean,5G NR (n78)
+EDD_2023-04-18T18_40_20,scan_000_P1_ND0,scan_000_P1_ND0_peak82,narrow,0.0,mean,5G NR (n78)
+EDD_2023-04-18T18_40_20,scan_000_P1_ND0,scan_000_P1_ND0_peak9,narrow,100.0,both,Mobile Satellite
+EDD_2023-04-18T18_40_20,scan_001_P0_ND0,scan_001_P0_ND0_peak0,narrow,0.0,mean,Cellular GSM Downlink
+EDD_2023-04-18T18_40_20,scan_001_P0_ND0,scan_001_P0_ND0_peak1,broad,100.0,both,Cellular GSM Downlink
+EDD_2023-04-18T18_40_20,scan_001_P0_ND0,scan_001_P0_ND0_peak10,broad,100.0,mean,Mobile Satellite
+EDD_2023-04-18T18_40_20,scan_001_P0_ND0,scan_001_P0_ND0_peak11,narrow,50.315,mean,Mobile Satellite
+EDD_2023-04-18T18_40_20,scan_001_P0_ND0,scan_001_P0_ND0_peak12,broad,40.221,occupancy,Mobile Satellite
+EDD_2023-04-18T18_40_20,scan_001_P0_ND0,scan_001_P0_ND0_peak13,narrow,0.0,mean,Mobile Satellite
+EDD_2023-04-18T18_40_20,scan_001_P0_ND0,scan_001_P0_ND0_peak14,narrow,0.0,mean,Mobile Satellite
+EDD_2023-04-18T18_40_20,scan_001_P0_ND0,scan_001_P0_ND0_peak15,narrow,0.0,mean,Mobile Satellite
+EDD_2023-04-18T18_40_20,scan_001_P0_ND0,scan_001_P0_ND0_peak16,narrow,1.735,mean,Mobile Satellite
+EDD_2023-04-18T18_40_20,scan_001_P0_ND0,scan_001_P0_ND0_peak17,narrow,1.262,mean,Mobile Satellite
+EDD_2023-04-18T18_40_20,scan_001_P0_ND0,scan_001_P0_ND0_peak18,narrow,1.104,mean,Mobile Satellite
+EDD_2023-04-18T18_40_20,scan_001_P0_ND0,scan_001_P0_ND0_peak19,narrow,0.0,mean,Mobile Satellite
+EDD_2023-04-18T18_40_20,scan_001_P0_ND0,scan_001_P0_ND0_peak2,narrow,100.0,both,Cellular GSM Downlink
+EDD_2023-04-18T18_40_20,scan_001_P0_ND0,scan_001_P0_ND0_peak20,narrow,0.0,mean,Mobile Satellite
+EDD_2023-04-18T18_40_20,scan_001_P0_ND0,scan_001_P0_ND0_peak21,broad,76.341,both,Mobile Satellite
+EDD_2023-04-18T18_40_20,scan_001_P0_ND0,scan_001_P0_ND0_peak22,narrow,0.0,mean,Mobile Satellite
+EDD_2023-04-18T18_40_20,scan_001_P0_ND0,scan_001_P0_ND0_peak23,narrow,0.0,mean,Mobile Satellite
+EDD_2023-04-18T18_40_20,scan_001_P0_ND0,scan_001_P0_ND0_peak24,narrow,1.104,mean,Mobile Satellite
+EDD_2023-04-18T18_40_20,scan_001_P0_ND0,scan_001_P0_ND0_peak25,narrow,2.366,mean,Mobile Satellite
+EDD_2023-04-18T18_40_20,scan_001_P0_ND0,scan_001_P0_ND0_peak26,narrow,1.262,mean,Mobile Satellite
+EDD_2023-04-18T18_40_20,scan_001_P0_ND0,scan_001_P0_ND0_peak27,narrow,1.735,mean,Mobile Satellite
+EDD_2023-04-18T18_40_20,scan_001_P0_ND0,scan_001_P0_ND0_peak28,narrow,5.047,mean,Mobile Satellite
+EDD_2023-04-18T18_40_20,scan_001_P0_ND0,scan_001_P0_ND0_peak29,narrow,0.0,mean,Mobile Satellite
+EDD_2023-04-18T18_40_20,scan_001_P0_ND0,scan_001_P0_ND0_peak3,narrow,5.678,both,Cellular GSM Downlink
+EDD_2023-04-18T18_40_20,scan_001_P0_ND0,scan_001_P0_ND0_peak30,narrow,0.0,mean,Mobile Satellite
+EDD_2023-04-18T18_40_20,scan_001_P0_ND0,scan_001_P0_ND0_peak31,narrow,0.0,mean,Mobile Satellite
+EDD_2023-04-18T18_40_20,scan_001_P0_ND0,scan_001_P0_ND0_peak32,narrow,0.0,mean,Mobile Satellite
+EDD_2023-04-18T18_40_20,scan_001_P0_ND0,scan_001_P0_ND0_peak33,narrow,0.0,mean,Mobile Satellite
+EDD_2023-04-18T18_40_20,scan_001_P0_ND0,scan_001_P0_ND0_peak34,narrow,0.0,mean,Mobile Satellite
+EDD_2023-04-18T18_40_20,scan_001_P0_ND0,scan_001_P0_ND0_peak35,narrow,0.0,mean,Mobile Satellite
+EDD_2023-04-18T18_40_20,scan_001_P0_ND0,scan_001_P0_ND0_peak36,narrow,0.0,mean,Mobile Satellite
+EDD_2023-04-18T18_40_20,scan_001_P0_ND0,scan_001_P0_ND0_peak37,narrow,0.0,mean,Mobile Satellite
+EDD_2023-04-18T18_40_20,scan_001_P0_ND0,scan_001_P0_ND0_peak38,narrow,45.741,both,Mobile Satellite
+EDD_2023-04-18T18_40_20,scan_001_P0_ND0,scan_001_P0_ND0_peak39,narrow,64.984,both,Mobile Satellite
+EDD_2023-04-18T18_40_20,scan_001_P0_ND0,scan_001_P0_ND0_peak4,narrow,2.05,both,Cellular GSM Downlink
+EDD_2023-04-18T18_40_20,scan_001_P0_ND0,scan_001_P0_ND0_peak40,narrow,98.423,both,Mobile Satellite
+EDD_2023-04-18T18_40_20,scan_001_P0_ND0,scan_001_P0_ND0_peak41,narrow,96.53,both,Mobile Satellite
+EDD_2023-04-18T18_40_20,scan_001_P0_ND0,scan_001_P0_ND0_peak42,narrow,49.369,both,Mobile Satellite
+EDD_2023-04-18T18_40_20,scan_001_P0_ND0,scan_001_P0_ND0_peak43,narrow,97.634,both,Mobile Satellite
+EDD_2023-04-18T18_40_20,scan_001_P0_ND0,scan_001_P0_ND0_peak44,narrow,92.429,both,Mobile Satellite
+EDD_2023-04-18T18_40_20,scan_001_P0_ND0,scan_001_P0_ND0_peak45,narrow,99.527,both,Mobile Satellite
+EDD_2023-04-18T18_40_20,scan_001_P0_ND0,scan_001_P0_ND0_peak46,narrow,57.256,both,Mobile Satellite
+EDD_2023-04-18T18_40_20,scan_001_P0_ND0,scan_001_P0_ND0_peak47,narrow,17.508,both,Mobile Satellite
+EDD_2023-04-18T18_40_20,scan_001_P0_ND0,scan_001_P0_ND0_peak48,narrow,49.054,both,Mobile Satellite
+EDD_2023-04-18T18_40_20,scan_001_P0_ND0,scan_001_P0_ND0_peak49,narrow,28.549,mean,Mobile Satellite
+EDD_2023-04-18T18_40_20,scan_001_P0_ND0,scan_001_P0_ND0_peak5,narrow,8.202,both,Cellular GSM Downlink
+EDD_2023-04-18T18_40_20,scan_001_P0_ND0,scan_001_P0_ND0_peak50,narrow,94.006,both,Mobile Satellite
+EDD_2023-04-18T18_40_20,scan_001_P0_ND0,scan_001_P0_ND0_peak51,narrow,29.022,both,Mobile Satellite
+EDD_2023-04-18T18_40_20,scan_001_P0_ND0,scan_001_P0_ND0_peak52,narrow,89.905,both,Mobile Satellite
+EDD_2023-04-18T18_40_20,scan_001_P0_ND0,scan_001_P0_ND0_peak53,broad,100.0,both,Mobile Satellite
+EDD_2023-04-18T18_40_20,scan_001_P0_ND0,scan_001_P0_ND0_peak54,narrow,100.0,both,Space Research / EESS
+EDD_2023-04-18T18_40_20,scan_001_P0_ND0,scan_001_P0_ND0_peak55,narrow,0.0,mean,Space Research / EESS
+EDD_2023-04-18T18_40_20,scan_001_P0_ND0,scan_001_P0_ND0_peak56,narrow,0.0,mean,Space Research / EESS
+EDD_2023-04-18T18_40_20,scan_001_P0_ND0,scan_001_P0_ND0_peak57,narrow,0.0,mean,Space Research / EESS
+EDD_2023-04-18T18_40_20,scan_001_P0_ND0,scan_001_P0_ND0_peak58,narrow,2.366,mean,Space Research / EESS
+EDD_2023-04-18T18_40_20,scan_001_P0_ND0,scan_001_P0_ND0_peak59,narrow,0.315,mean,Space Research / EESS
+EDD_2023-04-18T18_40_20,scan_001_P0_ND0,scan_001_P0_ND0_peak6,narrow,3.943,mean,DECT Phones
+EDD_2023-04-18T18_40_20,scan_001_P0_ND0,scan_001_P0_ND0_peak60,narrow,0.0,mean,Space Research / EESS
+EDD_2023-04-18T18_40_20,scan_001_P0_ND0,scan_001_P0_ND0_peak61,narrow,10.252,mean,Space Research / EESS
+EDD_2023-04-18T18_40_20,scan_001_P0_ND0,scan_001_P0_ND0_peak62,narrow,0.0,mean,Space Research / EESS
+EDD_2023-04-18T18_40_20,scan_001_P0_ND0,scan_001_P0_ND0_peak63,narrow,0.0,mean,Space Research / EESS
+EDD_2023-04-18T18_40_20,scan_001_P0_ND0,scan_001_P0_ND0_peak64,narrow,0.0,mean,Space Research / EESS
+EDD_2023-04-18T18_40_20,scan_001_P0_ND0,scan_001_P0_ND0_peak65,narrow,0.473,mean,Space Research / EESS
+EDD_2023-04-18T18_40_20,scan_001_P0_ND0,scan_001_P0_ND0_peak66,narrow,0.0,mean,Space Research / EESS
+EDD_2023-04-18T18_40_20,scan_001_P0_ND0,scan_001_P0_ND0_peak67,narrow,0.0,mean,Space Research / EESS
+EDD_2023-04-18T18_40_20,scan_001_P0_ND0,scan_001_P0_ND0_peak68,broad,100.0,mean,Space Research / EESS
+EDD_2023-04-18T18_40_20,scan_001_P0_ND0,scan_001_P0_ND0_peak69,narrow,0.0,mean,Space Research / EESS
+EDD_2023-04-18T18_40_20,scan_001_P0_ND0,scan_001_P0_ND0_peak7,broad,100.0,both,Mobile Satellite
+EDD_2023-04-18T18_40_20,scan_001_P0_ND0,scan_001_P0_ND0_peak70,narrow,51.42,both,Space Research / EESS
+EDD_2023-04-18T18_40_20,scan_001_P0_ND0,scan_001_P0_ND0_peak71,narrow,0.0,mean,Space Research / EESS
+EDD_2023-04-18T18_40_20,scan_001_P0_ND0,scan_001_P0_ND0_peak72,narrow,6.309,mean,Space Research / EESS
+EDD_2023-04-18T18_40_20,scan_001_P0_ND0,scan_001_P0_ND0_peak73,broad,41.64,both,Space Research / EESS
+EDD_2023-04-18T18_40_20,scan_001_P0_ND0,scan_001_P0_ND0_peak74,broad,92.587,mean,IMT 2300 (4G/5G)
+EDD_2023-04-18T18_40_20,scan_001_P0_ND0,scan_001_P0_ND0_peak75,broad,100.0,mean,IMT 2300 (4G/5G)
+EDD_2023-04-18T18_40_20,scan_001_P0_ND0,scan_001_P0_ND0_peak76,narrow,99.685,both,IMT 2300 (4G/5G)
+EDD_2023-04-18T18_40_20,scan_001_P0_ND0,scan_001_P0_ND0_peak77,broad,2.839,mean,Gap: ISM to LTE 2600
+EDD_2023-04-18T18_40_20,scan_001_P0_ND0,scan_001_P0_ND0_peak78,narrow,92.744,both,Gap: ISM to LTE 2600
+EDD_2023-04-18T18_40_20,scan_001_P0_ND0,scan_001_P0_ND0_peak79,narrow,100.0,both,LTE / 5G (2600 band)
+EDD_2023-04-18T18_40_20,scan_001_P0_ND0,scan_001_P0_ND0_peak8,narrow,100.0,both,Mobile Satellite
+EDD_2023-04-18T18_40_20,scan_001_P0_ND0,scan_001_P0_ND0_peak80,broad,0.0,mean,Weather Radar
+EDD_2023-04-18T18_40_20,scan_001_P0_ND0,scan_001_P0_ND0_peak81,broad,6.309,mean,Microwave Backhaul
+EDD_2023-04-18T18_40_20,scan_001_P0_ND0,scan_001_P0_ND0_peak82,broad,100.0,mean,5G NR (n78)
+EDD_2023-04-18T18_40_20,scan_001_P0_ND0,scan_001_P0_ND0_peak83,narrow,0.0,mean,5G NR (n78)
+EDD_2023-04-18T18_40_20,scan_001_P0_ND0,scan_001_P0_ND0_peak84,narrow,0.0,mean,5G NR (n78)
+EDD_2023-04-18T18_40_20,scan_001_P0_ND0,scan_001_P0_ND0_peak85,narrow,0.0,mean,5G NR (n78)
+EDD_2023-04-18T18_40_20,scan_001_P0_ND0,scan_001_P0_ND0_peak9,broad,91.798,mean,Mobile Satellite
+EDD_2023-04-18T18_40_20,scan_001_P1_ND0,scan_001_P1_ND0_peak0,narrow,0.0,mean,Cellular GSM Downlink
+EDD_2023-04-18T18_40_20,scan_001_P1_ND0,scan_001_P1_ND0_peak1,broad,100.0,both,Cellular GSM Downlink
+EDD_2023-04-18T18_40_20,scan_001_P1_ND0,scan_001_P1_ND0_peak10,broad,100.0,both,Mobile Satellite
+EDD_2023-04-18T18_40_20,scan_001_P1_ND0,scan_001_P1_ND0_peak11,narrow,81.388,mean,Mobile Satellite
+EDD_2023-04-18T18_40_20,scan_001_P1_ND0,scan_001_P1_ND0_peak12,broad,58.675,both,Mobile Satellite
+EDD_2023-04-18T18_40_20,scan_001_P1_ND0,scan_001_P1_ND0_peak13,narrow,0.0,mean,Mobile Satellite
+EDD_2023-04-18T18_40_20,scan_001_P1_ND0,scan_001_P1_ND0_peak14,narrow,0.0,mean,Mobile Satellite
+EDD_2023-04-18T18_40_20,scan_001_P1_ND0,scan_001_P1_ND0_peak15,narrow,0.946,mean,Mobile Satellite
+EDD_2023-04-18T18_40_20,scan_001_P1_ND0,scan_001_P1_ND0_peak16,narrow,0.0,mean,Mobile Satellite
+EDD_2023-04-18T18_40_20,scan_001_P1_ND0,scan_001_P1_ND0_peak17,narrow,0.0,mean,Mobile Satellite
+EDD_2023-04-18T18_40_20,scan_001_P1_ND0,scan_001_P1_ND0_peak18,narrow,0.0,mean,Mobile Satellite
+EDD_2023-04-18T18_40_20,scan_001_P1_ND0,scan_001_P1_ND0_peak19,broad,59.306,both,Mobile Satellite
+EDD_2023-04-18T18_40_20,scan_001_P1_ND0,scan_001_P1_ND0_peak2,narrow,100.0,both,Cellular GSM Downlink
+EDD_2023-04-18T18_40_20,scan_001_P1_ND0,scan_001_P1_ND0_peak20,narrow,0.0,mean,Mobile Satellite
+EDD_2023-04-18T18_40_20,scan_001_P1_ND0,scan_001_P1_ND0_peak21,narrow,0.0,mean,Mobile Satellite
+EDD_2023-04-18T18_40_20,scan_001_P1_ND0,scan_001_P1_ND0_peak22,narrow,0.0,mean,Mobile Satellite
+EDD_2023-04-18T18_40_20,scan_001_P1_ND0,scan_001_P1_ND0_peak23,narrow,0.0,mean,Mobile Satellite
+EDD_2023-04-18T18_40_20,scan_001_P1_ND0,scan_001_P1_ND0_peak24,narrow,0.0,mean,Mobile Satellite
+EDD_2023-04-18T18_40_20,scan_001_P1_ND0,scan_001_P1_ND0_peak25,narrow,0.0,mean,Mobile Satellite
+EDD_2023-04-18T18_40_20,scan_001_P1_ND0,scan_001_P1_ND0_peak26,narrow,0.0,mean,Mobile Satellite
+EDD_2023-04-18T18_40_20,scan_001_P1_ND0,scan_001_P1_ND0_peak27,narrow,0.0,mean,Mobile Satellite
+EDD_2023-04-18T18_40_20,scan_001_P1_ND0,scan_001_P1_ND0_peak28,narrow,0.0,mean,Mobile Satellite
+EDD_2023-04-18T18_40_20,scan_001_P1_ND0,scan_001_P1_ND0_peak29,narrow,0.0,mean,Mobile Satellite
+EDD_2023-04-18T18_40_20,scan_001_P1_ND0,scan_001_P1_ND0_peak3,narrow,7.729,both,Cellular GSM Downlink
+EDD_2023-04-18T18_40_20,scan_001_P1_ND0,scan_001_P1_ND0_peak30,narrow,0.0,mean,Mobile Satellite
+EDD_2023-04-18T18_40_20,scan_001_P1_ND0,scan_001_P1_ND0_peak31,broad,59.621,both,Mobile Satellite
+EDD_2023-04-18T18_40_20,scan_001_P1_ND0,scan_001_P1_ND0_peak32,narrow,0.0,mean,Mobile Satellite
+EDD_2023-04-18T18_40_20,scan_001_P1_ND0,scan_001_P1_ND0_peak33,narrow,0.0,mean,Mobile Satellite
+EDD_2023-04-18T18_40_20,scan_001_P1_ND0,scan_001_P1_ND0_peak34,narrow,0.0,mean,Mobile Satellite
+EDD_2023-04-18T18_40_20,scan_001_P1_ND0,scan_001_P1_ND0_peak35,narrow,0.0,mean,Mobile Satellite
+EDD_2023-04-18T18_40_20,scan_001_P1_ND0,scan_001_P1_ND0_peak36,narrow,12.145,both,Mobile Satellite
+EDD_2023-04-18T18_40_20,scan_001_P1_ND0,scan_001_P1_ND0_peak37,narrow,29.338,both,Mobile Satellite
+EDD_2023-04-18T18_40_20,scan_001_P1_ND0,scan_001_P1_ND0_peak38,narrow,23.344,both,Mobile Satellite
+EDD_2023-04-18T18_40_20,scan_001_P1_ND0,scan_001_P1_ND0_peak39,narrow,26.814,both,Mobile Satellite
+EDD_2023-04-18T18_40_20,scan_001_P1_ND0,scan_001_P1_ND0_peak4,narrow,1.262,both,Cellular GSM Downlink
+EDD_2023-04-18T18_40_20,scan_001_P1_ND0,scan_001_P1_ND0_peak40,narrow,24.29,both,Mobile Satellite
+EDD_2023-04-18T18_40_20,scan_001_P1_ND0,scan_001_P1_ND0_peak41,narrow,24.921,both,Mobile Satellite
+EDD_2023-04-18T18_40_20,scan_001_P1_ND0,scan_001_P1_ND0_peak42,broad,99.685,mean,Mobile Satellite
+EDD_2023-04-18T18_40_20,scan_001_P1_ND0,scan_001_P1_ND0_peak43,narrow,66.562,both,Mobile Satellite
+EDD_2023-04-18T18_40_20,scan_001_P1_ND0,scan_001_P1_ND0_peak44,narrow,30.757,both,Mobile Satellite
+EDD_2023-04-18T18_40_20,scan_001_P1_ND0,scan_001_P1_ND0_peak45,broad,100.0,both,Mobile Satellite
+EDD_2023-04-18T18_40_20,scan_001_P1_ND0,scan_001_P1_ND0_peak46,narrow,100.0,both,Space Research / EESS
+EDD_2023-04-18T18_40_20,scan_001_P1_ND0,scan_001_P1_ND0_peak47,narrow,0.0,mean,Space Research / EESS
+EDD_2023-04-18T18_40_20,scan_001_P1_ND0,scan_001_P1_ND0_peak48,narrow,0.0,mean,Space Research / EESS
+EDD_2023-04-18T18_40_20,scan_001_P1_ND0,scan_001_P1_ND0_peak49,narrow,0.0,mean,Space Research / EESS
+EDD_2023-04-18T18_40_20,scan_001_P1_ND0,scan_001_P1_ND0_peak5,narrow,0.0,mean,Cellular GSM Downlink
+EDD_2023-04-18T18_40_20,scan_001_P1_ND0,scan_001_P1_ND0_peak50,narrow,0.0,mean,Space Research / EESS
+EDD_2023-04-18T18_40_20,scan_001_P1_ND0,scan_001_P1_ND0_peak51,narrow,25.71,both,Space Research / EESS
+EDD_2023-04-18T18_40_20,scan_001_P1_ND0,scan_001_P1_ND0_peak52,narrow,0.789,both,Space Research / EESS
+EDD_2023-04-18T18_40_20,scan_001_P1_ND0,scan_001_P1_ND0_peak53,narrow,9.779,mean,Space Research / EESS
+EDD_2023-04-18T18_40_20,scan_001_P1_ND0,scan_001_P1_ND0_peak54,narrow,0.0,mean,Space Research / EESS
+EDD_2023-04-18T18_40_20,scan_001_P1_ND0,scan_001_P1_ND0_peak55,narrow,0.0,mean,Space Research / EESS
+EDD_2023-04-18T18_40_20,scan_001_P1_ND0,scan_001_P1_ND0_peak56,narrow,0.0,mean,Space Research / EESS
+EDD_2023-04-18T18_40_20,scan_001_P1_ND0,scan_001_P1_ND0_peak57,narrow,0.0,mean,Space Research / EESS
+EDD_2023-04-18T18_40_20,scan_001_P1_ND0,scan_001_P1_ND0_peak58,narrow,0.0,mean,Space Research / EESS
+EDD_2023-04-18T18_40_20,scan_001_P1_ND0,scan_001_P1_ND0_peak59,narrow,33.281,both,Space Research / EESS
+EDD_2023-04-18T18_40_20,scan_001_P1_ND0,scan_001_P1_ND0_peak6,narrow,1.104,mean,Cellular GSM Downlink
+EDD_2023-04-18T18_40_20,scan_001_P1_ND0,scan_001_P1_ND0_peak60,broad,63.722,both,Space Research / EESS
+EDD_2023-04-18T18_40_20,scan_001_P1_ND0,scan_001_P1_ND0_peak61,narrow,23.817,mean,Space Research / EESS
+EDD_2023-04-18T18_40_20,scan_001_P1_ND0,scan_001_P1_ND0_peak62,broad,89.905,mean,IMT 2300 (4G/5G)
+EDD_2023-04-18T18_40_20,scan_001_P1_ND0,scan_001_P1_ND0_peak63,narrow,100.0,both,IMT 2300 (4G/5G)
+EDD_2023-04-18T18_40_20,scan_001_P1_ND0,scan_001_P1_ND0_peak64,broad,100.0,both,IMT 2300 (4G/5G)
+EDD_2023-04-18T18_40_20,scan_001_P1_ND0,scan_001_P1_ND0_peak65,broad,100.0,mean,IMT 2300 (4G/5G)
+EDD_2023-04-18T18_40_20,scan_001_P1_ND0,scan_001_P1_ND0_peak66,broad,2.524,mean,Gap: ISM to LTE 2600
+EDD_2023-04-18T18_40_20,scan_001_P1_ND0,scan_001_P1_ND0_peak67,broad,11.672,mean,Gap: ISM to LTE 2600
+EDD_2023-04-18T18_40_20,scan_001_P1_ND0,scan_001_P1_ND0_peak68,narrow,85.016,both,Gap: ISM to LTE 2600
+EDD_2023-04-18T18_40_20,scan_001_P1_ND0,scan_001_P1_ND0_peak69,narrow,25.868,both,LTE / 5G (2600 band)
+EDD_2023-04-18T18_40_20,scan_001_P1_ND0,scan_001_P1_ND0_peak7,narrow,0.0,mean,Cellular GSM Downlink
+EDD_2023-04-18T18_40_20,scan_001_P1_ND0,scan_001_P1_ND0_peak70,broad,0.0,mean,LTE / 5G (2600 band)
+EDD_2023-04-18T18_40_20,scan_001_P1_ND0,scan_001_P1_ND0_peak71,broad,4.89,mean,Air Traffic Radar
+EDD_2023-04-18T18_40_20,scan_001_P1_ND0,scan_001_P1_ND0_peak72,broad,0.0,mean,Air Traffic Radar
+EDD_2023-04-18T18_40_20,scan_001_P1_ND0,scan_001_P1_ND0_peak73,broad,2.366,mean,Microwave Backhaul
+EDD_2023-04-18T18_40_20,scan_001_P1_ND0,scan_001_P1_ND0_peak74,broad,10.095,mean,Microwave Backhaul
+EDD_2023-04-18T18_40_20,scan_001_P1_ND0,scan_001_P1_ND0_peak75,broad,0.0,mean,Microwave Backhaul
+EDD_2023-04-18T18_40_20,scan_001_P1_ND0,scan_001_P1_ND0_peak76,broad,100.0,mean,5G NR (n78)
+EDD_2023-04-18T18_40_20,scan_001_P1_ND0,scan_001_P1_ND0_peak77,narrow,0.0,mean,5G NR (n78)
+EDD_2023-04-18T18_40_20,scan_001_P1_ND0,scan_001_P1_ND0_peak78,narrow,0.0,mean,5G NR (n78)
+EDD_2023-04-18T18_40_20,scan_001_P1_ND0,scan_001_P1_ND0_peak79,narrow,0.0,mean,5G NR (n78)
+EDD_2023-04-18T18_40_20,scan_001_P1_ND0,scan_001_P1_ND0_peak8,narrow,11.199,both,DECT Phones
+EDD_2023-04-18T18_40_20,scan_001_P1_ND0,scan_001_P1_ND0_peak9,narrow,100.0,both,Mobile Satellite
+EDD_2023-07-14T07_22_49,scan_000_P0_ND0,scan_000_P0_ND0_peak0,narrow,12.48,both,Gap: GSM DL to GSM UL
+EDD_2023-07-14T07_22_49,scan_000_P0_ND0,scan_000_P0_ND0_peak1,narrow,0.0,mean,Gap: GSM DL to GSM UL
+EDD_2023-07-14T07_22_49,scan_000_P0_ND0,scan_000_P0_ND0_peak10,broad,100.0,mean,Cellular GSM Downlink
+EDD_2023-07-14T07_22_49,scan_000_P0_ND0,scan_000_P0_ND0_peak100,narrow,2.212,both,Mobile Satellite
+EDD_2023-07-14T07_22_49,scan_000_P0_ND0,scan_000_P0_ND0_peak101,narrow,37.125,both,Mobile Satellite
+EDD_2023-07-14T07_22_49,scan_000_P0_ND0,scan_000_P0_ND0_peak102,narrow,10.742,both,Space Research / EESS
+EDD_2023-07-14T07_22_49,scan_000_P0_ND0,scan_000_P0_ND0_peak103,broad,100.0,both,Space Research / EESS
+EDD_2023-07-14T07_22_49,scan_000_P0_ND0,scan_000_P0_ND0_peak104,narrow,100.0,both,Space Research / EESS
+EDD_2023-07-14T07_22_49,scan_000_P0_ND0,scan_000_P0_ND0_peak105,narrow,0.474,mean,Space Research / EESS
+EDD_2023-07-14T07_22_49,scan_000_P0_ND0,scan_000_P0_ND0_peak106,narrow,0.0,mean,Space Research / EESS
+EDD_2023-07-14T07_22_49,scan_000_P0_ND0,scan_000_P0_ND0_peak107,narrow,0.0,mean,Space Research / EESS
+EDD_2023-07-14T07_22_49,scan_000_P0_ND0,scan_000_P0_ND0_peak108,narrow,1.422,mean,Space Research / EESS
+EDD_2023-07-14T07_22_49,scan_000_P0_ND0,scan_000_P0_ND0_peak109,narrow,0.0,mean,Space Research / EESS
+EDD_2023-07-14T07_22_49,scan_000_P0_ND0,scan_000_P0_ND0_peak11,narrow,0.0,mean,Cellular GSM Downlink
+EDD_2023-07-14T07_22_49,scan_000_P0_ND0,scan_000_P0_ND0_peak110,narrow,17.378,both,Space Research / EESS
+EDD_2023-07-14T07_22_49,scan_000_P0_ND0,scan_000_P0_ND0_peak111,narrow,8.373,both,Space Research / EESS
+EDD_2023-07-14T07_22_49,scan_000_P0_ND0,scan_000_P0_ND0_peak112,narrow,12.164,both,Space Research / EESS
+EDD_2023-07-14T07_22_49,scan_000_P0_ND0,scan_000_P0_ND0_peak113,narrow,14.534,both,Space Research / EESS
+EDD_2023-07-14T07_22_49,scan_000_P0_ND0,scan_000_P0_ND0_peak114,narrow,14.534,both,Space Research / EESS
+EDD_2023-07-14T07_22_49,scan_000_P0_ND0,scan_000_P0_ND0_peak115,narrow,15.324,both,Space Research / EESS
+EDD_2023-07-14T07_22_49,scan_000_P0_ND0,scan_000_P0_ND0_peak116,narrow,0.0,mean,Space Research / EESS
+EDD_2023-07-14T07_22_49,scan_000_P0_ND0,scan_000_P0_ND0_peak117,narrow,0.0,mean,Space Research / EESS
+EDD_2023-07-14T07_22_49,scan_000_P0_ND0,scan_000_P0_ND0_peak118,broad,100.0,mean,Space Research / EESS
+EDD_2023-07-14T07_22_49,scan_000_P0_ND0,scan_000_P0_ND0_peak119,narrow,41.39,both,Space Research / EESS
+EDD_2023-07-14T07_22_49,scan_000_P0_ND0,scan_000_P0_ND0_peak12,narrow,2.212,both,Cellular GSM Downlink
+EDD_2023-07-14T07_22_49,scan_000_P0_ND0,scan_000_P0_ND0_peak120,narrow,1.738,both,Space Research / EESS
+EDD_2023-07-14T07_22_49,scan_000_P0_ND0,scan_000_P0_ND0_peak121,broad,0.632,occupancy,Space Research / EESS
+EDD_2023-07-14T07_22_49,scan_000_P0_ND0,scan_000_P0_ND0_peak122,narrow,0.0,mean,Space Research / EESS
+EDD_2023-07-14T07_22_49,scan_000_P0_ND0,scan_000_P0_ND0_peak123,broad,99.052,mean,IMT 2300 (4G/5G)
+EDD_2023-07-14T07_22_49,scan_000_P0_ND0,scan_000_P0_ND0_peak124,narrow,100.0,both,IMT 2300 (4G/5G)
+EDD_2023-07-14T07_22_49,scan_000_P0_ND0,scan_000_P0_ND0_peak125,broad,100.0,mean,IMT 2300 (4G/5G)
+EDD_2023-07-14T07_22_49,scan_000_P0_ND0,scan_000_P0_ND0_peak126,broad,36.809,mean,Gap: ISM to LTE 2600
+EDD_2023-07-14T07_22_49,scan_000_P0_ND0,scan_000_P0_ND0_peak127,broad,15.64,both,Gap: ISM to LTE 2600
+EDD_2023-07-14T07_22_49,scan_000_P0_ND0,scan_000_P0_ND0_peak128,narrow,100.0,both,Gap: ISM to LTE 2600
+EDD_2023-07-14T07_22_49,scan_000_P0_ND0,scan_000_P0_ND0_peak129,narrow,12.164,both,LTE / 5G (2600 band)
+EDD_2023-07-14T07_22_49,scan_000_P0_ND0,scan_000_P0_ND0_peak13,narrow,0.316,both,Cellular GSM Downlink
+EDD_2023-07-14T07_22_49,scan_000_P0_ND0,scan_000_P0_ND0_peak130,broad,0.0,mean,Weather Radar
+EDD_2023-07-14T07_22_49,scan_000_P0_ND0,scan_000_P0_ND0_peak131,broad,3.16,mean,Microwave Backhaul
+EDD_2023-07-14T07_22_49,scan_000_P0_ND0,scan_000_P0_ND0_peak132,broad,0.0,occupancy,Microwave Backhaul
+EDD_2023-07-14T07_22_49,scan_000_P0_ND0,scan_000_P0_ND0_peak133,broad,0.0,occupancy,5G NR (n78)
+EDD_2023-07-14T07_22_49,scan_000_P0_ND0,scan_000_P0_ND0_peak134,broad,8.373,mean,5G NR (n78)
+EDD_2023-07-14T07_22_49,scan_000_P0_ND0,scan_000_P0_ND0_peak135,broad,100.0,mean,5G NR (n78)
+EDD_2023-07-14T07_22_49,scan_000_P0_ND0,scan_000_P0_ND0_peak136,narrow,0.0,mean,5G NR (n78)
+EDD_2023-07-14T07_22_49,scan_000_P0_ND0,scan_000_P0_ND0_peak137,narrow,0.0,mean,5G NR (n78)
+EDD_2023-07-14T07_22_49,scan_000_P0_ND0,scan_000_P0_ND0_peak138,narrow,0.0,mean,5G NR (n78)
+EDD_2023-07-14T07_22_49,scan_000_P0_ND0,scan_000_P0_ND0_peak139,narrow,0.0,mean,5G NR (n78)
+EDD_2023-07-14T07_22_49,scan_000_P0_ND0,scan_000_P0_ND0_peak14,narrow,1.106,mean,Cellular GSM Downlink
+EDD_2023-07-14T07_22_49,scan_000_P0_ND0,scan_000_P0_ND0_peak140,narrow,0.316,mean,5G NR (n78)
+EDD_2023-07-14T07_22_49,scan_000_P0_ND0,scan_000_P0_ND0_peak141,narrow,63.349,both,5G NR (n78)
+EDD_2023-07-14T07_22_49,scan_000_P0_ND0,scan_000_P0_ND0_peak15,narrow,1.264,occupancy,Cellular GSM Downlink
+EDD_2023-07-14T07_22_49,scan_000_P0_ND0,scan_000_P0_ND0_peak16,narrow,0.0,mean,DECT Phones
+EDD_2023-07-14T07_22_49,scan_000_P0_ND0,scan_000_P0_ND0_peak17,narrow,1.106,occupancy,DECT Phones
+EDD_2023-07-14T07_22_49,scan_000_P0_ND0,scan_000_P0_ND0_peak18,narrow,0.0,mean,UMTS Uplink
+EDD_2023-07-14T07_22_49,scan_000_P0_ND0,scan_000_P0_ND0_peak19,narrow,0.0,mean,UMTS Uplink
+EDD_2023-07-14T07_22_49,scan_000_P0_ND0,scan_000_P0_ND0_peak2,narrow,0.0,mean,Cellular GSM Downlink
+EDD_2023-07-14T07_22_49,scan_000_P0_ND0,scan_000_P0_ND0_peak20,narrow,0.316,mean,UMTS Uplink
+EDD_2023-07-14T07_22_49,scan_000_P0_ND0,scan_000_P0_ND0_peak21,narrow,0.0,mean,UMTS Uplink
+EDD_2023-07-14T07_22_49,scan_000_P0_ND0,scan_000_P0_ND0_peak22,narrow,0.0,mean,UMTS Uplink
+EDD_2023-07-14T07_22_49,scan_000_P0_ND0,scan_000_P0_ND0_peak23,narrow,0.632,mean,UMTS Uplink
+EDD_2023-07-14T07_22_49,scan_000_P0_ND0,scan_000_P0_ND0_peak24,broad,100.0,both,Mobile Satellite
+EDD_2023-07-14T07_22_49,scan_000_P0_ND0,scan_000_P0_ND0_peak25,narrow,100.0,both,Mobile Satellite
+EDD_2023-07-14T07_22_49,scan_000_P0_ND0,scan_000_P0_ND0_peak26,broad,78.357,mean,Mobile Satellite
+EDD_2023-07-14T07_22_49,scan_000_P0_ND0,scan_000_P0_ND0_peak27,broad,100.0,mean,Mobile Satellite
+EDD_2023-07-14T07_22_49,scan_000_P0_ND0,scan_000_P0_ND0_peak28,narrow,95.577,both,Mobile Satellite
+EDD_2023-07-14T07_22_49,scan_000_P0_ND0,scan_000_P0_ND0_peak29,broad,91.153,both,Mobile Satellite
+EDD_2023-07-14T07_22_49,scan_000_P0_ND0,scan_000_P0_ND0_peak3,narrow,0.0,mean,Cellular GSM Downlink
+EDD_2023-07-14T07_22_49,scan_000_P0_ND0,scan_000_P0_ND0_peak30,narrow,0.0,mean,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_000_P0_ND0,scan_000_P0_ND0_peak31,narrow,38.863,both,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_000_P0_ND0,scan_000_P0_ND0_peak32,narrow,66.983,both,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_000_P0_ND0,scan_000_P0_ND0_peak33,narrow,37.283,mean,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_000_P0_ND0,scan_000_P0_ND0_peak34,narrow,31.122,occupancy,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_000_P0_ND0,scan_000_P0_ND0_peak35,narrow,25.118,mean,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_000_P0_ND0,scan_000_P0_ND0_peak36,narrow,25.118,both,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_000_P0_ND0,scan_000_P0_ND0_peak37,narrow,21.011,mean,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_000_P0_ND0,scan_000_P0_ND0_peak38,narrow,1.738,mean,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_000_P0_ND0,scan_000_P0_ND0_peak39,narrow,9.321,mean,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_000_P0_ND0,scan_000_P0_ND0_peak4,narrow,0.0,mean,Cellular GSM Downlink
+EDD_2023-07-14T07_22_49,scan_000_P0_ND0,scan_000_P0_ND0_peak40,narrow,42.654,mean,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_000_P0_ND0,scan_000_P0_ND0_peak41,narrow,27.488,mean,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_000_P0_ND0,scan_000_P0_ND0_peak42,broad,93.523,both,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_000_P0_ND0,scan_000_P0_ND0_peak43,narrow,25.434,mean,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_000_P0_ND0,scan_000_P0_ND0_peak44,narrow,12.954,mean,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_000_P0_ND0,scan_000_P0_ND0_peak45,narrow,18.167,mean,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_000_P0_ND0,scan_000_P0_ND0_peak46,narrow,18.167,mean,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_000_P0_ND0,scan_000_P0_ND0_peak47,narrow,9.479,mean,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_000_P0_ND0,scan_000_P0_ND0_peak48,narrow,2.37,mean,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_000_P0_ND0,scan_000_P0_ND0_peak49,narrow,6.003,mean,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_000_P0_ND0,scan_000_P0_ND0_peak5,broad,100.0,both,Cellular GSM Downlink
+EDD_2023-07-14T07_22_49,scan_000_P0_ND0,scan_000_P0_ND0_peak50,narrow,3.791,mean,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_000_P0_ND0,scan_000_P0_ND0_peak51,narrow,10.111,mean,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_000_P0_ND0,scan_000_P0_ND0_peak52,narrow,4.581,mean,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_000_P0_ND0,scan_000_P0_ND0_peak53,narrow,14.85,mean,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_000_P0_ND0,scan_000_P0_ND0_peak54,narrow,19.273,mean,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_000_P0_ND0,scan_000_P0_ND0_peak55,narrow,19.115,mean,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_000_P0_ND0,scan_000_P0_ND0_peak56,narrow,4.897,both,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_000_P0_ND0,scan_000_P0_ND0_peak57,narrow,31.596,both,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_000_P0_ND0,scan_000_P0_ND0_peak58,narrow,64.613,both,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_000_P0_ND0,scan_000_P0_ND0_peak59,narrow,78.831,both,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_000_P0_ND0,scan_000_P0_ND0_peak6,narrow,100.0,both,Cellular GSM Downlink
+EDD_2023-07-14T07_22_49,scan_000_P0_ND0,scan_000_P0_ND0_peak60,narrow,29.7,both,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_000_P0_ND0,scan_000_P0_ND0_peak61,narrow,28.752,mean,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_000_P0_ND0,scan_000_P0_ND0_peak62,narrow,4.423,mean,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_000_P0_ND0,scan_000_P0_ND0_peak63,narrow,84.992,both,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_000_P0_ND0,scan_000_P0_ND0_peak64,narrow,86.414,both,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_000_P0_ND0,scan_000_P0_ND0_peak65,narrow,61.927,both,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_000_P0_ND0,scan_000_P0_ND0_peak66,narrow,9.479,mean,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_000_P0_ND0,scan_000_P0_ND0_peak67,broad,100.0,both,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_000_P0_ND0,scan_000_P0_ND0_peak68,narrow,4.581,mean,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_000_P0_ND0,scan_000_P0_ND0_peak69,narrow,1.896,mean,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_000_P0_ND0,scan_000_P0_ND0_peak7,narrow,0.0,mean,Cellular GSM Downlink
+EDD_2023-07-14T07_22_49,scan_000_P0_ND0,scan_000_P0_ND0_peak70,narrow,2.37,mean,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_000_P0_ND0,scan_000_P0_ND0_peak71,narrow,9.163,mean,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_000_P0_ND0,scan_000_P0_ND0_peak72,narrow,19.747,mean,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_000_P0_ND0,scan_000_P0_ND0_peak73,narrow,8.373,mean,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_000_P0_ND0,scan_000_P0_ND0_peak74,narrow,6.951,mean,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_000_P0_ND0,scan_000_P0_ND0_peak75,narrow,3.791,mean,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_000_P0_ND0,scan_000_P0_ND0_peak76,narrow,6.003,mean,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_000_P0_ND0,scan_000_P0_ND0_peak77,narrow,3.318,mean,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_000_P0_ND0,scan_000_P0_ND0_peak78,narrow,5.529,mean,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_000_P0_ND0,scan_000_P0_ND0_peak79,narrow,7.741,mean,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_000_P0_ND0,scan_000_P0_ND0_peak8,narrow,0.0,mean,Cellular GSM Downlink
+EDD_2023-07-14T07_22_49,scan_000_P0_ND0,scan_000_P0_ND0_peak80,narrow,8.847,occupancy,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_000_P0_ND0,scan_000_P0_ND0_peak81,narrow,55.45,both,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_000_P0_ND0,scan_000_P0_ND0_peak82,narrow,28.12,both,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_000_P0_ND0,scan_000_P0_ND0_peak83,narrow,16.904,mean,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_000_P0_ND0,scan_000_P0_ND0_peak84,narrow,38.073,both,Mobile Satellite
+EDD_2023-07-14T07_22_49,scan_000_P0_ND0,scan_000_P0_ND0_peak85,narrow,60.979,both,Mobile Satellite
+EDD_2023-07-14T07_22_49,scan_000_P0_ND0,scan_000_P0_ND0_peak86,narrow,53.555,both,Mobile Satellite
+EDD_2023-07-14T07_22_49,scan_000_P0_ND0,scan_000_P0_ND0_peak87,narrow,60.032,both,Mobile Satellite
+EDD_2023-07-14T07_22_49,scan_000_P0_ND0,scan_000_P0_ND0_peak88,narrow,24.171,both,Mobile Satellite
+EDD_2023-07-14T07_22_49,scan_000_P0_ND0,scan_000_P0_ND0_peak89,narrow,53.397,both,Mobile Satellite
+EDD_2023-07-14T07_22_49,scan_000_P0_ND0,scan_000_P0_ND0_peak9,narrow,0.0,mean,Cellular GSM Downlink
+EDD_2023-07-14T07_22_49,scan_000_P0_ND0,scan_000_P0_ND0_peak90,narrow,49.447,both,Mobile Satellite
+EDD_2023-07-14T07_22_49,scan_000_P0_ND0,scan_000_P0_ND0_peak91,narrow,43.918,both,Mobile Satellite
+EDD_2023-07-14T07_22_49,scan_000_P0_ND0,scan_000_P0_ND0_peak92,narrow,2.212,mean,Mobile Satellite
+EDD_2023-07-14T07_22_49,scan_000_P0_ND0,scan_000_P0_ND0_peak93,narrow,3.949,both,Mobile Satellite
+EDD_2023-07-14T07_22_49,scan_000_P0_ND0,scan_000_P0_ND0_peak94,narrow,12.48,both,Mobile Satellite
+EDD_2023-07-14T07_22_49,scan_000_P0_ND0,scan_000_P0_ND0_peak95,narrow,3.002,mean,Mobile Satellite
+EDD_2023-07-14T07_22_49,scan_000_P0_ND0,scan_000_P0_ND0_peak96,narrow,41.39,both,Mobile Satellite
+EDD_2023-07-14T07_22_49,scan_000_P0_ND0,scan_000_P0_ND0_peak97,narrow,37.915,both,Mobile Satellite
+EDD_2023-07-14T07_22_49,scan_000_P0_ND0,scan_000_P0_ND0_peak98,narrow,46.761,both,Mobile Satellite
+EDD_2023-07-14T07_22_49,scan_000_P0_ND0,scan_000_P0_ND0_peak99,narrow,51.027,both,Mobile Satellite
+EDD_2023-07-14T07_22_49,scan_000_P1_ND0,scan_000_P1_ND0_peak0,narrow,7.583,both,Gap: GSM DL to GSM UL
+EDD_2023-07-14T07_22_49,scan_000_P1_ND0,scan_000_P1_ND0_peak1,narrow,0.0,mean,Cellular GSM Downlink
+EDD_2023-07-14T07_22_49,scan_000_P1_ND0,scan_000_P1_ND0_peak10,narrow,9.163,both,DECT Phones
+EDD_2023-07-14T07_22_49,scan_000_P1_ND0,scan_000_P1_ND0_peak100,narrow,51.185,both,Mobile Satellite
+EDD_2023-07-14T07_22_49,scan_000_P1_ND0,scan_000_P1_ND0_peak101,narrow,0.79,mean,Mobile Satellite
+EDD_2023-07-14T07_22_49,scan_000_P1_ND0,scan_000_P1_ND0_peak102,narrow,0.0,mean,Mobile Satellite
+EDD_2023-07-14T07_22_49,scan_000_P1_ND0,scan_000_P1_ND0_peak103,narrow,5.371,mean,Mobile Satellite
+EDD_2023-07-14T07_22_49,scan_000_P1_ND0,scan_000_P1_ND0_peak104,narrow,7.425,both,Mobile Satellite
+EDD_2023-07-14T07_22_49,scan_000_P1_ND0,scan_000_P1_ND0_peak105,narrow,3.002,mean,Mobile Satellite
+EDD_2023-07-14T07_22_49,scan_000_P1_ND0,scan_000_P1_ND0_peak106,narrow,76.935,both,Mobile Satellite
+EDD_2023-07-14T07_22_49,scan_000_P1_ND0,scan_000_P1_ND0_peak107,narrow,69.352,both,Mobile Satellite
+EDD_2023-07-14T07_22_49,scan_000_P1_ND0,scan_000_P1_ND0_peak108,narrow,79.463,both,Mobile Satellite
+EDD_2023-07-14T07_22_49,scan_000_P1_ND0,scan_000_P1_ND0_peak109,narrow,81.675,both,Mobile Satellite
+EDD_2023-07-14T07_22_49,scan_000_P1_ND0,scan_000_P1_ND0_peak11,narrow,3.002,occupancy,DECT Phones
+EDD_2023-07-14T07_22_49,scan_000_P1_ND0,scan_000_P1_ND0_peak110,narrow,0.948,both,Mobile Satellite
+EDD_2023-07-14T07_22_49,scan_000_P1_ND0,scan_000_P1_ND0_peak111,narrow,73.776,both,Mobile Satellite
+EDD_2023-07-14T07_22_49,scan_000_P1_ND0,scan_000_P1_ND0_peak112,narrow,18.799,both,Space Research / EESS
+EDD_2023-07-14T07_22_49,scan_000_P1_ND0,scan_000_P1_ND0_peak113,broad,100.0,both,Space Research / EESS
+EDD_2023-07-14T07_22_49,scan_000_P1_ND0,scan_000_P1_ND0_peak114,narrow,100.0,both,Space Research / EESS
+EDD_2023-07-14T07_22_49,scan_000_P1_ND0,scan_000_P1_ND0_peak115,narrow,14.376,both,Space Research / EESS
+EDD_2023-07-14T07_22_49,scan_000_P1_ND0,scan_000_P1_ND0_peak116,narrow,14.376,both,Space Research / EESS
+EDD_2023-07-14T07_22_49,scan_000_P1_ND0,scan_000_P1_ND0_peak117,narrow,14.218,both,Space Research / EESS
+EDD_2023-07-14T07_22_49,scan_000_P1_ND0,scan_000_P1_ND0_peak118,narrow,0.632,mean,Space Research / EESS
+EDD_2023-07-14T07_22_49,scan_000_P1_ND0,scan_000_P1_ND0_peak119,narrow,58.136,both,Space Research / EESS
+EDD_2023-07-14T07_22_49,scan_000_P1_ND0,scan_000_P1_ND0_peak12,narrow,0.0,mean,DECT Phones
+EDD_2023-07-14T07_22_49,scan_000_P1_ND0,scan_000_P1_ND0_peak120,narrow,32.701,both,Space Research / EESS
+EDD_2023-07-14T07_22_49,scan_000_P1_ND0,scan_000_P1_ND0_peak121,narrow,0.316,mean,Space Research / EESS
+EDD_2023-07-14T07_22_49,scan_000_P1_ND0,scan_000_P1_ND0_peak122,narrow,2.054,mean,Space Research / EESS
+EDD_2023-07-14T07_22_49,scan_000_P1_ND0,scan_000_P1_ND0_peak123,narrow,0.316,mean,Space Research / EESS
+EDD_2023-07-14T07_22_49,scan_000_P1_ND0,scan_000_P1_ND0_peak124,narrow,65.719,both,Space Research / EESS
+EDD_2023-07-14T07_22_49,scan_000_P1_ND0,scan_000_P1_ND0_peak125,narrow,0.0,mean,Space Research / EESS
+EDD_2023-07-14T07_22_49,scan_000_P1_ND0,scan_000_P1_ND0_peak126,broad,10.269,both,Space Research / EESS
+EDD_2023-07-14T07_22_49,scan_000_P1_ND0,scan_000_P1_ND0_peak127,broad,93.839,mean,IMT 2300 (4G/5G)
+EDD_2023-07-14T07_22_49,scan_000_P1_ND0,scan_000_P1_ND0_peak128,narrow,100.0,both,IMT 2300 (4G/5G)
+EDD_2023-07-14T07_22_49,scan_000_P1_ND0,scan_000_P1_ND0_peak129,broad,100.0,both,IMT 2300 (4G/5G)
+EDD_2023-07-14T07_22_49,scan_000_P1_ND0,scan_000_P1_ND0_peak13,narrow,0.0,mean,DECT Phones
+EDD_2023-07-14T07_22_49,scan_000_P1_ND0,scan_000_P1_ND0_peak130,broad,100.0,mean,IMT 2300 (4G/5G)
+EDD_2023-07-14T07_22_49,scan_000_P1_ND0,scan_000_P1_ND0_peak131,broad,9.321,mean,Gap: ISM to LTE 2600
+EDD_2023-07-14T07_22_49,scan_000_P1_ND0,scan_000_P1_ND0_peak132,broad,40.6,both,Gap: ISM to LTE 2600
+EDD_2023-07-14T07_22_49,scan_000_P1_ND0,scan_000_P1_ND0_peak133,narrow,83.254,both,Gap: ISM to LTE 2600
+EDD_2023-07-14T07_22_49,scan_000_P1_ND0,scan_000_P1_ND0_peak134,narrow,0.474,both,Gap: ISM to LTE 2600
+EDD_2023-07-14T07_22_49,scan_000_P1_ND0,scan_000_P1_ND0_peak135,broad,17.22,both,Gap: ISM to LTE 2600
+EDD_2023-07-14T07_22_49,scan_000_P1_ND0,scan_000_P1_ND0_peak136,narrow,100.0,both,LTE / 5G (2600 band)
+EDD_2023-07-14T07_22_49,scan_000_P1_ND0,scan_000_P1_ND0_peak137,broad,0.0,mean,LTE / 5G (2600 band)
+EDD_2023-07-14T07_22_49,scan_000_P1_ND0,scan_000_P1_ND0_peak138,broad,6.161,mean,Air Traffic Radar
+EDD_2023-07-14T07_22_49,scan_000_P1_ND0,scan_000_P1_ND0_peak139,broad,3.318,mean,Air Traffic Radar
+EDD_2023-07-14T07_22_49,scan_000_P1_ND0,scan_000_P1_ND0_peak14,narrow,0.0,mean,DECT Phones
+EDD_2023-07-14T07_22_49,scan_000_P1_ND0,scan_000_P1_ND0_peak140,broad,4.423,mean,Microwave Backhaul
+EDD_2023-07-14T07_22_49,scan_000_P1_ND0,scan_000_P1_ND0_peak141,broad,5.529,mean,Microwave Backhaul
+EDD_2023-07-14T07_22_49,scan_000_P1_ND0,scan_000_P1_ND0_peak142,broad,9.479,mean,Microwave Backhaul
+EDD_2023-07-14T07_22_49,scan_000_P1_ND0,scan_000_P1_ND0_peak143,broad,0.0,mean,Microwave Backhaul
+EDD_2023-07-14T07_22_49,scan_000_P1_ND0,scan_000_P1_ND0_peak144,broad,100.0,mean,5G NR (n78)
+EDD_2023-07-14T07_22_49,scan_000_P1_ND0,scan_000_P1_ND0_peak145,narrow,0.0,mean,5G NR (n78)
+EDD_2023-07-14T07_22_49,scan_000_P1_ND0,scan_000_P1_ND0_peak146,narrow,0.0,mean,5G NR (n78)
+EDD_2023-07-14T07_22_49,scan_000_P1_ND0,scan_000_P1_ND0_peak147,narrow,0.0,mean,5G NR (n78)
+EDD_2023-07-14T07_22_49,scan_000_P1_ND0,scan_000_P1_ND0_peak148,narrow,0.316,mean,5G NR (n78)
+EDD_2023-07-14T07_22_49,scan_000_P1_ND0,scan_000_P1_ND0_peak15,narrow,3.002,both,UMTS Uplink
+EDD_2023-07-14T07_22_49,scan_000_P1_ND0,scan_000_P1_ND0_peak16,narrow,0.0,mean,UMTS Uplink
+EDD_2023-07-14T07_22_49,scan_000_P1_ND0,scan_000_P1_ND0_peak17,narrow,100.0,both,Mobile Satellite
+EDD_2023-07-14T07_22_49,scan_000_P1_ND0,scan_000_P1_ND0_peak18,broad,100.0,both,Mobile Satellite
+EDD_2023-07-14T07_22_49,scan_000_P1_ND0,scan_000_P1_ND0_peak19,narrow,100.0,both,Mobile Satellite
+EDD_2023-07-14T07_22_49,scan_000_P1_ND0,scan_000_P1_ND0_peak2,broad,100.0,both,Cellular GSM Downlink
+EDD_2023-07-14T07_22_49,scan_000_P1_ND0,scan_000_P1_ND0_peak20,broad,97.946,both,Mobile Satellite
+EDD_2023-07-14T07_22_49,scan_000_P1_ND0,scan_000_P1_ND0_peak21,broad,0.0,occupancy,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_000_P1_ND0,scan_000_P1_ND0_peak22,narrow,0.948,mean,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_000_P1_ND0,scan_000_P1_ND0_peak23,narrow,27.962,both,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_000_P1_ND0,scan_000_P1_ND0_peak24,narrow,69.984,both,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_000_P1_ND0,scan_000_P1_ND0_peak25,narrow,83.886,both,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_000_P1_ND0,scan_000_P1_ND0_peak26,narrow,69.984,both,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_000_P1_ND0,scan_000_P1_ND0_peak27,narrow,65.245,both,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_000_P1_ND0,scan_000_P1_ND0_peak28,narrow,43.918,both,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_000_P1_ND0,scan_000_P1_ND0_peak29,narrow,47.235,both,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_000_P1_ND0,scan_000_P1_ND0_peak3,narrow,100.0,both,Cellular GSM Downlink
+EDD_2023-07-14T07_22_49,scan_000_P1_ND0,scan_000_P1_ND0_peak30,narrow,49.131,both,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_000_P1_ND0,scan_000_P1_ND0_peak31,broad,99.684,both,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_000_P1_ND0,scan_000_P1_ND0_peak32,narrow,45.34,both,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_000_P1_ND0,scan_000_P1_ND0_peak33,narrow,18.957,mean,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_000_P1_ND0,scan_000_P1_ND0_peak34,narrow,38.705,mean,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_000_P1_ND0,scan_000_P1_ND0_peak35,narrow,38.705,both,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_000_P1_ND0,scan_000_P1_ND0_peak36,narrow,48.973,both,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_000_P1_ND0,scan_000_P1_ND0_peak37,narrow,50.711,both,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_000_P1_ND0,scan_000_P1_ND0_peak38,narrow,48.183,both,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_000_P1_ND0,scan_000_P1_ND0_peak39,narrow,48.341,both,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_000_P1_ND0,scan_000_P1_ND0_peak4,narrow,0.0,mean,Cellular GSM Downlink
+EDD_2023-07-14T07_22_49,scan_000_P1_ND0,scan_000_P1_ND0_peak40,narrow,47.393,both,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_000_P1_ND0,scan_000_P1_ND0_peak41,narrow,39.81,both,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_000_P1_ND0,scan_000_P1_ND0_peak42,narrow,28.752,both,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_000_P1_ND0,scan_000_P1_ND0_peak43,narrow,45.656,both,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_000_P1_ND0,scan_000_P1_ND0_peak44,narrow,46.288,both,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_000_P1_ND0,scan_000_P1_ND0_peak45,narrow,45.498,both,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_000_P1_ND0,scan_000_P1_ND0_peak46,narrow,45.814,mean,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_000_P1_ND0,scan_000_P1_ND0_peak47,narrow,32.07,mean,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_000_P1_ND0,scan_000_P1_ND0_peak48,narrow,26.382,mean,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_000_P1_ND0,scan_000_P1_ND0_peak49,narrow,46.13,mean,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_000_P1_ND0,scan_000_P1_ND0_peak5,narrow,0.0,mean,Cellular GSM Downlink
+EDD_2023-07-14T07_22_49,scan_000_P1_ND0,scan_000_P1_ND0_peak50,narrow,43.602,both,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_000_P1_ND0,scan_000_P1_ND0_peak51,narrow,27.962,mean,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_000_P1_ND0,scan_000_P1_ND0_peak52,narrow,31.28,mean,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_000_P1_ND0,scan_000_P1_ND0_peak53,narrow,34.281,both,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_000_P1_ND0,scan_000_P1_ND0_peak54,narrow,52.765,both,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_000_P1_ND0,scan_000_P1_ND0_peak55,narrow,17.694,both,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_000_P1_ND0,scan_000_P1_ND0_peak56,narrow,90.837,both,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_000_P1_ND0,scan_000_P1_ND0_peak57,narrow,88.31,both,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_000_P1_ND0,scan_000_P1_ND0_peak58,narrow,88.31,both,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_000_P1_ND0,scan_000_P1_ND0_peak59,narrow,54.186,both,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_000_P1_ND0,scan_000_P1_ND0_peak6,narrow,2.054,both,Cellular GSM Downlink
+EDD_2023-07-14T07_22_49,scan_000_P1_ND0,scan_000_P1_ND0_peak60,narrow,59.716,both,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_000_P1_ND0,scan_000_P1_ND0_peak61,narrow,33.965,mean,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_000_P1_ND0,scan_000_P1_ND0_peak62,narrow,83.254,both,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_000_P1_ND0,scan_000_P1_ND0_peak63,narrow,87.52,both,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_000_P1_ND0,scan_000_P1_ND0_peak64,narrow,76.303,both,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_000_P1_ND0,scan_000_P1_ND0_peak65,narrow,65.403,both,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_000_P1_ND0,scan_000_P1_ND0_peak66,narrow,39.021,both,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_000_P1_ND0,scan_000_P1_ND0_peak67,broad,100.0,both,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_000_P1_ND0,scan_000_P1_ND0_peak68,narrow,38.705,both,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_000_P1_ND0,scan_000_P1_ND0_peak69,narrow,22.275,mean,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_000_P1_ND0,scan_000_P1_ND0_peak7,narrow,0.316,both,Cellular GSM Downlink
+EDD_2023-07-14T07_22_49,scan_000_P1_ND0,scan_000_P1_ND0_peak70,narrow,54.186,both,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_000_P1_ND0,scan_000_P1_ND0_peak71,narrow,55.766,both,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_000_P1_ND0,scan_000_P1_ND0_peak72,narrow,57.978,both,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_000_P1_ND0,scan_000_P1_ND0_peak73,narrow,28.752,mean,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_000_P1_ND0,scan_000_P1_ND0_peak74,narrow,29.7,both,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_000_P1_ND0,scan_000_P1_ND0_peak75,narrow,33.333,both,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_000_P1_ND0,scan_000_P1_ND0_peak76,narrow,41.232,mean,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_000_P1_ND0,scan_000_P1_ND0_peak77,narrow,38.705,mean,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_000_P1_ND0,scan_000_P1_ND0_peak78,narrow,33.965,mean,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_000_P1_ND0,scan_000_P1_ND0_peak79,narrow,39.179,both,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_000_P1_ND0,scan_000_P1_ND0_peak8,narrow,0.0,mean,Cellular GSM Downlink
+EDD_2023-07-14T07_22_49,scan_000_P1_ND0,scan_000_P1_ND0_peak80,narrow,37.757,both,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_000_P1_ND0,scan_000_P1_ND0_peak81,narrow,36.967,both,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_000_P1_ND0,scan_000_P1_ND0_peak82,narrow,22.275,mean,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_000_P1_ND0,scan_000_P1_ND0_peak83,narrow,25.592,both,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_000_P1_ND0,scan_000_P1_ND0_peak84,narrow,32.859,mean,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_000_P1_ND0,scan_000_P1_ND0_peak85,narrow,19.589,mean,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_000_P1_ND0,scan_000_P1_ND0_peak86,narrow,30.648,mean,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_000_P1_ND0,scan_000_P1_ND0_peak87,narrow,60.821,both,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_000_P1_ND0,scan_000_P1_ND0_peak88,narrow,91.153,both,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_000_P1_ND0,scan_000_P1_ND0_peak89,narrow,92.259,both,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_000_P1_ND0,scan_000_P1_ND0_peak9,narrow,4.581,mean,Cellular GSM Downlink
+EDD_2023-07-14T07_22_49,scan_000_P1_ND0,scan_000_P1_ND0_peak90,narrow,73.618,both,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_000_P1_ND0,scan_000_P1_ND0_peak91,narrow,64.455,both,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_000_P1_ND0,scan_000_P1_ND0_peak92,narrow,35.545,both,Mobile Satellite
+EDD_2023-07-14T07_22_49,scan_000_P1_ND0,scan_000_P1_ND0_peak93,narrow,68.72,both,Mobile Satellite
+EDD_2023-07-14T07_22_49,scan_000_P1_ND0,scan_000_P1_ND0_peak94,narrow,53.555,both,Mobile Satellite
+EDD_2023-07-14T07_22_49,scan_000_P1_ND0,scan_000_P1_ND0_peak95,narrow,60.19,both,Mobile Satellite
+EDD_2023-07-14T07_22_49,scan_000_P1_ND0,scan_000_P1_ND0_peak96,narrow,0.0,mean,Mobile Satellite
+EDD_2023-07-14T07_22_49,scan_000_P1_ND0,scan_000_P1_ND0_peak97,narrow,34.281,both,Mobile Satellite
+EDD_2023-07-14T07_22_49,scan_000_P1_ND0,scan_000_P1_ND0_peak98,narrow,63.981,both,Mobile Satellite
+EDD_2023-07-14T07_22_49,scan_000_P1_ND0,scan_000_P1_ND0_peak99,narrow,49.605,both,Mobile Satellite
+EDD_2023-07-14T07_22_49,scan_001_P0_ND0,scan_001_P0_ND0_peak0,narrow,0.0,mean,Gap: GSM DL to GSM UL
+EDD_2023-07-14T07_22_49,scan_001_P0_ND0,scan_001_P0_ND0_peak1,narrow,0.0,mean,Cellular GSM Downlink
+EDD_2023-07-14T07_22_49,scan_001_P0_ND0,scan_001_P0_ND0_peak10,narrow,2.208,both,Cellular GSM Downlink
+EDD_2023-07-14T07_22_49,scan_001_P0_ND0,scan_001_P0_ND0_peak100,narrow,0.0,mean,Mobile Satellite
+EDD_2023-07-14T07_22_49,scan_001_P0_ND0,scan_001_P0_ND0_peak101,narrow,53.312,both,Mobile Satellite
+EDD_2023-07-14T07_22_49,scan_001_P0_ND0,scan_001_P0_ND0_peak102,narrow,45.268,both,Mobile Satellite
+EDD_2023-07-14T07_22_49,scan_001_P0_ND0,scan_001_P0_ND0_peak103,narrow,48.896,both,Mobile Satellite
+EDD_2023-07-14T07_22_49,scan_001_P0_ND0,scan_001_P0_ND0_peak104,narrow,63.565,both,Mobile Satellite
+EDD_2023-07-14T07_22_49,scan_001_P0_ND0,scan_001_P0_ND0_peak105,narrow,0.473,mean,Mobile Satellite
+EDD_2023-07-14T07_22_49,scan_001_P0_ND0,scan_001_P0_ND0_peak106,narrow,48.896,occupancy,Mobile Satellite
+EDD_2023-07-14T07_22_49,scan_001_P0_ND0,scan_001_P0_ND0_peak107,narrow,51.735,both,Mobile Satellite
+EDD_2023-07-14T07_22_49,scan_001_P0_ND0,scan_001_P0_ND0_peak108,narrow,4.101,mean,Space Research / EESS
+EDD_2023-07-14T07_22_49,scan_001_P0_ND0,scan_001_P0_ND0_peak109,broad,100.0,both,Space Research / EESS
+EDD_2023-07-14T07_22_49,scan_001_P0_ND0,scan_001_P0_ND0_peak11,narrow,0.946,both,Cellular GSM Downlink
+EDD_2023-07-14T07_22_49,scan_001_P0_ND0,scan_001_P0_ND0_peak110,narrow,100.0,both,Space Research / EESS
+EDD_2023-07-14T07_22_49,scan_001_P0_ND0,scan_001_P0_ND0_peak111,narrow,15.773,occupancy,Space Research / EESS
+EDD_2023-07-14T07_22_49,scan_001_P0_ND0,scan_001_P0_ND0_peak112,narrow,16.877,both,Space Research / EESS
+EDD_2023-07-14T07_22_49,scan_001_P0_ND0,scan_001_P0_ND0_peak113,narrow,15.773,both,Space Research / EESS
+EDD_2023-07-14T07_22_49,scan_001_P0_ND0,scan_001_P0_ND0_peak114,narrow,0.0,mean,Space Research / EESS
+EDD_2023-07-14T07_22_49,scan_001_P0_ND0,scan_001_P0_ND0_peak115,narrow,0.0,mean,Space Research / EESS
+EDD_2023-07-14T07_22_49,scan_001_P0_ND0,scan_001_P0_ND0_peak116,narrow,7.413,mean,Space Research / EESS
+EDD_2023-07-14T07_22_49,scan_001_P0_ND0,scan_001_P0_ND0_peak117,narrow,6.94,both,Space Research / EESS
+EDD_2023-07-14T07_22_49,scan_001_P0_ND0,scan_001_P0_ND0_peak118,narrow,1.262,mean,Space Research / EESS
+EDD_2023-07-14T07_22_49,scan_001_P0_ND0,scan_001_P0_ND0_peak119,narrow,0.0,mean,Space Research / EESS
+EDD_2023-07-14T07_22_49,scan_001_P0_ND0,scan_001_P0_ND0_peak12,narrow,0.0,mean,DECT Phones
+EDD_2023-07-14T07_22_49,scan_001_P0_ND0,scan_001_P0_ND0_peak120,narrow,31.388,both,Space Research / EESS
+EDD_2023-07-14T07_22_49,scan_001_P0_ND0,scan_001_P0_ND0_peak121,narrow,28.707,both,Space Research / EESS
+EDD_2023-07-14T07_22_49,scan_001_P0_ND0,scan_001_P0_ND0_peak122,narrow,0.0,mean,Space Research / EESS
+EDD_2023-07-14T07_22_49,scan_001_P0_ND0,scan_001_P0_ND0_peak123,narrow,29.338,both,Space Research / EESS
+EDD_2023-07-14T07_22_49,scan_001_P0_ND0,scan_001_P0_ND0_peak124,narrow,0.473,mean,Space Research / EESS
+EDD_2023-07-14T07_22_49,scan_001_P0_ND0,scan_001_P0_ND0_peak125,narrow,0.473,mean,Space Research / EESS
+EDD_2023-07-14T07_22_49,scan_001_P0_ND0,scan_001_P0_ND0_peak126,narrow,0.0,mean,Space Research / EESS
+EDD_2023-07-14T07_22_49,scan_001_P0_ND0,scan_001_P0_ND0_peak127,narrow,0.0,mean,Space Research / EESS
+EDD_2023-07-14T07_22_49,scan_001_P0_ND0,scan_001_P0_ND0_peak128,narrow,0.0,mean,Space Research / EESS
+EDD_2023-07-14T07_22_49,scan_001_P0_ND0,scan_001_P0_ND0_peak129,narrow,0.0,mean,Space Research / EESS
+EDD_2023-07-14T07_22_49,scan_001_P0_ND0,scan_001_P0_ND0_peak13,narrow,0.0,mean,UMTS Uplink
+EDD_2023-07-14T07_22_49,scan_001_P0_ND0,scan_001_P0_ND0_peak130,broad,100.0,mean,Space Research / EESS
+EDD_2023-07-14T07_22_49,scan_001_P0_ND0,scan_001_P0_ND0_peak131,narrow,0.0,mean,Space Research / EESS
+EDD_2023-07-14T07_22_49,scan_001_P0_ND0,scan_001_P0_ND0_peak132,narrow,46.057,both,Space Research / EESS
+EDD_2023-07-14T07_22_49,scan_001_P0_ND0,scan_001_P0_ND0_peak133,narrow,2.05,mean,Space Research / EESS
+EDD_2023-07-14T07_22_49,scan_001_P0_ND0,scan_001_P0_ND0_peak134,narrow,0.0,mean,Space Research / EESS
+EDD_2023-07-14T07_22_49,scan_001_P0_ND0,scan_001_P0_ND0_peak135,narrow,0.0,mean,Space Research / EESS
+EDD_2023-07-14T07_22_49,scan_001_P0_ND0,scan_001_P0_ND0_peak136,broad,0.0,occupancy,Space Research / EESS
+EDD_2023-07-14T07_22_49,scan_001_P0_ND0,scan_001_P0_ND0_peak137,narrow,1.735,occupancy,Space Research / EESS
+EDD_2023-07-14T07_22_49,scan_001_P0_ND0,scan_001_P0_ND0_peak138,broad,99.211,mean,IMT 2300 (4G/5G)
+EDD_2023-07-14T07_22_49,scan_001_P0_ND0,scan_001_P0_ND0_peak139,broad,100.0,mean,IMT 2300 (4G/5G)
+EDD_2023-07-14T07_22_49,scan_001_P0_ND0,scan_001_P0_ND0_peak14,narrow,0.315,mean,UMTS Uplink
+EDD_2023-07-14T07_22_49,scan_001_P0_ND0,scan_001_P0_ND0_peak140,narrow,100.0,both,IMT 2300 (4G/5G)
+EDD_2023-07-14T07_22_49,scan_001_P0_ND0,scan_001_P0_ND0_peak141,broad,31.546,mean,Gap: ISM to LTE 2600
+EDD_2023-07-14T07_22_49,scan_001_P0_ND0,scan_001_P0_ND0_peak142,broad,17.508,both,Gap: ISM to LTE 2600
+EDD_2023-07-14T07_22_49,scan_001_P0_ND0,scan_001_P0_ND0_peak143,narrow,100.0,both,Gap: ISM to LTE 2600
+EDD_2023-07-14T07_22_49,scan_001_P0_ND0,scan_001_P0_ND0_peak144,narrow,4.416,both,Gap: ISM to LTE 2600
+EDD_2023-07-14T07_22_49,scan_001_P0_ND0,scan_001_P0_ND0_peak145,narrow,15.3,both,LTE / 5G (2600 band)
+EDD_2023-07-14T07_22_49,scan_001_P0_ND0,scan_001_P0_ND0_peak146,broad,0.0,mean,Weather Radar
+EDD_2023-07-14T07_22_49,scan_001_P0_ND0,scan_001_P0_ND0_peak147,broad,1.262,mean,Weather Radar
+EDD_2023-07-14T07_22_49,scan_001_P0_ND0,scan_001_P0_ND0_peak148,broad,4.732,mean,Microwave Backhaul
+EDD_2023-07-14T07_22_49,scan_001_P0_ND0,scan_001_P0_ND0_peak149,broad,10.41,mean,5G NR (n78)
+EDD_2023-07-14T07_22_49,scan_001_P0_ND0,scan_001_P0_ND0_peak15,narrow,0.0,mean,UMTS Uplink
+EDD_2023-07-14T07_22_49,scan_001_P0_ND0,scan_001_P0_ND0_peak150,broad,100.0,mean,5G NR (n78)
+EDD_2023-07-14T07_22_49,scan_001_P0_ND0,scan_001_P0_ND0_peak151,narrow,0.0,mean,5G NR (n78)
+EDD_2023-07-14T07_22_49,scan_001_P0_ND0,scan_001_P0_ND0_peak152,narrow,0.0,mean,5G NR (n78)
+EDD_2023-07-14T07_22_49,scan_001_P0_ND0,scan_001_P0_ND0_peak153,narrow,0.0,mean,5G NR (n78)
+EDD_2023-07-14T07_22_49,scan_001_P0_ND0,scan_001_P0_ND0_peak154,narrow,0.0,mean,5G NR (n78)
+EDD_2023-07-14T07_22_49,scan_001_P0_ND0,scan_001_P0_ND0_peak155,narrow,0.0,mean,5G NR (n78)
+EDD_2023-07-14T07_22_49,scan_001_P0_ND0,scan_001_P0_ND0_peak156,narrow,79.495,both,5G NR (n78)
+EDD_2023-07-14T07_22_49,scan_001_P0_ND0,scan_001_P0_ND0_peak16,narrow,0.0,mean,UMTS Uplink
+EDD_2023-07-14T07_22_49,scan_001_P0_ND0,scan_001_P0_ND0_peak17,narrow,0.0,mean,UMTS Uplink
+EDD_2023-07-14T07_22_49,scan_001_P0_ND0,scan_001_P0_ND0_peak18,broad,100.0,both,Mobile Satellite
+EDD_2023-07-14T07_22_49,scan_001_P0_ND0,scan_001_P0_ND0_peak19,narrow,100.0,both,Mobile Satellite
+EDD_2023-07-14T07_22_49,scan_001_P0_ND0,scan_001_P0_ND0_peak2,narrow,0.0,mean,Cellular GSM Downlink
+EDD_2023-07-14T07_22_49,scan_001_P0_ND0,scan_001_P0_ND0_peak20,broad,89.274,mean,Mobile Satellite
+EDD_2023-07-14T07_22_49,scan_001_P0_ND0,scan_001_P0_ND0_peak21,broad,100.0,mean,Mobile Satellite
+EDD_2023-07-14T07_22_49,scan_001_P0_ND0,scan_001_P0_ND0_peak22,narrow,95.268,both,Mobile Satellite
+EDD_2023-07-14T07_22_49,scan_001_P0_ND0,scan_001_P0_ND0_peak23,broad,94.479,both,Mobile Satellite
+EDD_2023-07-14T07_22_49,scan_001_P0_ND0,scan_001_P0_ND0_peak24,narrow,0.0,mean,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_001_P0_ND0,scan_001_P0_ND0_peak25,narrow,1.42,mean,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_001_P0_ND0,scan_001_P0_ND0_peak26,narrow,90.536,both,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_001_P0_ND0,scan_001_P0_ND0_peak27,narrow,93.375,both,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_001_P0_ND0,scan_001_P0_ND0_peak28,narrow,73.817,both,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_001_P0_ND0,scan_001_P0_ND0_peak29,narrow,46.372,both,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_001_P0_ND0,scan_001_P0_ND0_peak3,broad,100.0,both,Cellular GSM Downlink
+EDD_2023-07-14T07_22_49,scan_001_P0_ND0,scan_001_P0_ND0_peak30,narrow,28.076,both,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_001_P0_ND0,scan_001_P0_ND0_peak31,narrow,38.17,both,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_001_P0_ND0,scan_001_P0_ND0_peak32,broad,100.0,both,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_001_P0_ND0,scan_001_P0_ND0_peak33,narrow,38.013,mean,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_001_P0_ND0,scan_001_P0_ND0_peak34,narrow,5.363,mean,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_001_P0_ND0,scan_001_P0_ND0_peak35,narrow,10.252,mean,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_001_P0_ND0,scan_001_P0_ND0_peak36,narrow,29.968,mean,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_001_P0_ND0,scan_001_P0_ND0_peak37,narrow,40.536,both,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_001_P0_ND0,scan_001_P0_ND0_peak38,narrow,55.047,both,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_001_P0_ND0,scan_001_P0_ND0_peak39,narrow,55.205,both,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_001_P0_ND0,scan_001_P0_ND0_peak4,narrow,100.0,both,Cellular GSM Downlink
+EDD_2023-07-14T07_22_49,scan_001_P0_ND0,scan_001_P0_ND0_peak40,narrow,20.662,mean,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_001_P0_ND0,scan_001_P0_ND0_peak41,narrow,36.751,mean,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_001_P0_ND0,scan_001_P0_ND0_peak42,narrow,54.416,mean,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_001_P0_ND0,scan_001_P0_ND0_peak43,narrow,19.401,mean,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_001_P0_ND0,scan_001_P0_ND0_peak44,narrow,18.297,mean,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_001_P0_ND0,scan_001_P0_ND0_peak45,narrow,11.356,mean,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_001_P0_ND0,scan_001_P0_ND0_peak46,narrow,12.776,mean,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_001_P0_ND0,scan_001_P0_ND0_peak47,narrow,11.987,mean,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_001_P0_ND0,scan_001_P0_ND0_peak48,narrow,29.653,mean,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_001_P0_ND0,scan_001_P0_ND0_peak49,narrow,7.886,mean,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_001_P0_ND0,scan_001_P0_ND0_peak5,narrow,0.0,mean,Cellular GSM Downlink
+EDD_2023-07-14T07_22_49,scan_001_P0_ND0,scan_001_P0_ND0_peak50,narrow,39.117,mean,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_001_P0_ND0,scan_001_P0_ND0_peak51,narrow,32.019,mean,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_001_P0_ND0,scan_001_P0_ND0_peak52,narrow,13.565,both,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_001_P0_ND0,scan_001_P0_ND0_peak53,narrow,75.079,both,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_001_P0_ND0,scan_001_P0_ND0_peak54,narrow,75.394,both,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_001_P0_ND0,scan_001_P0_ND0_peak55,narrow,46.372,both,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_001_P0_ND0,scan_001_P0_ND0_peak56,narrow,3.785,both,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_001_P0_ND0,scan_001_P0_ND0_peak57,narrow,0.473,mean,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_001_P0_ND0,scan_001_P0_ND0_peak58,narrow,11.672,mean,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_001_P0_ND0,scan_001_P0_ND0_peak59,narrow,91.325,both,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_001_P0_ND0,scan_001_P0_ND0_peak6,narrow,0.0,mean,Cellular GSM Downlink
+EDD_2023-07-14T07_22_49,scan_001_P0_ND0,scan_001_P0_ND0_peak60,narrow,95.268,both,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_001_P0_ND0,scan_001_P0_ND0_peak61,narrow,71.609,both,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_001_P0_ND0,scan_001_P0_ND0_peak62,narrow,44.479,both,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_001_P0_ND0,scan_001_P0_ND0_peak63,narrow,21.451,mean,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_001_P0_ND0,scan_001_P0_ND0_peak64,narrow,22.24,mean,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_001_P0_ND0,scan_001_P0_ND0_peak65,narrow,13.091,mean,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_001_P0_ND0,scan_001_P0_ND0_peak66,narrow,35.647,both,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_001_P0_ND0,scan_001_P0_ND0_peak67,narrow,40.221,both,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_001_P0_ND0,scan_001_P0_ND0_peak68,narrow,21.293,both,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_001_P0_ND0,scan_001_P0_ND0_peak69,broad,95.11,both,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_001_P0_ND0,scan_001_P0_ND0_peak7,narrow,0.0,mean,Cellular GSM Downlink
+EDD_2023-07-14T07_22_49,scan_001_P0_ND0,scan_001_P0_ND0_peak70,narrow,26.498,both,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_001_P0_ND0,scan_001_P0_ND0_peak71,narrow,20.505,mean,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_001_P0_ND0,scan_001_P0_ND0_peak72,narrow,23.502,both,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_001_P0_ND0,scan_001_P0_ND0_peak73,narrow,15.142,both,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_001_P0_ND0,scan_001_P0_ND0_peak74,narrow,17.823,mean,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_001_P0_ND0,scan_001_P0_ND0_peak75,narrow,16.246,mean,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_001_P0_ND0,scan_001_P0_ND0_peak76,narrow,25.868,mean,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_001_P0_ND0,scan_001_P0_ND0_peak77,narrow,27.603,both,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_001_P0_ND0,scan_001_P0_ND0_peak78,narrow,17.981,mean,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_001_P0_ND0,scan_001_P0_ND0_peak79,narrow,17.192,mean,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_001_P0_ND0,scan_001_P0_ND0_peak8,broad,100.0,mean,Cellular GSM Downlink
+EDD_2023-07-14T07_22_49,scan_001_P0_ND0,scan_001_P0_ND0_peak80,narrow,28.549,both,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_001_P0_ND0,scan_001_P0_ND0_peak81,narrow,26.025,both,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_001_P0_ND0,scan_001_P0_ND0_peak82,narrow,33.912,mean,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_001_P0_ND0,scan_001_P0_ND0_peak83,narrow,74.606,both,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_001_P0_ND0,scan_001_P0_ND0_peak84,narrow,77.603,both,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_001_P0_ND0,scan_001_P0_ND0_peak85,narrow,53.47,both,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_001_P0_ND0,scan_001_P0_ND0_peak86,narrow,45.899,both,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_001_P0_ND0,scan_001_P0_ND0_peak87,narrow,16.088,both,Mobile Satellite
+EDD_2023-07-14T07_22_49,scan_001_P0_ND0,scan_001_P0_ND0_peak88,narrow,43.218,both,Mobile Satellite
+EDD_2023-07-14T07_22_49,scan_001_P0_ND0,scan_001_P0_ND0_peak89,narrow,35.016,both,Mobile Satellite
+EDD_2023-07-14T07_22_49,scan_001_P0_ND0,scan_001_P0_ND0_peak9,narrow,0.0,mean,Cellular GSM Downlink
+EDD_2023-07-14T07_22_49,scan_001_P0_ND0,scan_001_P0_ND0_peak90,narrow,37.382,both,Mobile Satellite
+EDD_2023-07-14T07_22_49,scan_001_P0_ND0,scan_001_P0_ND0_peak91,narrow,0.0,mean,Mobile Satellite
+EDD_2023-07-14T07_22_49,scan_001_P0_ND0,scan_001_P0_ND0_peak92,narrow,0.473,mean,Mobile Satellite
+EDD_2023-07-14T07_22_49,scan_001_P0_ND0,scan_001_P0_ND0_peak93,narrow,33.596,both,Mobile Satellite
+EDD_2023-07-14T07_22_49,scan_001_P0_ND0,scan_001_P0_ND0_peak94,narrow,39.59,both,Mobile Satellite
+EDD_2023-07-14T07_22_49,scan_001_P0_ND0,scan_001_P0_ND0_peak95,narrow,30.757,both,Mobile Satellite
+EDD_2023-07-14T07_22_49,scan_001_P0_ND0,scan_001_P0_ND0_peak96,narrow,17.666,both,Mobile Satellite
+EDD_2023-07-14T07_22_49,scan_001_P0_ND0,scan_001_P0_ND0_peak97,narrow,0.0,mean,Mobile Satellite
+EDD_2023-07-14T07_22_49,scan_001_P0_ND0,scan_001_P0_ND0_peak98,narrow,4.416,mean,Mobile Satellite
+EDD_2023-07-14T07_22_49,scan_001_P0_ND0,scan_001_P0_ND0_peak99,narrow,2.524,mean,Mobile Satellite
+EDD_2023-07-14T07_22_49,scan_001_P1_ND0,scan_001_P1_ND0_peak0,narrow,1.735,mean,Gap: GSM DL to GSM UL
+EDD_2023-07-14T07_22_49,scan_001_P1_ND0,scan_001_P1_ND0_peak1,broad,100.0,both,Cellular GSM Downlink
+EDD_2023-07-14T07_22_49,scan_001_P1_ND0,scan_001_P1_ND0_peak10,narrow,0.0,mean,DECT Phones
+EDD_2023-07-14T07_22_49,scan_001_P1_ND0,scan_001_P1_ND0_peak100,narrow,10.883,both,Mobile Satellite
+EDD_2023-07-14T07_22_49,scan_001_P1_ND0,scan_001_P1_ND0_peak101,narrow,6.467,mean,Mobile Satellite
+EDD_2023-07-14T07_22_49,scan_001_P1_ND0,scan_001_P1_ND0_peak102,narrow,0.0,mean,Mobile Satellite
+EDD_2023-07-14T07_22_49,scan_001_P1_ND0,scan_001_P1_ND0_peak103,narrow,66.088,both,Mobile Satellite
+EDD_2023-07-14T07_22_49,scan_001_P1_ND0,scan_001_P1_ND0_peak104,narrow,53.785,both,Mobile Satellite
+EDD_2023-07-14T07_22_49,scan_001_P1_ND0,scan_001_P1_ND0_peak105,narrow,60.252,both,Mobile Satellite
+EDD_2023-07-14T07_22_49,scan_001_P1_ND0,scan_001_P1_ND0_peak106,narrow,70.347,both,Mobile Satellite
+EDD_2023-07-14T07_22_49,scan_001_P1_ND0,scan_001_P1_ND0_peak107,narrow,0.315,mean,Mobile Satellite
+EDD_2023-07-14T07_22_49,scan_001_P1_ND0,scan_001_P1_ND0_peak108,narrow,48.58,both,Mobile Satellite
+EDD_2023-07-14T07_22_49,scan_001_P1_ND0,scan_001_P1_ND0_peak109,broad,100.0,both,Space Research / EESS
+EDD_2023-07-14T07_22_49,scan_001_P1_ND0,scan_001_P1_ND0_peak11,narrow,0.0,mean,DECT Phones
+EDD_2023-07-14T07_22_49,scan_001_P1_ND0,scan_001_P1_ND0_peak110,narrow,100.0,both,Space Research / EESS
+EDD_2023-07-14T07_22_49,scan_001_P1_ND0,scan_001_P1_ND0_peak111,narrow,0.0,mean,Space Research / EESS
+EDD_2023-07-14T07_22_49,scan_001_P1_ND0,scan_001_P1_ND0_peak112,narrow,6.94,both,Space Research / EESS
+EDD_2023-07-14T07_22_49,scan_001_P1_ND0,scan_001_P1_ND0_peak113,narrow,6.94,both,Space Research / EESS
+EDD_2023-07-14T07_22_49,scan_001_P1_ND0,scan_001_P1_ND0_peak114,narrow,7.256,both,Space Research / EESS
+EDD_2023-07-14T07_22_49,scan_001_P1_ND0,scan_001_P1_ND0_peak115,narrow,0.0,mean,Space Research / EESS
+EDD_2023-07-14T07_22_49,scan_001_P1_ND0,scan_001_P1_ND0_peak116,narrow,0.0,mean,Space Research / EESS
+EDD_2023-07-14T07_22_49,scan_001_P1_ND0,scan_001_P1_ND0_peak117,narrow,80.599,both,Space Research / EESS
+EDD_2023-07-14T07_22_49,scan_001_P1_ND0,scan_001_P1_ND0_peak118,narrow,63.091,both,Space Research / EESS
+EDD_2023-07-14T07_22_49,scan_001_P1_ND0,scan_001_P1_ND0_peak119,narrow,82.808,both,Space Research / EESS
+EDD_2023-07-14T07_22_49,scan_001_P1_ND0,scan_001_P1_ND0_peak12,narrow,100.0,both,Mobile Satellite
+EDD_2023-07-14T07_22_49,scan_001_P1_ND0,scan_001_P1_ND0_peak120,narrow,0.0,mean,Space Research / EESS
+EDD_2023-07-14T07_22_49,scan_001_P1_ND0,scan_001_P1_ND0_peak121,narrow,0.0,mean,Space Research / EESS
+EDD_2023-07-14T07_22_49,scan_001_P1_ND0,scan_001_P1_ND0_peak122,narrow,50.789,both,Space Research / EESS
+EDD_2023-07-14T07_22_49,scan_001_P1_ND0,scan_001_P1_ND0_peak123,narrow,0.0,mean,Space Research / EESS
+EDD_2023-07-14T07_22_49,scan_001_P1_ND0,scan_001_P1_ND0_peak124,narrow,0.0,mean,Space Research / EESS
+EDD_2023-07-14T07_22_49,scan_001_P1_ND0,scan_001_P1_ND0_peak125,narrow,0.0,mean,Space Research / EESS
+EDD_2023-07-14T07_22_49,scan_001_P1_ND0,scan_001_P1_ND0_peak126,broad,9.148,occupancy,Space Research / EESS
+EDD_2023-07-14T07_22_49,scan_001_P1_ND0,scan_001_P1_ND0_peak127,narrow,0.631,occupancy,Space Research / EESS
+EDD_2023-07-14T07_22_49,scan_001_P1_ND0,scan_001_P1_ND0_peak128,broad,98.896,mean,IMT 2300 (4G/5G)
+EDD_2023-07-14T07_22_49,scan_001_P1_ND0,scan_001_P1_ND0_peak129,narrow,100.0,both,IMT 2300 (4G/5G)
+EDD_2023-07-14T07_22_49,scan_001_P1_ND0,scan_001_P1_ND0_peak13,broad,100.0,both,Mobile Satellite
+EDD_2023-07-14T07_22_49,scan_001_P1_ND0,scan_001_P1_ND0_peak130,broad,100.0,mean,IMT 2300 (4G/5G)
+EDD_2023-07-14T07_22_49,scan_001_P1_ND0,scan_001_P1_ND0_peak131,broad,100.0,mean,IMT 2300 (4G/5G)
+EDD_2023-07-14T07_22_49,scan_001_P1_ND0,scan_001_P1_ND0_peak132,broad,8.833,mean,Gap: ISM to LTE 2600
+EDD_2023-07-14T07_22_49,scan_001_P1_ND0,scan_001_P1_ND0_peak133,broad,20.347,both,Gap: ISM to LTE 2600
+EDD_2023-07-14T07_22_49,scan_001_P1_ND0,scan_001_P1_ND0_peak134,narrow,96.372,both,Gap: ISM to LTE 2600
+EDD_2023-07-14T07_22_49,scan_001_P1_ND0,scan_001_P1_ND0_peak135,narrow,98.265,both,LTE / 5G (2600 band)
+EDD_2023-07-14T07_22_49,scan_001_P1_ND0,scan_001_P1_ND0_peak136,broad,0.473,mean,LTE / 5G (2600 band)
+EDD_2023-07-14T07_22_49,scan_001_P1_ND0,scan_001_P1_ND0_peak137,broad,0.789,mean,Air Traffic Radar
+EDD_2023-07-14T07_22_49,scan_001_P1_ND0,scan_001_P1_ND0_peak138,broad,1.577,mean,Air Traffic Radar
+EDD_2023-07-14T07_22_49,scan_001_P1_ND0,scan_001_P1_ND0_peak139,broad,2.997,mean,Microwave Backhaul
+EDD_2023-07-14T07_22_49,scan_001_P1_ND0,scan_001_P1_ND0_peak14,broad,94.795,both,Mobile Satellite
+EDD_2023-07-14T07_22_49,scan_001_P1_ND0,scan_001_P1_ND0_peak140,broad,8.044,mean,Microwave Backhaul
+EDD_2023-07-14T07_22_49,scan_001_P1_ND0,scan_001_P1_ND0_peak141,broad,19.243,mean,Microwave Backhaul
+EDD_2023-07-14T07_22_49,scan_001_P1_ND0,scan_001_P1_ND0_peak142,broad,0.0,mean,Microwave Backhaul
+EDD_2023-07-14T07_22_49,scan_001_P1_ND0,scan_001_P1_ND0_peak143,narrow,0.0,mean,Microwave Backhaul
+EDD_2023-07-14T07_22_49,scan_001_P1_ND0,scan_001_P1_ND0_peak144,broad,100.0,mean,5G NR (n78)
+EDD_2023-07-14T07_22_49,scan_001_P1_ND0,scan_001_P1_ND0_peak145,narrow,0.473,mean,5G NR (n78)
+EDD_2023-07-14T07_22_49,scan_001_P1_ND0,scan_001_P1_ND0_peak146,narrow,0.0,mean,5G NR (n78)
+EDD_2023-07-14T07_22_49,scan_001_P1_ND0,scan_001_P1_ND0_peak147,narrow,11.041,both,5G NR (n78)
+EDD_2023-07-14T07_22_49,scan_001_P1_ND0,scan_001_P1_ND0_peak15,narrow,100.0,both,Mobile Satellite
+EDD_2023-07-14T07_22_49,scan_001_P1_ND0,scan_001_P1_ND0_peak16,broad,0.0,occupancy,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_001_P1_ND0,scan_001_P1_ND0_peak17,narrow,2.524,mean,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_001_P1_ND0,scan_001_P1_ND0_peak18,narrow,20.662,mean,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_001_P1_ND0,scan_001_P1_ND0_peak19,narrow,84.069,both,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_001_P1_ND0,scan_001_P1_ND0_peak2,narrow,100.0,both,Cellular GSM Downlink
+EDD_2023-07-14T07_22_49,scan_001_P1_ND0,scan_001_P1_ND0_peak20,narrow,90.694,both,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_001_P1_ND0,scan_001_P1_ND0_peak21,narrow,95.426,both,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_001_P1_ND0,scan_001_P1_ND0_peak22,narrow,93.533,both,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_001_P1_ND0,scan_001_P1_ND0_peak23,narrow,89.905,both,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_001_P1_ND0,scan_001_P1_ND0_peak24,narrow,50.158,both,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_001_P1_ND0,scan_001_P1_ND0_peak25,narrow,63.091,both,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_001_P1_ND0,scan_001_P1_ND0_peak26,narrow,64.038,both,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_001_P1_ND0,scan_001_P1_ND0_peak27,narrow,70.978,both,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_001_P1_ND0,scan_001_P1_ND0_peak28,broad,100.0,both,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_001_P1_ND0,scan_001_P1_ND0_peak29,narrow,77.918,mean,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_001_P1_ND0,scan_001_P1_ND0_peak3,narrow,0.0,mean,Cellular GSM Downlink
+EDD_2023-07-14T07_22_49,scan_001_P1_ND0,scan_001_P1_ND0_peak30,narrow,14.353,mean,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_001_P1_ND0,scan_001_P1_ND0_peak31,narrow,41.325,both,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_001_P1_ND0,scan_001_P1_ND0_peak32,narrow,89.432,both,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_001_P1_ND0,scan_001_P1_ND0_peak33,narrow,82.808,both,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_001_P1_ND0,scan_001_P1_ND0_peak34,narrow,78.391,both,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_001_P1_ND0,scan_001_P1_ND0_peak35,narrow,64.038,both,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_001_P1_ND0,scan_001_P1_ND0_peak36,narrow,70.82,both,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_001_P1_ND0,scan_001_P1_ND0_peak37,narrow,73.028,both,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_001_P1_ND0,scan_001_P1_ND0_peak38,narrow,65.142,both,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_001_P1_ND0,scan_001_P1_ND0_peak39,narrow,65.457,mean,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_001_P1_ND0,scan_001_P1_ND0_peak4,narrow,0.0,mean,Cellular GSM Downlink
+EDD_2023-07-14T07_22_49,scan_001_P1_ND0,scan_001_P1_ND0_peak40,narrow,42.587,both,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_001_P1_ND0,scan_001_P1_ND0_peak41,narrow,70.189,both,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_001_P1_ND0,scan_001_P1_ND0_peak42,narrow,73.502,both,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_001_P1_ND0,scan_001_P1_ND0_peak43,narrow,74.132,both,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_001_P1_ND0,scan_001_P1_ND0_peak44,narrow,40.379,both,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_001_P1_ND0,scan_001_P1_ND0_peak45,narrow,49.054,mean,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_001_P1_ND0,scan_001_P1_ND0_peak46,narrow,69.401,both,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_001_P1_ND0,scan_001_P1_ND0_peak47,narrow,69.401,both,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_001_P1_ND0,scan_001_P1_ND0_peak48,narrow,17.508,mean,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_001_P1_ND0,scan_001_P1_ND0_peak49,narrow,78.549,both,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_001_P1_ND0,scan_001_P1_ND0_peak5,narrow,2.839,both,Cellular GSM Downlink
+EDD_2023-07-14T07_22_49,scan_001_P1_ND0,scan_001_P1_ND0_peak50,narrow,89.748,both,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_001_P1_ND0,scan_001_P1_ND0_peak51,narrow,94.322,both,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_001_P1_ND0,scan_001_P1_ND0_peak52,narrow,87.224,both,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_001_P1_ND0,scan_001_P1_ND0_peak53,narrow,83.754,mean,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_001_P1_ND0,scan_001_P1_ND0_peak54,narrow,1.262,mean,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_001_P1_ND0,scan_001_P1_ND0_peak55,narrow,39.274,mean,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_001_P1_ND0,scan_001_P1_ND0_peak56,narrow,95.426,both,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_001_P1_ND0,scan_001_P1_ND0_peak57,narrow,95.899,both,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_001_P1_ND0,scan_001_P1_ND0_peak58,narrow,93.06,both,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_001_P1_ND0,scan_001_P1_ND0_peak59,narrow,67.666,both,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_001_P1_ND0,scan_001_P1_ND0_peak6,narrow,0.315,both,Cellular GSM Downlink
+EDD_2023-07-14T07_22_49,scan_001_P1_ND0,scan_001_P1_ND0_peak60,narrow,68.927,both,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_001_P1_ND0,scan_001_P1_ND0_peak61,narrow,70.189,both,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_001_P1_ND0,scan_001_P1_ND0_peak62,narrow,50.158,both,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_001_P1_ND0,scan_001_P1_ND0_peak63,narrow,26.025,mean,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_001_P1_ND0,scan_001_P1_ND0_peak64,narrow,62.461,both,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_001_P1_ND0,scan_001_P1_ND0_peak65,narrow,65.931,both,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_001_P1_ND0,scan_001_P1_ND0_peak66,narrow,54.259,both,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_001_P1_ND0,scan_001_P1_ND0_peak67,broad,97.161,both,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_001_P1_ND0,scan_001_P1_ND0_peak68,narrow,67.508,both,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_001_P1_ND0,scan_001_P1_ND0_peak69,narrow,41.009,both,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_001_P1_ND0,scan_001_P1_ND0_peak7,narrow,0.315,both,DECT Phones
+EDD_2023-07-14T07_22_49,scan_001_P1_ND0,scan_001_P1_ND0_peak70,narrow,55.521,both,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_001_P1_ND0,scan_001_P1_ND0_peak71,narrow,34.069,both,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_001_P1_ND0,scan_001_P1_ND0_peak72,narrow,41.798,both,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_001_P1_ND0,scan_001_P1_ND0_peak73,narrow,39.748,mean,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_001_P1_ND0,scan_001_P1_ND0_peak74,narrow,51.893,both,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_001_P1_ND0,scan_001_P1_ND0_peak75,narrow,57.886,both,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_001_P1_ND0,scan_001_P1_ND0_peak76,narrow,46.845,both,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_001_P1_ND0,scan_001_P1_ND0_peak77,narrow,30.599,mean,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_001_P1_ND0,scan_001_P1_ND0_peak78,narrow,37.066,both,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_001_P1_ND0,scan_001_P1_ND0_peak79,narrow,41.483,both,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_001_P1_ND0,scan_001_P1_ND0_peak8,narrow,3.943,both,DECT Phones
+EDD_2023-07-14T07_22_49,scan_001_P1_ND0,scan_001_P1_ND0_peak80,narrow,35.174,both,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_001_P1_ND0,scan_001_P1_ND0_peak81,narrow,34.385,both,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_001_P1_ND0,scan_001_P1_ND0_peak82,narrow,53.785,both,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_001_P1_ND0,scan_001_P1_ND0_peak83,narrow,92.744,both,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_001_P1_ND0,scan_001_P1_ND0_peak84,narrow,91.483,both,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_001_P1_ND0,scan_001_P1_ND0_peak85,narrow,80.915,both,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_001_P1_ND0,scan_001_P1_ND0_peak86,narrow,8.36,mean,UMTS Downlink
+EDD_2023-07-14T07_22_49,scan_001_P1_ND0,scan_001_P1_ND0_peak87,narrow,39.748,both,Mobile Satellite
+EDD_2023-07-14T07_22_49,scan_001_P1_ND0,scan_001_P1_ND0_peak88,narrow,37.697,both,Mobile Satellite
+EDD_2023-07-14T07_22_49,scan_001_P1_ND0,scan_001_P1_ND0_peak89,narrow,61.199,both,Mobile Satellite
+EDD_2023-07-14T07_22_49,scan_001_P1_ND0,scan_001_P1_ND0_peak9,narrow,0.0,mean,DECT Phones
+EDD_2023-07-14T07_22_49,scan_001_P1_ND0,scan_001_P1_ND0_peak90,narrow,38.486,both,Mobile Satellite
+EDD_2023-07-14T07_22_49,scan_001_P1_ND0,scan_001_P1_ND0_peak91,narrow,59.779,both,Mobile Satellite
+EDD_2023-07-14T07_22_49,scan_001_P1_ND0,scan_001_P1_ND0_peak92,narrow,0.0,mean,Mobile Satellite
+EDD_2023-07-14T07_22_49,scan_001_P1_ND0,scan_001_P1_ND0_peak93,narrow,2.839,mean,Mobile Satellite
+EDD_2023-07-14T07_22_49,scan_001_P1_ND0,scan_001_P1_ND0_peak94,narrow,67.192,both,Mobile Satellite
+EDD_2023-07-14T07_22_49,scan_001_P1_ND0,scan_001_P1_ND0_peak95,narrow,66.404,both,Mobile Satellite
+EDD_2023-07-14T07_22_49,scan_001_P1_ND0,scan_001_P1_ND0_peak96,narrow,67.823,both,Mobile Satellite
+EDD_2023-07-14T07_22_49,scan_001_P1_ND0,scan_001_P1_ND0_peak97,narrow,50.631,both,Mobile Satellite
+EDD_2023-07-14T07_22_49,scan_001_P1_ND0,scan_001_P1_ND0_peak98,narrow,5.836,both,Mobile Satellite
+EDD_2023-07-14T07_22_49,scan_001_P1_ND0,scan_001_P1_ND0_peak99,narrow,1.104,mean,Mobile Satellite
+EDD_2023-08-07T15_07_54,scan_000_P0_ND0,scan_000_P0_ND0_peak0,narrow,0.0,mean,Gap: GSM DL to GSM UL
+EDD_2023-08-07T15_07_54,scan_000_P0_ND0,scan_000_P0_ND0_peak1,broad,100.0,both,Cellular GSM Downlink
+EDD_2023-08-07T15_07_54,scan_000_P0_ND0,scan_000_P0_ND0_peak10,narrow,0.0,mean,UMTS Uplink
+EDD_2023-08-07T15_07_54,scan_000_P0_ND0,scan_000_P0_ND0_peak11,broad,100.0,both,Mobile Satellite
+EDD_2023-08-07T15_07_54,scan_000_P0_ND0,scan_000_P0_ND0_peak12,narrow,100.0,both,Mobile Satellite
+EDD_2023-08-07T15_07_54,scan_000_P0_ND0,scan_000_P0_ND0_peak13,broad,78.076,mean,Mobile Satellite
+EDD_2023-08-07T15_07_54,scan_000_P0_ND0,scan_000_P0_ND0_peak14,broad,100.0,mean,Mobile Satellite
+EDD_2023-08-07T15_07_54,scan_000_P0_ND0,scan_000_P0_ND0_peak15,narrow,18.139,mean,Mobile Satellite
+EDD_2023-08-07T15_07_54,scan_000_P0_ND0,scan_000_P0_ND0_peak16,narrow,0.0,mean,Mobile Satellite
+EDD_2023-08-07T15_07_54,scan_000_P0_ND0,scan_000_P0_ND0_peak17,narrow,26.656,mean,Mobile Satellite
+EDD_2023-08-07T15_07_54,scan_000_P0_ND0,scan_000_P0_ND0_peak18,narrow,36.751,both,Mobile Satellite
+EDD_2023-08-07T15_07_54,scan_000_P0_ND0,scan_000_P0_ND0_peak19,narrow,93.06,both,Mobile Satellite
+EDD_2023-08-07T15_07_54,scan_000_P0_ND0,scan_000_P0_ND0_peak2,narrow,100.0,both,Cellular GSM Downlink
+EDD_2023-08-07T15_07_54,scan_000_P0_ND0,scan_000_P0_ND0_peak20,narrow,85.016,both,Mobile Satellite
+EDD_2023-08-07T15_07_54,scan_000_P0_ND0,scan_000_P0_ND0_peak21,narrow,88.328,both,Mobile Satellite
+EDD_2023-08-07T15_07_54,scan_000_P0_ND0,scan_000_P0_ND0_peak22,narrow,1.104,mean,Mobile Satellite
+EDD_2023-08-07T15_07_54,scan_000_P0_ND0,scan_000_P0_ND0_peak23,narrow,61.041,both,Mobile Satellite
+EDD_2023-08-07T15_07_54,scan_000_P0_ND0,scan_000_P0_ND0_peak24,narrow,53.785,both,Mobile Satellite
+EDD_2023-08-07T15_07_54,scan_000_P0_ND0,scan_000_P0_ND0_peak25,narrow,29.022,both,Mobile Satellite
+EDD_2023-08-07T15_07_54,scan_000_P0_ND0,scan_000_P0_ND0_peak26,narrow,63.565,both,Mobile Satellite
+EDD_2023-08-07T15_07_54,scan_000_P0_ND0,scan_000_P0_ND0_peak27,narrow,2.05,mean,Mobile Satellite
+EDD_2023-08-07T15_07_54,scan_000_P0_ND0,scan_000_P0_ND0_peak28,narrow,0.0,mean,Mobile Satellite
+EDD_2023-08-07T15_07_54,scan_000_P0_ND0,scan_000_P0_ND0_peak29,narrow,0.315,mean,Mobile Satellite
+EDD_2023-08-07T15_07_54,scan_000_P0_ND0,scan_000_P0_ND0_peak3,narrow,0.0,mean,Cellular GSM Downlink
+EDD_2023-08-07T15_07_54,scan_000_P0_ND0,scan_000_P0_ND0_peak30,narrow,0.0,mean,Mobile Satellite
+EDD_2023-08-07T15_07_54,scan_000_P0_ND0,scan_000_P0_ND0_peak31,narrow,0.0,mean,Mobile Satellite
+EDD_2023-08-07T15_07_54,scan_000_P0_ND0,scan_000_P0_ND0_peak32,narrow,1.735,mean,Mobile Satellite
+EDD_2023-08-07T15_07_54,scan_000_P0_ND0,scan_000_P0_ND0_peak33,narrow,16.719,both,Mobile Satellite
+EDD_2023-08-07T15_07_54,scan_000_P0_ND0,scan_000_P0_ND0_peak34,narrow,12.461,mean,Mobile Satellite
+EDD_2023-08-07T15_07_54,scan_000_P0_ND0,scan_000_P0_ND0_peak35,narrow,0.473,mean,Mobile Satellite
+EDD_2023-08-07T15_07_54,scan_000_P0_ND0,scan_000_P0_ND0_peak36,narrow,19.874,both,Mobile Satellite
+EDD_2023-08-07T15_07_54,scan_000_P0_ND0,scan_000_P0_ND0_peak37,broad,100.0,both,Mobile Satellite
+EDD_2023-08-07T15_07_54,scan_000_P0_ND0,scan_000_P0_ND0_peak38,narrow,100.0,both,Space Research / EESS
+EDD_2023-08-07T15_07_54,scan_000_P0_ND0,scan_000_P0_ND0_peak39,narrow,0.0,mean,Space Research / EESS
+EDD_2023-08-07T15_07_54,scan_000_P0_ND0,scan_000_P0_ND0_peak4,broad,100.0,mean,Cellular GSM Downlink
+EDD_2023-08-07T15_07_54,scan_000_P0_ND0,scan_000_P0_ND0_peak40,narrow,12.303,both,Space Research / EESS
+EDD_2023-08-07T15_07_54,scan_000_P0_ND0,scan_000_P0_ND0_peak41,narrow,0.0,mean,Space Research / EESS
+EDD_2023-08-07T15_07_54,scan_000_P0_ND0,scan_000_P0_ND0_peak42,narrow,4.259,mean,Space Research / EESS
+EDD_2023-08-07T15_07_54,scan_000_P0_ND0,scan_000_P0_ND0_peak43,narrow,0.0,mean,Space Research / EESS
+EDD_2023-08-07T15_07_54,scan_000_P0_ND0,scan_000_P0_ND0_peak44,narrow,0.0,mean,Space Research / EESS
+EDD_2023-08-07T15_07_54,scan_000_P0_ND0,scan_000_P0_ND0_peak45,narrow,0.0,mean,Space Research / EESS
+EDD_2023-08-07T15_07_54,scan_000_P0_ND0,scan_000_P0_ND0_peak46,broad,100.0,both,Space Research / EESS
+EDD_2023-08-07T15_07_54,scan_000_P0_ND0,scan_000_P0_ND0_peak47,narrow,0.0,mean,Space Research / EESS
+EDD_2023-08-07T15_07_54,scan_000_P0_ND0,scan_000_P0_ND0_peak48,narrow,0.0,mean,Space Research / EESS
+EDD_2023-08-07T15_07_54,scan_000_P0_ND0,scan_000_P0_ND0_peak49,narrow,0.315,mean,Space Research / EESS
+EDD_2023-08-07T15_07_54,scan_000_P0_ND0,scan_000_P0_ND0_peak5,narrow,2.05,both,Cellular GSM Downlink
+EDD_2023-08-07T15_07_54,scan_000_P0_ND0,scan_000_P0_ND0_peak50,narrow,0.0,mean,Space Research / EESS
+EDD_2023-08-07T15_07_54,scan_000_P0_ND0,scan_000_P0_ND0_peak51,narrow,0.0,mean,Space Research / EESS
+EDD_2023-08-07T15_07_54,scan_000_P0_ND0,scan_000_P0_ND0_peak52,narrow,0.0,mean,Space Research / EESS
+EDD_2023-08-07T15_07_54,scan_000_P0_ND0,scan_000_P0_ND0_peak53,narrow,0.0,mean,Space Research / EESS
+EDD_2023-08-07T15_07_54,scan_000_P0_ND0,scan_000_P0_ND0_peak54,broad,96.845,mean,IMT 2300 (4G/5G)
+EDD_2023-08-07T15_07_54,scan_000_P0_ND0,scan_000_P0_ND0_peak55,narrow,100.0,both,IMT 2300 (4G/5G)
+EDD_2023-08-07T15_07_54,scan_000_P0_ND0,scan_000_P0_ND0_peak56,broad,100.0,mean,IMT 2300 (4G/5G)
+EDD_2023-08-07T15_07_54,scan_000_P0_ND0,scan_000_P0_ND0_peak57,broad,4.574,mean,Gap: ISM to LTE 2600
+EDD_2023-08-07T15_07_54,scan_000_P0_ND0,scan_000_P0_ND0_peak58,narrow,86.909,mean,Gap: ISM to LTE 2600
+EDD_2023-08-07T15_07_54,scan_000_P0_ND0,scan_000_P0_ND0_peak59,narrow,88.486,both,Gap: ISM to LTE 2600
+EDD_2023-08-07T15_07_54,scan_000_P0_ND0,scan_000_P0_ND0_peak6,narrow,0.0,mean,Cellular GSM Downlink
+EDD_2023-08-07T15_07_54,scan_000_P0_ND0,scan_000_P0_ND0_peak60,narrow,0.0,mean,LTE / 5G (2600 band)
+EDD_2023-08-07T15_07_54,scan_000_P0_ND0,scan_000_P0_ND0_peak61,narrow,9.464,both,LTE / 5G (2600 band)
+EDD_2023-08-07T15_07_54,scan_000_P0_ND0,scan_000_P0_ND0_peak62,broad,0.0,mean,Weather Radar
+EDD_2023-08-07T15_07_54,scan_000_P0_ND0,scan_000_P0_ND0_peak63,broad,0.0,mean,Weather Radar
+EDD_2023-08-07T15_07_54,scan_000_P0_ND0,scan_000_P0_ND0_peak64,broad,10.883,mean,Microwave Backhaul
+EDD_2023-08-07T15_07_54,scan_000_P0_ND0,scan_000_P0_ND0_peak65,broad,0.0,occupancy,5G NR (n78)
+EDD_2023-08-07T15_07_54,scan_000_P0_ND0,scan_000_P0_ND0_peak66,broad,100.0,mean,5G NR (n78)
+EDD_2023-08-07T15_07_54,scan_000_P0_ND0,scan_000_P0_ND0_peak67,narrow,0.0,mean,5G NR (n78)
+EDD_2023-08-07T15_07_54,scan_000_P0_ND0,scan_000_P0_ND0_peak68,narrow,0.0,mean,5G NR (n78)
+EDD_2023-08-07T15_07_54,scan_000_P0_ND0,scan_000_P0_ND0_peak7,narrow,1.104,both,Cellular GSM Downlink
+EDD_2023-08-07T15_07_54,scan_000_P0_ND0,scan_000_P0_ND0_peak8,narrow,2.524,both,Cellular GSM Downlink
+EDD_2023-08-07T15_07_54,scan_000_P0_ND0,scan_000_P0_ND0_peak9,narrow,0.0,mean,UMTS Uplink
+EDD_2023-08-07T15_07_54,scan_000_P1_ND0,scan_000_P1_ND0_peak0,broad,100.0,both,Cellular GSM Downlink
+EDD_2023-08-07T15_07_54,scan_000_P1_ND0,scan_000_P1_ND0_peak1,narrow,100.0,both,Cellular GSM Downlink
+EDD_2023-08-07T15_07_54,scan_000_P1_ND0,scan_000_P1_ND0_peak10,narrow,0.0,mean,Mobile Satellite
+EDD_2023-08-07T15_07_54,scan_000_P1_ND0,scan_000_P1_ND0_peak11,narrow,48.265,both,Mobile Satellite
+EDD_2023-08-07T15_07_54,scan_000_P1_ND0,scan_000_P1_ND0_peak12,narrow,50.158,both,Mobile Satellite
+EDD_2023-08-07T15_07_54,scan_000_P1_ND0,scan_000_P1_ND0_peak13,narrow,31.073,both,Mobile Satellite
+EDD_2023-08-07T15_07_54,scan_000_P1_ND0,scan_000_P1_ND0_peak14,narrow,53.943,both,Mobile Satellite
+EDD_2023-08-07T15_07_54,scan_000_P1_ND0,scan_000_P1_ND0_peak15,narrow,0.0,mean,Mobile Satellite
+EDD_2023-08-07T15_07_54,scan_000_P1_ND0,scan_000_P1_ND0_peak16,broad,100.0,mean,Mobile Satellite
+EDD_2023-08-07T15_07_54,scan_000_P1_ND0,scan_000_P1_ND0_peak17,narrow,1.262,mean,Mobile Satellite
+EDD_2023-08-07T15_07_54,scan_000_P1_ND0,scan_000_P1_ND0_peak18,narrow,3.785,mean,Mobile Satellite
+EDD_2023-08-07T15_07_54,scan_000_P1_ND0,scan_000_P1_ND0_peak19,narrow,1.104,mean,Mobile Satellite
+EDD_2023-08-07T15_07_54,scan_000_P1_ND0,scan_000_P1_ND0_peak2,narrow,0.0,mean,Cellular GSM Downlink
+EDD_2023-08-07T15_07_54,scan_000_P1_ND0,scan_000_P1_ND0_peak20,narrow,0.631,mean,Mobile Satellite
+EDD_2023-08-07T15_07_54,scan_000_P1_ND0,scan_000_P1_ND0_peak21,narrow,85.962,both,Mobile Satellite
+EDD_2023-08-07T15_07_54,scan_000_P1_ND0,scan_000_P1_ND0_peak22,narrow,99.369,both,Mobile Satellite
+EDD_2023-08-07T15_07_54,scan_000_P1_ND0,scan_000_P1_ND0_peak23,narrow,100.0,both,Mobile Satellite
+EDD_2023-08-07T15_07_54,scan_000_P1_ND0,scan_000_P1_ND0_peak24,narrow,0.631,both,Mobile Satellite
+EDD_2023-08-07T15_07_54,scan_000_P1_ND0,scan_000_P1_ND0_peak25,narrow,92.902,both,Mobile Satellite
+EDD_2023-08-07T15_07_54,scan_000_P1_ND0,scan_000_P1_ND0_peak26,broad,100.0,both,Mobile Satellite
+EDD_2023-08-07T15_07_54,scan_000_P1_ND0,scan_000_P1_ND0_peak27,narrow,100.0,both,Space Research / EESS
+EDD_2023-08-07T15_07_54,scan_000_P1_ND0,scan_000_P1_ND0_peak28,narrow,0.0,mean,Space Research / EESS
+EDD_2023-08-07T15_07_54,scan_000_P1_ND0,scan_000_P1_ND0_peak29,narrow,0.0,mean,Space Research / EESS
+EDD_2023-08-07T15_07_54,scan_000_P1_ND0,scan_000_P1_ND0_peak3,narrow,2.05,both,Cellular GSM Downlink
+EDD_2023-08-07T15_07_54,scan_000_P1_ND0,scan_000_P1_ND0_peak30,narrow,0.0,mean,Space Research / EESS
+EDD_2023-08-07T15_07_54,scan_000_P1_ND0,scan_000_P1_ND0_peak31,narrow,0.0,mean,Space Research / EESS
+EDD_2023-08-07T15_07_54,scan_000_P1_ND0,scan_000_P1_ND0_peak32,narrow,0.0,mean,Space Research / EESS
+EDD_2023-08-07T15_07_54,scan_000_P1_ND0,scan_000_P1_ND0_peak33,narrow,0.0,mean,Space Research / EESS
+EDD_2023-08-07T15_07_54,scan_000_P1_ND0,scan_000_P1_ND0_peak34,narrow,0.0,mean,Space Research / EESS
+EDD_2023-08-07T15_07_54,scan_000_P1_ND0,scan_000_P1_ND0_peak35,narrow,0.473,mean,Space Research / EESS
+EDD_2023-08-07T15_07_54,scan_000_P1_ND0,scan_000_P1_ND0_peak36,narrow,0.473,mean,Space Research / EESS
+EDD_2023-08-07T15_07_54,scan_000_P1_ND0,scan_000_P1_ND0_peak37,narrow,0.473,mean,Space Research / EESS
+EDD_2023-08-07T15_07_54,scan_000_P1_ND0,scan_000_P1_ND0_peak38,narrow,0.0,mean,Space Research / EESS
+EDD_2023-08-07T15_07_54,scan_000_P1_ND0,scan_000_P1_ND0_peak39,narrow,0.0,mean,Space Research / EESS
+EDD_2023-08-07T15_07_54,scan_000_P1_ND0,scan_000_P1_ND0_peak4,narrow,100.0,both,Mobile Satellite
+EDD_2023-08-07T15_07_54,scan_000_P1_ND0,scan_000_P1_ND0_peak40,broad,98.896,mean,IMT 2300 (4G/5G)
+EDD_2023-08-07T15_07_54,scan_000_P1_ND0,scan_000_P1_ND0_peak41,narrow,100.0,both,IMT 2300 (4G/5G)
+EDD_2023-08-07T15_07_54,scan_000_P1_ND0,scan_000_P1_ND0_peak42,broad,100.0,mean,IMT 2300 (4G/5G)
+EDD_2023-08-07T15_07_54,scan_000_P1_ND0,scan_000_P1_ND0_peak43,broad,100.0,mean,IMT 2300 (4G/5G)
+EDD_2023-08-07T15_07_54,scan_000_P1_ND0,scan_000_P1_ND0_peak44,broad,0.946,mean,Gap: ISM to LTE 2600
+EDD_2023-08-07T15_07_54,scan_000_P1_ND0,scan_000_P1_ND0_peak45,broad,3.628,mean,Gap: ISM to LTE 2600
+EDD_2023-08-07T15_07_54,scan_000_P1_ND0,scan_000_P1_ND0_peak46,narrow,56.309,both,Gap: ISM to LTE 2600
+EDD_2023-08-07T15_07_54,scan_000_P1_ND0,scan_000_P1_ND0_peak47,narrow,68.297,both,LTE / 5G (2600 band)
+EDD_2023-08-07T15_07_54,scan_000_P1_ND0,scan_000_P1_ND0_peak48,broad,0.0,mean,LTE / 5G (2600 band)
+EDD_2023-08-07T15_07_54,scan_000_P1_ND0,scan_000_P1_ND0_peak49,broad,1.262,mean,Air Traffic Radar
+EDD_2023-08-07T15_07_54,scan_000_P1_ND0,scan_000_P1_ND0_peak5,broad,100.0,both,Mobile Satellite
+EDD_2023-08-07T15_07_54,scan_000_P1_ND0,scan_000_P1_ND0_peak50,broad,0.631,mean,Air Traffic Radar
+EDD_2023-08-07T15_07_54,scan_000_P1_ND0,scan_000_P1_ND0_peak51,broad,1.735,mean,Microwave Backhaul
+EDD_2023-08-07T15_07_54,scan_000_P1_ND0,scan_000_P1_ND0_peak52,broad,10.095,mean,Microwave Backhaul
+EDD_2023-08-07T15_07_54,scan_000_P1_ND0,scan_000_P1_ND0_peak53,broad,11.83,mean,Microwave Backhaul
+EDD_2023-08-07T15_07_54,scan_000_P1_ND0,scan_000_P1_ND0_peak54,broad,0.0,mean,Microwave Backhaul
+EDD_2023-08-07T15_07_54,scan_000_P1_ND0,scan_000_P1_ND0_peak55,broad,100.0,mean,5G NR (n78)
+EDD_2023-08-07T15_07_54,scan_000_P1_ND0,scan_000_P1_ND0_peak56,narrow,0.946,mean,5G NR (n78)
+EDD_2023-08-07T15_07_54,scan_000_P1_ND0,scan_000_P1_ND0_peak57,narrow,0.0,mean,5G NR (n78)
+EDD_2023-08-07T15_07_54,scan_000_P1_ND0,scan_000_P1_ND0_peak58,narrow,0.0,mean,5G NR (n78)
+EDD_2023-08-07T15_07_54,scan_000_P1_ND0,scan_000_P1_ND0_peak6,narrow,32.65,both,Mobile Satellite
+EDD_2023-08-07T15_07_54,scan_000_P1_ND0,scan_000_P1_ND0_peak7,narrow,88.959,both,Mobile Satellite
+EDD_2023-08-07T15_07_54,scan_000_P1_ND0,scan_000_P1_ND0_peak8,narrow,83.438,both,Mobile Satellite
+EDD_2023-08-07T15_07_54,scan_000_P1_ND0,scan_000_P1_ND0_peak9,narrow,83.596,both,Mobile Satellite
+EDD_2023-08-07T15_07_54,scan_001_P0_ND0,scan_001_P0_ND0_peak0,narrow,0.0,mean,Gap: GSM DL to GSM UL
+EDD_2023-08-07T15_07_54,scan_001_P0_ND0,scan_001_P0_ND0_peak1,narrow,0.0,mean,Cellular GSM Downlink
+EDD_2023-08-07T15_07_54,scan_001_P0_ND0,scan_001_P0_ND0_peak10,narrow,0.0,mean,UMTS Uplink
+EDD_2023-08-07T15_07_54,scan_001_P0_ND0,scan_001_P0_ND0_peak11,broad,100.0,both,Mobile Satellite
+EDD_2023-08-07T15_07_54,scan_001_P0_ND0,scan_001_P0_ND0_peak12,narrow,100.0,both,Mobile Satellite
+EDD_2023-08-07T15_07_54,scan_001_P0_ND0,scan_001_P0_ND0_peak13,broad,87.441,mean,Mobile Satellite
+EDD_2023-08-07T15_07_54,scan_001_P0_ND0,scan_001_P0_ND0_peak14,broad,100.0,mean,Mobile Satellite
+EDD_2023-08-07T15_07_54,scan_001_P0_ND0,scan_001_P0_ND0_peak15,narrow,37.363,mean,Mobile Satellite
+EDD_2023-08-07T15_07_54,scan_001_P0_ND0,scan_001_P0_ND0_peak16,broad,29.513,occupancy,Mobile Satellite
+EDD_2023-08-07T15_07_54,scan_001_P0_ND0,scan_001_P0_ND0_peak17,narrow,0.0,mean,Mobile Satellite
+EDD_2023-08-07T15_07_54,scan_001_P0_ND0,scan_001_P0_ND0_peak18,narrow,0.0,mean,Mobile Satellite
+EDD_2023-08-07T15_07_54,scan_001_P0_ND0,scan_001_P0_ND0_peak19,narrow,0.0,mean,Mobile Satellite
+EDD_2023-08-07T15_07_54,scan_001_P0_ND0,scan_001_P0_ND0_peak2,broad,100.0,both,Cellular GSM Downlink
+EDD_2023-08-07T15_07_54,scan_001_P0_ND0,scan_001_P0_ND0_peak20,broad,38.776,occupancy,Mobile Satellite
+EDD_2023-08-07T15_07_54,scan_001_P0_ND0,scan_001_P0_ND0_peak21,narrow,0.0,mean,Mobile Satellite
+EDD_2023-08-07T15_07_54,scan_001_P0_ND0,scan_001_P0_ND0_peak22,narrow,0.0,mean,Mobile Satellite
+EDD_2023-08-07T15_07_54,scan_001_P0_ND0,scan_001_P0_ND0_peak23,narrow,0.0,mean,Mobile Satellite
+EDD_2023-08-07T15_07_54,scan_001_P0_ND0,scan_001_P0_ND0_peak24,narrow,55.259,mean,Mobile Satellite
+EDD_2023-08-07T15_07_54,scan_001_P0_ND0,scan_001_P0_ND0_peak25,narrow,59.341,both,Mobile Satellite
+EDD_2023-08-07T15_07_54,scan_001_P0_ND0,scan_001_P0_ND0_peak26,narrow,88.383,both,Mobile Satellite
+EDD_2023-08-07T15_07_54,scan_001_P0_ND0,scan_001_P0_ND0_peak27,narrow,85.243,both,Mobile Satellite
+EDD_2023-08-07T15_07_54,scan_001_P0_ND0,scan_001_P0_ND0_peak28,narrow,83.203,both,Mobile Satellite
+EDD_2023-08-07T15_07_54,scan_001_P0_ND0,scan_001_P0_ND0_peak29,narrow,10.204,mean,Mobile Satellite
+EDD_2023-08-07T15_07_54,scan_001_P0_ND0,scan_001_P0_ND0_peak3,narrow,100.0,both,Cellular GSM Downlink
+EDD_2023-08-07T15_07_54,scan_001_P0_ND0,scan_001_P0_ND0_peak30,narrow,79.435,both,Mobile Satellite
+EDD_2023-08-07T15_07_54,scan_001_P0_ND0,scan_001_P0_ND0_peak31,narrow,65.934,both,Mobile Satellite
+EDD_2023-08-07T15_07_54,scan_001_P0_ND0,scan_001_P0_ND0_peak32,narrow,56.201,both,Mobile Satellite
+EDD_2023-08-07T15_07_54,scan_001_P0_ND0,scan_001_P0_ND0_peak33,narrow,78.964,both,Mobile Satellite
+EDD_2023-08-07T15_07_54,scan_001_P0_ND0,scan_001_P0_ND0_peak34,narrow,0.785,mean,Mobile Satellite
+EDD_2023-08-07T15_07_54,scan_001_P0_ND0,scan_001_P0_ND0_peak35,narrow,4.082,mean,Mobile Satellite
+EDD_2023-08-07T15_07_54,scan_001_P0_ND0,scan_001_P0_ND0_peak36,narrow,22.606,both,Mobile Satellite
+EDD_2023-08-07T15_07_54,scan_001_P0_ND0,scan_001_P0_ND0_peak37,narrow,0.0,mean,Mobile Satellite
+EDD_2023-08-07T15_07_54,scan_001_P0_ND0,scan_001_P0_ND0_peak38,narrow,0.0,mean,Mobile Satellite
+EDD_2023-08-07T15_07_54,scan_001_P0_ND0,scan_001_P0_ND0_peak39,narrow,8.634,mean,Mobile Satellite
+EDD_2023-08-07T15_07_54,scan_001_P0_ND0,scan_001_P0_ND0_peak4,narrow,0.0,mean,Cellular GSM Downlink
+EDD_2023-08-07T15_07_54,scan_001_P0_ND0,scan_001_P0_ND0_peak40,narrow,33.124,both,Mobile Satellite
+EDD_2023-08-07T15_07_54,scan_001_P0_ND0,scan_001_P0_ND0_peak41,narrow,57.3,both,Mobile Satellite
+EDD_2023-08-07T15_07_54,scan_001_P0_ND0,scan_001_P0_ND0_peak42,narrow,44.427,both,Mobile Satellite
+EDD_2023-08-07T15_07_54,scan_001_P0_ND0,scan_001_P0_ND0_peak43,narrow,1.884,both,Mobile Satellite
+EDD_2023-08-07T15_07_54,scan_001_P0_ND0,scan_001_P0_ND0_peak44,narrow,60.597,both,Mobile Satellite
+EDD_2023-08-07T15_07_54,scan_001_P0_ND0,scan_001_P0_ND0_peak45,broad,100.0,both,Mobile Satellite
+EDD_2023-08-07T15_07_54,scan_001_P0_ND0,scan_001_P0_ND0_peak46,narrow,100.0,both,Space Research / EESS
+EDD_2023-08-07T15_07_54,scan_001_P0_ND0,scan_001_P0_ND0_peak47,narrow,0.0,mean,Space Research / EESS
+EDD_2023-08-07T15_07_54,scan_001_P0_ND0,scan_001_P0_ND0_peak48,narrow,0.0,mean,Space Research / EESS
+EDD_2023-08-07T15_07_54,scan_001_P0_ND0,scan_001_P0_ND0_peak49,narrow,0.0,mean,Space Research / EESS
+EDD_2023-08-07T15_07_54,scan_001_P0_ND0,scan_001_P0_ND0_peak5,broad,100.0,mean,Cellular GSM Downlink
+EDD_2023-08-07T15_07_54,scan_001_P0_ND0,scan_001_P0_ND0_peak50,narrow,0.0,mean,Space Research / EESS
+EDD_2023-08-07T15_07_54,scan_001_P0_ND0,scan_001_P0_ND0_peak51,narrow,0.0,mean,Space Research / EESS
+EDD_2023-08-07T15_07_54,scan_001_P0_ND0,scan_001_P0_ND0_peak52,narrow,0.0,mean,Space Research / EESS
+EDD_2023-08-07T15_07_54,scan_001_P0_ND0,scan_001_P0_ND0_peak53,narrow,0.0,mean,Space Research / EESS
+EDD_2023-08-07T15_07_54,scan_001_P0_ND0,scan_001_P0_ND0_peak54,broad,100.0,mean,Space Research / EESS
+EDD_2023-08-07T15_07_54,scan_001_P0_ND0,scan_001_P0_ND0_peak55,narrow,0.0,mean,Space Research / EESS
+EDD_2023-08-07T15_07_54,scan_001_P0_ND0,scan_001_P0_ND0_peak56,narrow,0.0,mean,Space Research / EESS
+EDD_2023-08-07T15_07_54,scan_001_P0_ND0,scan_001_P0_ND0_peak57,narrow,27.63,both,Space Research / EESS
+EDD_2023-08-07T15_07_54,scan_001_P0_ND0,scan_001_P0_ND0_peak58,narrow,1.57,mean,Space Research / EESS
+EDD_2023-08-07T15_07_54,scan_001_P0_ND0,scan_001_P0_ND0_peak59,narrow,1.256,mean,Space Research / EESS
+EDD_2023-08-07T15_07_54,scan_001_P0_ND0,scan_001_P0_ND0_peak6,narrow,0.785,occupancy,Cellular GSM Downlink
+EDD_2023-08-07T15_07_54,scan_001_P0_ND0,scan_001_P0_ND0_peak60,narrow,1.57,mean,Space Research / EESS
+EDD_2023-08-07T15_07_54,scan_001_P0_ND0,scan_001_P0_ND0_peak61,broad,98.901,mean,IMT 2300 (4G/5G)
+EDD_2023-08-07T15_07_54,scan_001_P0_ND0,scan_001_P0_ND0_peak62,broad,100.0,mean,IMT 2300 (4G/5G)
+EDD_2023-08-07T15_07_54,scan_001_P0_ND0,scan_001_P0_ND0_peak63,narrow,100.0,both,IMT 2300 (4G/5G)
+EDD_2023-08-07T15_07_54,scan_001_P0_ND0,scan_001_P0_ND0_peak64,broad,6.279,mean,Gap: ISM to LTE 2600
+EDD_2023-08-07T15_07_54,scan_001_P0_ND0,scan_001_P0_ND0_peak65,narrow,95.918,both,Gap: ISM to LTE 2600
+EDD_2023-08-07T15_07_54,scan_001_P0_ND0,scan_001_P0_ND0_peak66,narrow,6.75,both,LTE / 5G (2600 band)
+EDD_2023-08-07T15_07_54,scan_001_P0_ND0,scan_001_P0_ND0_peak67,broad,0.0,mean,Air Traffic Radar
+EDD_2023-08-07T15_07_54,scan_001_P0_ND0,scan_001_P0_ND0_peak68,broad,0.0,mean,Weather Radar
+EDD_2023-08-07T15_07_54,scan_001_P0_ND0,scan_001_P0_ND0_peak69,broad,0.0,mean,Weather Radar
+EDD_2023-08-07T15_07_54,scan_001_P0_ND0,scan_001_P0_ND0_peak7,narrow,0.0,mean,Cellular GSM Downlink
+EDD_2023-08-07T15_07_54,scan_001_P0_ND0,scan_001_P0_ND0_peak70,broad,8.006,mean,Microwave Backhaul
+EDD_2023-08-07T15_07_54,scan_001_P0_ND0,scan_001_P0_ND0_peak71,broad,100.0,mean,5G NR (n78)
+EDD_2023-08-07T15_07_54,scan_001_P0_ND0,scan_001_P0_ND0_peak72,narrow,0.0,mean,5G NR (n78)
+EDD_2023-08-07T15_07_54,scan_001_P0_ND0,scan_001_P0_ND0_peak8,narrow,1.727,occupancy,Cellular GSM Downlink
+EDD_2023-08-07T15_07_54,scan_001_P0_ND0,scan_001_P0_ND0_peak9,narrow,0.0,mean,UMTS Uplink
+EDD_2023-08-07T15_07_54,scan_001_P1_ND0,scan_001_P1_ND0_peak0,narrow,0.0,mean,Gap: GSM DL to GSM UL
+EDD_2023-08-07T15_07_54,scan_001_P1_ND0,scan_001_P1_ND0_peak1,broad,100.0,both,Cellular GSM Downlink
+EDD_2023-08-07T15_07_54,scan_001_P1_ND0,scan_001_P1_ND0_peak10,narrow,87.755,both,Mobile Satellite
+EDD_2023-08-07T15_07_54,scan_001_P1_ND0,scan_001_P1_ND0_peak11,narrow,86.028,both,Mobile Satellite
+EDD_2023-08-07T15_07_54,scan_001_P1_ND0,scan_001_P1_ND0_peak12,narrow,0.0,mean,Mobile Satellite
+EDD_2023-08-07T15_07_54,scan_001_P1_ND0,scan_001_P1_ND0_peak13,narrow,49.608,both,Mobile Satellite
+EDD_2023-08-07T15_07_54,scan_001_P1_ND0,scan_001_P1_ND0_peak14,narrow,25.432,both,Mobile Satellite
+EDD_2023-08-07T15_07_54,scan_001_P1_ND0,scan_001_P1_ND0_peak15,narrow,11.46,both,Mobile Satellite
+EDD_2023-08-07T15_07_54,scan_001_P1_ND0,scan_001_P1_ND0_peak16,narrow,59.655,both,Mobile Satellite
+EDD_2023-08-07T15_07_54,scan_001_P1_ND0,scan_001_P1_ND0_peak17,narrow,0.0,mean,Mobile Satellite
+EDD_2023-08-07T15_07_54,scan_001_P1_ND0,scan_001_P1_ND0_peak18,broad,100.0,mean,Mobile Satellite
+EDD_2023-08-07T15_07_54,scan_001_P1_ND0,scan_001_P1_ND0_peak19,narrow,1.57,mean,Mobile Satellite
+EDD_2023-08-07T15_07_54,scan_001_P1_ND0,scan_001_P1_ND0_peak2,narrow,100.0,both,Cellular GSM Downlink
+EDD_2023-08-07T15_07_54,scan_001_P1_ND0,scan_001_P1_ND0_peak20,narrow,16.327,both,Mobile Satellite
+EDD_2023-08-07T15_07_54,scan_001_P1_ND0,scan_001_P1_ND0_peak21,narrow,0.0,mean,Mobile Satellite
+EDD_2023-08-07T15_07_54,scan_001_P1_ND0,scan_001_P1_ND0_peak22,narrow,0.628,mean,Mobile Satellite
+EDD_2023-08-07T15_07_54,scan_001_P1_ND0,scan_001_P1_ND0_peak23,narrow,75.51,both,Mobile Satellite
+EDD_2023-08-07T15_07_54,scan_001_P1_ND0,scan_001_P1_ND0_peak24,narrow,99.058,both,Mobile Satellite
+EDD_2023-08-07T15_07_54,scan_001_P1_ND0,scan_001_P1_ND0_peak25,narrow,37.363,both,Mobile Satellite
+EDD_2023-08-07T15_07_54,scan_001_P1_ND0,scan_001_P1_ND0_peak26,narrow,95.761,both,Mobile Satellite
+EDD_2023-08-07T15_07_54,scan_001_P1_ND0,scan_001_P1_ND0_peak27,narrow,0.0,both,Mobile Satellite
+EDD_2023-08-07T15_07_54,scan_001_P1_ND0,scan_001_P1_ND0_peak28,narrow,77.08,both,Mobile Satellite
+EDD_2023-08-07T15_07_54,scan_001_P1_ND0,scan_001_P1_ND0_peak29,broad,100.0,both,Mobile Satellite
+EDD_2023-08-07T15_07_54,scan_001_P1_ND0,scan_001_P1_ND0_peak3,narrow,0.0,mean,Cellular GSM Downlink
+EDD_2023-08-07T15_07_54,scan_001_P1_ND0,scan_001_P1_ND0_peak30,narrow,100.0,both,Space Research / EESS
+EDD_2023-08-07T15_07_54,scan_001_P1_ND0,scan_001_P1_ND0_peak31,narrow,0.0,mean,Space Research / EESS
+EDD_2023-08-07T15_07_54,scan_001_P1_ND0,scan_001_P1_ND0_peak32,narrow,0.628,mean,Space Research / EESS
+EDD_2023-08-07T15_07_54,scan_001_P1_ND0,scan_001_P1_ND0_peak33,narrow,0.785,mean,Space Research / EESS
+EDD_2023-08-07T15_07_54,scan_001_P1_ND0,scan_001_P1_ND0_peak34,narrow,0.0,mean,Space Research / EESS
+EDD_2023-08-07T15_07_54,scan_001_P1_ND0,scan_001_P1_ND0_peak35,narrow,0.0,mean,Space Research / EESS
+EDD_2023-08-07T15_07_54,scan_001_P1_ND0,scan_001_P1_ND0_peak36,narrow,0.0,mean,Space Research / EESS
+EDD_2023-08-07T15_07_54,scan_001_P1_ND0,scan_001_P1_ND0_peak37,narrow,0.0,mean,Space Research / EESS
+EDD_2023-08-07T15_07_54,scan_001_P1_ND0,scan_001_P1_ND0_peak38,broad,0.0,occupancy,Space Research / EESS
+EDD_2023-08-07T15_07_54,scan_001_P1_ND0,scan_001_P1_ND0_peak39,narrow,0.0,mean,Space Research / EESS
+EDD_2023-08-07T15_07_54,scan_001_P1_ND0,scan_001_P1_ND0_peak4,narrow,0.0,mean,Cellular GSM Downlink
+EDD_2023-08-07T15_07_54,scan_001_P1_ND0,scan_001_P1_ND0_peak40,narrow,0.0,mean,Space Research / EESS
+EDD_2023-08-07T15_07_54,scan_001_P1_ND0,scan_001_P1_ND0_peak41,narrow,0.0,mean,Space Research / EESS
+EDD_2023-08-07T15_07_54,scan_001_P1_ND0,scan_001_P1_ND0_peak42,narrow,0.0,mean,Space Research / EESS
+EDD_2023-08-07T15_07_54,scan_001_P1_ND0,scan_001_P1_ND0_peak43,broad,98.587,mean,IMT 2300 (4G/5G)
+EDD_2023-08-07T15_07_54,scan_001_P1_ND0,scan_001_P1_ND0_peak44,narrow,100.0,both,IMT 2300 (4G/5G)
+EDD_2023-08-07T15_07_54,scan_001_P1_ND0,scan_001_P1_ND0_peak45,broad,100.0,mean,IMT 2300 (4G/5G)
+EDD_2023-08-07T15_07_54,scan_001_P1_ND0,scan_001_P1_ND0_peak46,broad,100.0,mean,IMT 2300 (4G/5G)
+EDD_2023-08-07T15_07_54,scan_001_P1_ND0,scan_001_P1_ND0_peak47,broad,1.727,mean,Gap: ISM to LTE 2600
+EDD_2023-08-07T15_07_54,scan_001_P1_ND0,scan_001_P1_ND0_peak48,broad,6.75,mean,Gap: ISM to LTE 2600
+EDD_2023-08-07T15_07_54,scan_001_P1_ND0,scan_001_P1_ND0_peak49,narrow,16.954,both,Gap: ISM to LTE 2600
+EDD_2023-08-07T15_07_54,scan_001_P1_ND0,scan_001_P1_ND0_peak5,narrow,100.0,both,Mobile Satellite
+EDD_2023-08-07T15_07_54,scan_001_P1_ND0,scan_001_P1_ND0_peak50,narrow,36.578,both,LTE / 5G (2600 band)
+EDD_2023-08-07T15_07_54,scan_001_P1_ND0,scan_001_P1_ND0_peak51,broad,0.0,mean,LTE / 5G (2600 band)
+EDD_2023-08-07T15_07_54,scan_001_P1_ND0,scan_001_P1_ND0_peak52,broad,5.651,mean,Air Traffic Radar
+EDD_2023-08-07T15_07_54,scan_001_P1_ND0,scan_001_P1_ND0_peak53,broad,0.942,mean,Air Traffic Radar
+EDD_2023-08-07T15_07_54,scan_001_P1_ND0,scan_001_P1_ND0_peak54,broad,1.413,mean,Microwave Backhaul
+EDD_2023-08-07T15_07_54,scan_001_P1_ND0,scan_001_P1_ND0_peak55,broad,12.402,mean,Microwave Backhaul
+EDD_2023-08-07T15_07_54,scan_001_P1_ND0,scan_001_P1_ND0_peak56,broad,14.6,mean,Microwave Backhaul
+EDD_2023-08-07T15_07_54,scan_001_P1_ND0,scan_001_P1_ND0_peak57,broad,0.0,mean,Microwave Backhaul
+EDD_2023-08-07T15_07_54,scan_001_P1_ND0,scan_001_P1_ND0_peak58,broad,100.0,mean,5G NR (n78)
+EDD_2023-08-07T15_07_54,scan_001_P1_ND0,scan_001_P1_ND0_peak59,narrow,0.0,mean,5G NR (n78)
+EDD_2023-08-07T15_07_54,scan_001_P1_ND0,scan_001_P1_ND0_peak6,broad,100.0,both,Mobile Satellite
+EDD_2023-08-07T15_07_54,scan_001_P1_ND0,scan_001_P1_ND0_peak60,narrow,0.0,mean,5G NR (n78)
+EDD_2023-08-07T15_07_54,scan_001_P1_ND0,scan_001_P1_ND0_peak61,narrow,0.0,mean,5G NR (n78)
+EDD_2023-08-07T15_07_54,scan_001_P1_ND0,scan_001_P1_ND0_peak7,narrow,22.292,mean,Mobile Satellite
+EDD_2023-08-07T15_07_54,scan_001_P1_ND0,scan_001_P1_ND0_peak8,narrow,14.914,both,Mobile Satellite
+EDD_2023-08-07T15_07_54,scan_001_P1_ND0,scan_001_P1_ND0_peak9,narrow,97.488,both,Mobile Satellite

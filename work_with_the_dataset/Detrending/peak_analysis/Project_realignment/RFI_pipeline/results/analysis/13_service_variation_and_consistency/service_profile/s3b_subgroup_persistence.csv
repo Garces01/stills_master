@@ -1,0 +1,4 @@
+lag,size,mean
+different observation (1-5 months),2350,0.6680851063829787
+minutes (scan 000 vs 001),992,0.7016129032258065
+simultaneous (other pol.),510,0.6803921568627451

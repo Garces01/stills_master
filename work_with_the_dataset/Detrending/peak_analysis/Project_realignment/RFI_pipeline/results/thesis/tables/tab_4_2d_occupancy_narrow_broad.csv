@@ -1,0 +1,15 @@
+interval,narrow only,broad only,all,n data sets occupied,occupied by,n broad peaks,n narrow peaks
+Gap: GSM DL to GSM UL,7.6,0.0,7.6,3,narrow,0,9
+Cellular GSM Downlink,100.0,100.0,100.0,12,either,20,109
+DECT Phones,4.3,0.0,4.3,5,narrow,0,15
+UMTS Uplink,0.9,0.0,0.9,3,narrow,0,27
+Mobile Satellite,100.0,100.0,100.0,12,either,67,436
+UMTS Downlink,100.0,100.0,100.0,4,either,16,310
+Space Research / EESS,100.0,100.0,100.0,12,either,25,265
+IMT 2300 (4G/5G),100.0,100.0,100.0,12,either,40,16
+Gap: ISM to LTE 2600,90.6,7.1,90.6,12,narrow,29,20
+LTE / 5G (2600 band),45.6,0.0,45.6,12,narrow,8,17
+Air Traffic Radar,0.0,3.9,3.9,6,broad,19,0
+Weather Radar,0.0,0.9,0.9,2,broad,12,0
+Microwave Backhaul,0.0,12.0,12.0,12,broad,38,1
+5G NR (n78),0.0,100.0,100.0,12,broad,21,53

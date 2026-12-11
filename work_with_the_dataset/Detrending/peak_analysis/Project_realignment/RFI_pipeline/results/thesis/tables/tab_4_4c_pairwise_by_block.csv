@@ -1,0 +1,4 @@
+block,pairs,significant,median_abs_r,pct_significant
+narrowband-wideband,45,42,0.937,93.333
+wideband-wideband,10,7,0.764,70.0
+narrowband-narrowband,36,3,0.163,8.333

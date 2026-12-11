@@ -1,0 +1,7 @@
+features,R² per peak,R² per emitter,p per emitter
+all features together,0.1954,0.2444,0.0006
+log B99,0.2226,0.3513,0.0
+log B10,0.1927,0.3226,0.0
+log B20,0.2151,0.2717,0.0
+log FWHM,0.2769,0.4097,0.0
+skewness S,0.0216,-0.0494,0.8791

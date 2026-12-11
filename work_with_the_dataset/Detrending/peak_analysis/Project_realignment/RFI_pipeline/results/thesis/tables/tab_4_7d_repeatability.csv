@@ -1,0 +1,5 @@
+lag,n_pairs,logB99_ICC1,logB10_ICC1,logB20_ICC1,logFWHM_ICC1,logB99_med_absdiff,pct_B99_within_x1.5,same sub-group [%]
+simultaneous (other pol.),513,0.776,0.748,0.728,0.734,0.112,67.251,68.039
+minutes (scan 000 vs 001),995,0.814,0.779,0.772,0.788,0.082,68.442,70.161
+different observation (1-5 months),2354,0.851,0.819,0.8,0.851,0.112,63.976,66.809
+"baseline: different emitters, same service",491,,,,,0.226,38.697,

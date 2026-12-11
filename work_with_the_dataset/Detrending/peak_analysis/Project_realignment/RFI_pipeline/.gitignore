@@ -1,0 +1,10 @@
+# large outputs that run_pipeline.py / the notebooks regenerate
+results/*/waterfall/
+results/*/tables/power_timeseries_*.csv
+results/*/tables/metrics_per_spectrum_*.csv
+results/*/tables/*.npz
+results/examples/
+results/figures/
+run*.log
+__pycache__/
+.ipynb_checkpoints/

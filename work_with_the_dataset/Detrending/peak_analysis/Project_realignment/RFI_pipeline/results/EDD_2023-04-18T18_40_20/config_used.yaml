@@ -1,0 +1,65 @@
+paths:
+  data_dir: /home/chavango/Master/DATA/SKAMPI_data
+  results_dir: results
+data:
+  observations:
+  - EDD_2023-03-11T14_58_01
+  - EDD_2023-04-18T18_40_20
+  - EDD_2023-07-14T07_22_49
+  - EDD_2023-08-07T15_07_54
+  scans:
+  - '000'
+  - '001'
+  noise_diode: ND0
+  row_start: 30
+  chan_start: 1600
+  chan_stop: -60
+  nominal_cadence_s: 0.153
+  gap_factor: 1.5
+  transit_threshold: 0.05
+baseline:
+  method: asls
+  kwargs:
+    lam: 100000000.0
+    p: 0.02
+  scale_channels: 61
+  edge_guard: 30
+  low_noise_ratio: 0.2
+detection:
+  narrow_block: 1024
+  broad_block: 4096
+  cont_window: 2001
+  k_mean: 5.0
+  z_hit: 5.0
+  min_run: 2
+  narrow_filters:
+  - 1
+  - 7
+  alpha_occ: 0.01
+  gap_merge: 3
+isolation:
+  edge_sigma: 1.0
+  prom_sigma: 3.0
+  valley_frac: 0.5
+  max_half_mhz: 15.0
+  min_channels: 3
+  refine_min_snr_mean: 5.0
+  unresolved_channels: 2
+onoff:
+  alpha: 0.001
+  exclusion_pad: 20
+  noise_guard: 10
+  noise_flank: 300
+  min_on_s: 0.3
+  max_gap_s: 0.16
+  continuous_occupancy: 0.9
+  continuous_max_off_s: 1.0
+occupancy:
+  bin_s: null
+  min_valid_frac: 0.5
+  exclude_transit: false
+  membership_rule: f_ref
+  exclude_low_reliability: true
+compute:
+  n_jobs: 12
+  save_waterfall: true

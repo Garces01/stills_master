@@ -1,0 +1,12 @@
+service,n,rho_logB99_vs_height,rho_logB10_vs_height,rho_logFWHM_vs_height
+Microwave Backhaul,38,0.83,0.634,0.351
+Air Traffic Radar,19,0.204,-0.019,-0.404
+Space Research / EESS,266,0.555,0.327,0.347
+UMTS Downlink,283,0.504,0.326,0.034
+5G NR (n78),70,0.601,0.33,0.509
+Cellular GSM Downlink,118,0.73,0.556,0.763
+UMTS Uplink,26,0.452,0.236,0.254
+IMT 2300 (4G/5G),56,-0.325,-0.292,-0.333
+Mobile Satellite,469,0.4,0.26,0.271
+LTE / 5G (2600 band),19,-0.858,-0.837,-0.873
+Gap (no allocation),46,-0.213,-0.477,-0.193

@@ -1,0 +1,21 @@
+obs,interval,occupancy_in_transit_pct,occupancy_off_transit_pct,occupancy_pct
+2023-03-11,5G NR (n78),49.8,92.5,73.3
+2023-03-11,Air Traffic Radar,3.8,9.6,7.0
+2023-03-11,Gap: ISM to LTE 2600,80.9,100.0,91.5
+2023-03-11,IMT 2300 (4G/5G),78.5,100.0,90.3
+2023-03-11,LTE / 5G (2600 band),23.1,61.1,44.2
+2023-03-11,Microwave Backhaul,24.1,1.1,12.1
+2023-03-11,Space Research / EESS,47.6,72.1,61.3
+2023-03-11,UMTS Downlink,12.1,95.5,58.7
+2023-03-11,UMTS Uplink,0.0,0.9,0.5
+2023-03-11,Weather Radar,0.0,0.6,0.3
+2023-04-18,Air Traffic Radar,2.7,4.4,3.9
+2023-04-18,DECT Phones,2.5,9.5,7.6
+2023-04-18,Gap: ISM to LTE 2600,88.1,89.5,89.1
+2023-04-18,LTE / 5G (2600 band),38.6,40.8,40.2
+2023-04-18,Microwave Backhaul,12.9,11.7,12.0
+2023-04-18,Weather Radar,0.0,0.9,0.6
+2023-08-07,Air Traffic Radar,2.6,4.3,4.2
+2023-08-07,Gap: ISM to LTE 2600,73.7,73.7,73.3
+2023-08-07,LTE / 5G (2600 band),32.9,22.9,23.0
+2023-08-07,Microwave Backhaul,20.5,16.7,16.8

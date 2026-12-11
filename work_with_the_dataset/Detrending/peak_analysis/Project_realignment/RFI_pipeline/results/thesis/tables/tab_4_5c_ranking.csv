@@ -1,0 +1,4 @@
+comparison,services,rho,p
+"B99 vs Bobw_nom, all peaks",12,-0.045857162222259405,0.8874642093509264
+"FWHM vs Bfwhm_nom, all peaks",12,0.4258584970264313,0.16748902737321814
+"B99 vs Bobw_nom, wideband peaks only",10,0.288365265995729,0.4190895266730383

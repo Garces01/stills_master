@@ -1,0 +1,4 @@
+observation,scan,interval,high,low,all,low adds [pp]
+2023-03-11,scan_000_P0_ND0,UMTS Downlink,55.0,46.4,58.7,3.6
+2023-07-14,scan_000_P0_ND0,DECT Phones,0.0,1.1,1.1,1.1
+2023-07-14,scan_000_P1_ND0,DECT Phones,9.2,3.0,11.5,2.4

@@ -1,0 +1,16 @@
+service,population,n peaks,n testable,median rho,Q1,Q3,too faint [%],variable [% of testable],median duty cycle [%]
+Gap: GSM DL to GSM UL,narrowband,9,7,0.986,0.965,1.028,22.222,0.0,0.0
+DECT Phones,narrowband,15,8,1.017,0.929,1.221,46.667,12.5,0.0
+LTE / 5G (2600 band),narrowband,25,24,1.286,1.049,1.856,4.0,37.5,12.164
+5G NR (n78),narrowband,74,28,0.966,0.925,1.076,62.162,0.0,0.0
+UMTS Uplink,narrowband,27,15,1.011,0.954,1.084,44.444,0.0,0.0
+Cellular GSM Downlink,narrowband,129,76,1.013,0.964,1.083,41.085,10.526,1.881
+Space Research / EESS,narrowband,290,201,1.031,0.975,1.108,30.69,10.945,0.393
+UMTS Downlink,narrowband,326,326,6.074,2.927,10.497,0.0,88.037,32.782
+Mobile Satellite,narrowband,503,469,1.007,0.948,1.064,6.759,0.213,25.432
+Gap: ISM to LTE 2600,wideband,49,49,1.073,0.984,1.315,0.0,22.449,17.925
+IMT 2300 (4G/5G),wideband,56,56,1.012,0.95,1.067,0.0,0.0,100.0
+Weather Radar,wideband,12,12,1.029,0.966,1.088,0.0,0.0,0.0
+Air Traffic Radar,wideband,19,18,1.019,0.975,1.049,5.263,0.0,1.262
+Microwave Backhaul,wideband,39,37,0.996,0.961,1.056,5.128,0.0,5.529
+all services,,1573,1326,1.055,0.977,1.452,15.702,25.566,10.095

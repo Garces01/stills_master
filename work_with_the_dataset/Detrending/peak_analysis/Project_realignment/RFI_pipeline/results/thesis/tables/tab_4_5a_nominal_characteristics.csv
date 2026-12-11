@@ -1,0 +1,15 @@
+service,f_lo_MHz,f_hi_MHz,Bobw_nom_MHz,Bfwhm_nom_MHz,shape_nom (Bobw/Bfwhm),peaks detected
+Cellular GSM Uplink,1710.0,1785.0,0.2,0.1,2.0,0
+Cellular GSM Downlink,1805.0,1880.0,0.2,0.1,2.0,129
+DECT Phones,1880.0,1900.0,1.728,0.864,2.0,15
+UMTS Uplink,1920.0,1980.0,3.84,1.6,2.4,27
+UMTS Downlink,2110.0,2170.0,3.84,1.6,2.4,326
+Mobile Satellite,2000.0,2200.0,1.0,0.364,2.747,503
+Space Research / EESS,2200.0,2290.0,2.0,0.889,2.25,290
+IMT 2300 (4G/5G),2300.0,2400.0,10.0,1.538,6.502,56
+Wi-Fi / Bluetooth (ISM),2400.0,2483.0,20.0,4.444,4.5,0
+LTE / 5G (2600 band),2500.0,2690.0,20.0,3.077,6.5,25
+Air Traffic Radar,2700.0,2900.0,2.0,2.0,1.0,19
+Weather Radar,2700.0,3000.0,2.0,2.0,1.0,12
+Microwave Backhaul,3000.0,3300.0,14.0,4.308,3.25,39
+5G NR (n78),3300.0,3600.0,50.0,6.667,7.5,74
